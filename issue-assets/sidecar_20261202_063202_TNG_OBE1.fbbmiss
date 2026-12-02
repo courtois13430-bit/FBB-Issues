@@ -1,0 +1,405 @@
+{
+  "fbb_sidecar_version": 1,
+  "app_version": "1.106.102",
+  "saved_utc": "2026-12-01T21:44:01Z",
+  "cam": {
+    "stem": "TNG_OBE1",
+    "theater_key": "kto",
+    "campaign_name": "Te_New_Nt",
+    "saved": "day 1 07:30:00"
+  },
+  "identity": {
+    "flight_override": {
+      "vu_num": 20007,
+      "camp_id": 1241,
+      "callsign": "Gamble 1",
+      "pkg_camp_id": 1239
+    },
+    "squadron_override": 8005
+  },
+  "briefing": {
+    "v": 1,
+    "schema_version": 5,
+    "containers": [
+      {
+        "id": "8e321c2b-c3ab-49df-9d79-a4ef0ff550f7",
+        "ctype": "mission_step",
+        "title": "Campaign Overview",
+        "visible": true,
+        "section_key": "campaign_overview",
+        "source": "cam",
+        "text": "",
+        "rule": {
+          "center": "campaign_objectives",
+          "map_auto_open": true,
+          "system_preset": "mission_overview"
+        }
+      },
+      {
+        "id": "5ac10e81-505f-42e6-98ec-b78f5eafe3f9",
+        "ctype": "mission_step",
+        "title": "Mission / Friendly OOB",
+        "visible": true,
+        "section_key": "package_overview",
+        "source": "hybrid",
+        "text": "",
+        "rule": {
+          "center": "my_package",
+          "map_auto_open": true,
+          "system_preset": "mission_overview",
+          "context_window": "roaster",
+          "context_lifecycle": "while_active"
+        }
+      },
+      {
+        "id": "2b5b0504-ff34-4fbb-b13f-cb693cbbdd46",
+        "ctype": "mission_step",
+        "title": "Package + Timeline",
+        "visible": true,
+        "section_key": "pkg_timing",
+        "source": "cam",
+        "text": "",
+        "rule": {
+          "center": "my_package",
+          "map_auto_open": true,
+          "system_preset": "mission_overview"
+        }
+      },
+      {
+        "id": "2384c2fa-b70e-40e2-8eee-460f7e7a463a",
+        "ctype": "mission_step",
+        "title": "FPLN / Routes",
+        "visible": true,
+        "section_key": "steerpoints",
+        "source": "effective",
+        "text": "",
+        "rule": {
+          "center": "my_package",
+          "map_auto_open": true,
+          "system_preset": "mission_overview",
+          "context_window": "fpln-asst",
+          "context_lifecycle": "while_active"
+        }
+      },
+      {
+        "id": "29bf59bb-e7e5-4b2d-a2a6-29addaeed4fd",
+        "ctype": "mission_step",
+        "title": "Weather / Forecast",
+        "visible": true,
+        "section_key": "weather",
+        "source": "hybrid",
+        "text": "",
+        "rule": {
+          "center": "my_package",
+          "map_auto_open": true,
+          "system_preset": "weather_overview"
+        }
+      },
+      {
+        "id": "b277170b-b79d-4aaa-ae43-940c73f29d8b",
+        "ctype": "mission_step",
+        "title": "Threat Estimate",
+        "visible": true,
+        "section_key": "threat_analysis",
+        "source": "cam",
+        "text": "",
+        "rule": {
+          "center": "my_package",
+          "map_auto_open": true,
+          "system_preset": "mission_overview"
+        }
+      },
+      {
+        "id": "11ba2113-72de-4b8c-99a6-072f5744f2f6",
+        "ctype": "mission_step",
+        "title": "Package Comm Plan",
+        "visible": true,
+        "section_key": "comm_plan",
+        "source": "effective",
+        "text": "",
+        "rule": {}
+      },
+      {
+        "id": "bf36ab46-374e-4b88-9122-ecc8acac6a44",
+        "ctype": "mission_step",
+        "title": "Contracts",
+        "visible": true,
+        "section_key": "contracts",
+        "source": "static",
+        "text": "",
+        "rule": {}
+      },
+      {
+        "id": "abe1bec6-de71-4cd2-972d-8d23ffb0ec2a",
+        "ctype": "mission_step",
+        "title": "ROE (Rules of Engagement)",
+        "visible": true,
+        "section_key": "roe",
+        "source": "static",
+        "text": "",
+        "rule": {}
+      },
+      {
+        "id": "cfe9c6d7-0f01-4feb-b3a2-9ffe59060051",
+        "ctype": "mission_step",
+        "title": "Recovery & Emergency",
+        "visible": true,
+        "section_key": "emerg",
+        "source": "cam",
+        "text": "",
+        "rule": {}
+      },
+      {
+        "id": "687607e1-27e2-49fd-a2c7-9abdfedd1d11",
+        "ctype": "mission_step",
+        "title": "Flight Task & Targeting",
+        "visible": true,
+        "section_key": "overview",
+        "source": "hybrid",
+        "text": "",
+        "rule": {
+          "center": "my_flight",
+          "system_preset": "mission_overview"
+        }
+      },
+      {
+        "id": "1d4a78b5-3d0b-48fd-96b7-9c4237933c1e",
+        "ctype": "mission_step",
+        "title": "Ordnance",
+        "visible": true,
+        "section_key": "ordnance",
+        "source": "effective",
+        "text": "",
+        "rule": {
+          "context_window": "loadout",
+          "context_tab": "session-aircraft",
+          "context_lifecycle": "while_active"
+        }
+      },
+      {
+        "id": "6942d6df-e5d8-4d44-9991-0d02e640a782",
+        "ctype": "mission_step",
+        "title": "Domestics",
+        "visible": true,
+        "section_key": "domestics",
+        "source": "effective",
+        "text": "",
+        "rule": {
+          "center": "dep_airfield",
+          "range_nm": 2,
+          "map_auto_open": true
+        }
+      },
+      {
+        "id": "632f4097-5d03-4463-a3af-c9c3de79fa3a",
+        "ctype": "mission_step",
+        "title": "Plan Synch & deconflict",
+        "visible": true,
+        "section_key": "plan_synch",
+        "source": "static",
+        "text": "",
+        "rule": {}
+      }
+    ]
+  },
+  "fpln": {
+    "v": 2,
+    "secondary": {},
+    "final": {
+      "ts": 1795934255900,
+      "ts_vu": {
+        "c:1241": 1795934255900
+      },
+      "sec": {
+        "c:1241": {
+          "coords": [
+            [
+              0.021859866707317075,
+              0.013939915000000006
+            ],
+            [
+              0.021859866707317075,
+              0.011939927195121955
+            ],
+            [
+              0.02269986158536585,
+              0.012659922804878047
+            ],
+            [
+              0.023459856951219514,
+              0.0132199193902439
+            ],
+            [
+              0.024619849878048782,
+              0.014059914268292678
+            ],
+            [
+              0.02649983841463415,
+              0.015579904999999998
+            ],
+            [
+              0.025779842804878054,
+              0.01641989987804878
+            ],
+            [
+              0.023739855243902437,
+              0.016219901097560975
+            ],
+            [
+              0.023019859634146343,
+              0.01425991304878049
+            ],
+            [
+              0.021859866707317075,
+              0.013939915000000006
+            ],
+            [
+              0.022139864999999998,
+              0.015779903780487808
+            ]
+          ],
+          "wps": [
+            {
+              "action": 1,
+              "_new": false,
+              "wp_key": "oi:0"
+            },
+            {
+              "action": 0,
+              "_new": false,
+              "wp_key": "oi:1"
+            },
+            {
+              "action": 8,
+              "_new": false,
+              "wp_key": "oi:2"
+            },
+            {
+              "action": 2,
+              "_new": false,
+              "wp_key": "oi:3"
+            },
+            {
+              "action": 0,
+              "_new": false,
+              "wp_key": "oi:4"
+            },
+            {
+              "action": 16,
+              "_new": false,
+              "wp_key": "oi:5"
+            },
+            {
+              "action": 16,
+              "_new": false,
+              "wp_key": "oi:6"
+            },
+            {
+              "action": 0,
+              "_new": false,
+              "wp_key": "oi:7"
+            },
+            {
+              "action": 3,
+              "_new": false,
+              "wp_key": "oi:8"
+            },
+            {
+              "action": 7,
+              "_new": false,
+              "wp_key": "oi:9"
+            },
+            {
+              "action": 7,
+              "_new": false,
+              "wp_key": "oi:10"
+            }
+          ]
+        }
+      },
+      "orig": {},
+      "tle": {
+        "c:1241": {
+          "oi:2": {
+            "hold_min": 5,
+            "tos_ms": 29674036,
+            "tos_auto": true,
+            "tos_calc": 29674036
+          },
+          "oi:3": {
+            "tos_ms": 30058877,
+            "tos_auto": true
+          },
+          "oi:4": {
+            "tos_ms": 30223611,
+            "tos_auto": true
+          },
+          "oi:0": {
+            "tos_ms": 29321045,
+            "tos_auto": true,
+            "tos_calc": 29321045
+          },
+          "oi:1": {
+            "tos_ms": 29554888,
+            "tos_auto": true,
+            "tos_calc": 29554888
+          },
+          "oi:5": {
+            "tos_ms": 30600000,
+            "tos_auto": true,
+            "tos_calc": 30600000
+          },
+          "oi:6": {
+            "tos_ms": 30742626,
+            "tos_auto": true,
+            "tos_calc": 30742626
+          },
+          "oi:7": {
+            "tos_ms": 32150140,
+            "tos_auto": true,
+            "tos_calc": 32150140
+          },
+          "oi:8": {
+            "tos_ms": 32361529,
+            "tos_auto": true,
+            "tos_calc": 32361529
+          },
+          "oi:9": {
+            "tos_ms": 32483350,
+            "tos_auto": true,
+            "tos_calc": 32483350
+          }
+        }
+      }
+    },
+    "edits": {},
+    "slots": {},
+    "cam_gen": "27fe3951d5f19df6"
+  },
+  "dtc_stage": {
+    "stage": {
+      "IFF": {
+        "POS 0 WayPoint": "0",
+        "POS 1 WayPoint": "0"
+      },
+      "NAV OFFSETS": {
+        "OA1-1": "0.0,0,0",
+        "OA2-1": "0.0,0,0",
+        "OA1-6": "0.0,0,0",
+        "OA2-6": "0.0,0,0"
+      }
+    },
+    "managed": {
+      "NAV OFFSETS": {
+        "OA1-8": "0.0,0,0",
+        "OA2-8": "0.0,0,0"
+      }
+    },
+    "flight": [
+      20007,
+      1241,
+      1239,
+      "Gamble 1"
+    ]
+  }
+}
