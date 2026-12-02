@@ -1,0 +1,25 @@
+2026-12-02 06:31:30.210 | ========================================================================
+2026-12-02 06:31:30.210 | startup                  | FBB 1.106.47 — session 2026-12-02 06:31:30
+2026-12-02 06:31:30.210 | startup                  | Répertoire : C:\Falcon\Admin\Logiciels annexes\FBB\_internal
+2026-12-02 06:31:30.210 | startup                  | Python 3.14.5
+2026-12-02 06:31:30.210 | ========================================================================
+2026-12-02 06:31:30.211 | system                   | OS : Windows 11 10.0.26300, AMD64, 32 CPU, RAM 32 GB
+2026-12-02 06:31:30.222 | system                   | Machine : <masqué> / Intel64 Family 6 Model 183 Stepping 1, GenuineIntel
+2026-12-02 06:31:30.222 | registry                 | BMS baseDir : C:\Falcon\Falcon BMS 4.38
+2026-12-02 06:31:30.222 | registry                 | BMS theater : Korea KTO  pilot : Obe1
+2026-12-02 06:31:30.749 | mc_state                 | module chargé — prédicat MC unique (#222)
+2026-12-02 06:31:32.645 | parse_health             | TNG_OBE1.tac: records 30/30, bytes 19948/19948, rejects=0, exc=0, constr_err=0, first_desync=None
+2026-12-02 06:31:33.233 | dtc_mfd                  | event=read path=Obe1.ini mtime=2026-11-30 22:31:59 mfd=43/96
+2026-12-02 06:31:33.376 | bms_atc                  | 21 aérodromes avec marquage ATC dans C:\Falcon\Falcon BMS 4.38\Data\Terrdata\ATC
+2026-12-02 06:31:33.576 | fpln_wp                  | final vu=c:1241 ARRIVE 11 wp  src=restore  restauration disque (boot)
+2026-12-02 06:31:33.577 | telemetry                | ping OK v1.106.47 Windows 11 canal=prod → HTTP 200
+2026-12-02 06:31:33.789 | ato_departure            | resolved=1/1
+2026-12-02 06:31:36.786 | ato_departure            | resolved=1/1
+2026-12-02 06:31:38.481 | campaign_mods            | {'fpln': 3, 'loadout': 0, 'laser': 0, 'bullseye': 0, 'deletes': 0, 'packages': 0} sig=<empreinte masquée>
+2026-12-02 06:31:41.113 | fuel_plan                | avail=5920 atTurn=2814 bingo=3200 joker=3700 rtb=944 margin=-386 NO-GO
+2026-12-02 06:31:41.125 | radiomap_service         | radiomap path=C:\Falcon\Falcon BMS 4.38\Data\Campaign\RadioMap.dat entries=1530 (campaigndir)
+2026-12-02 06:31:41.126 | mission_support          | awacs: bms nearest vu=20008
+2026-12-02 06:31:42.277 | mission_support          | tanker: bms nearest vu=20011
+2026-12-02 06:31:42.278 | radiomap_service         | radiomap path=C:\Falcon\Falcon BMS 4.38\Data\Campaign\RadioMap.dat entries=1530 (campaigndir)
+2026-12-02 06:31:42.278 | package_comms            | tactical ch=6 primary=Gamble 1 uhf=390.925
+2026-12-02 06:31:42.380 | dtc_render               | path=Obe1.ini n_stpt=24 n_lines=18 n_ppt=0 n_dpi=0 n_divert=3 n_sections=12 hash=68fbe3c6
