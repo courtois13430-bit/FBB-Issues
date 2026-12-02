@@ -1,0 +1,212 @@
+06:31:29.686 INFO     fbb.web.launcher       | Session log : C:\Falcon\Admin\Logiciels annexes\FBB\_internal\Log\fbb_log_20261202_063129.txt
+06:31:29.686 INFO     fbb.web.launcher       | FBB version : 1.106.47
+06:31:29.687 INFO     fbb.web.launcher       | Icône fenêtre : C:\Falcon\Admin\Logiciels annexes\FBB\_internal\Art\FBB.ico
+06:31:29.743 INFO     fbb.web.launcher       | TLS : truststore actif (vérification via magasin Windows)
+06:31:29.788 WARNING  fbb.license            | Licence liée à une empreinte héritée (4FD0-33FB-FE2E) — acceptée. Empreinte actuelle : CAD2-8830-D9AD. Demande une licence régénérée à Obe1 pour repasser sur la vérification rapide.
+06:31:30.204 DEBUG    fbb.license            | Révocation check OK (GitHub)
+06:31:30.204 INFO     fbb.license            | Licence valide — Obe1, expire 2030-01-01
+06:31:30.204 INFO     fbb.license_gate       | Licence OK — Obe1 (expire 2030-01-01)
+06:31:30.208 INFO     fbb.web.launcher       | Log : 3 ancien(s) fichier(s) purgé(s) (rétention 30 par famille, FBB_LOG_RETENTION pour ajuster)
+06:31:30.223 INFO     fbb.web.launcher       | Démarrage uvicorn sur 127.0.0.1:8765
+06:31:30.253 DEBUG    fbb.web.launcher       | Splash : 774x790 @ (893,325) — file:///C:/Users/ADMINI~1/AppData/Local/Temp/fbb_splash_0ub4ownm.html
+06:31:30.832 DEBUG    fbb.web.launcher       | Taille de naissance "splash" : 759x752 → 774x790 (bordure pywebview)
+06:31:31.936 DEBUG    asyncio                | Using proactor: IocpProactor
+06:31:31.962 INFO     uvicorn.error          | Started server process [16608]
+06:31:31.962 INFO     uvicorn.error          | Waiting for application startup.
+06:31:31.965 INFO     fbb.web                | Bootstrap AppContext…
+06:31:31.992 INFO     fbb.web.context        | Session précédente : cam=C:\Falcon\Falcon BMS 4.38\Data\Add-On LKTO-\Campaign\EN04a.cam html=C:\Falcon\Admin\Briefing\2026-09-06_213112_briefing.html
+06:31:32.412 INFO     fbb.web.context        | UCD 615 entries, VCD 452 entries
+06:31:32.645 DEBUG    utils.parse_health     | parse OK — TNG_OBE1.tac: records 30/30, bytes 19948/19948, rejects=0, exc=0, constr_err=0, first_desync=None
+06:31:33.027 INFO     fbb.web.context        | theater_objects : 7 objectif(s) reposé(s) sur l'ancre du .obj (≠ CampObjData.XML)
+06:31:33.028 INFO     fbb.web.context        | Theater objects validés (Korea KTO) : 5999 objets, recouvrement noms 49/49 [objectives_Korea_KTO.json]
+06:31:33.233 INFO     fbb.web.context        | INI DTC chargé : 17 sections
+06:31:33.235 INFO     fbb.web.context        | MissionData : surcouche théâtre appliquée — 485 valeurs sur 50 missions (MissionData_XX.XML)
+06:31:33.359 INFO     fbb.web.context        | Terrain DB chargée
+06:31:33.360 INFO     fbb.web.context        | HiresTileCache initialise : C:\Falcon\Falcon BMS 4.38\Data\TerrData\Korea\NewTerrain\Photoreal\16K (calibrated=True, echelle=16K+4K)
+06:31:33.363 INFO     fbb.web.context        | HiresOverlayCache initialise : C:\Falcon\Falcon BMS 4.38\Data\TerrData\Korea\NewTerrain\Photoreal\Hires\Day (1643 tuiles)
+06:31:33.376 INFO     fbb.web.context        | Airports (Korea KTO) : 87 aérodromes
+06:31:33.377 INFO     fbb.web.context        | désignation ⭐ Mon Vol restaurée du sidecar : Gamble 1 (vu=20007)
+06:31:33.384 INFO     fbb.web.context        | Context chargé : 30 units, 49 objectives depuis TNG_OBE1.tac
+06:31:33.384 INFO     fbb.web.context        | [perf] build_context 30 unités, 49 objectifs, 5999 theater_objects en 1419 ms — TNG_OBE1.tac
+06:31:33.384 INFO     fbb.web.context        | Palette équipes BMS (Korea KTO) : {1: '#00F800', 2: '#00F8F8', 3: '#885018', 4: '#F8A800', 5: '#F8F800', 6: '#F80000', 7: '#388088'}
+06:31:33.385 INFO     fbb.web.map            | [bg-tiles] Chargement PNG kto en mémoire…
+06:31:33.385 DEBUG    fbb.recon              | RECON default : My Flight vu=20007 → RKTI
+06:31:33.387 INFO     utils.bms_rsc          | init_image_ids: 338 entrées chargées depuis C:\Falcon\Falcon BMS 4.38\Data\Art\Main\ImageIds.id
+06:31:33.388 INFO     utils.bms_rsc          | init_irc_map: 82 icônes IRC chargées depuis C:\Falcon\Falcon BMS 4.38\Data\Art\Resource\BluDark.idx
+06:31:33.495 INFO     fbb.web                | [perf] rsc_sprites 3983 + 656 theater en 110 ms
+06:31:33.573 INFO     fbb.web.online         | OnlineManager : boucle asyncio liée
+06:31:33.573 INFO     fbb.dpi                | DPI init depuis DTC : 0 items (target_83..98)
+06:31:33.576 INFO     fbb.fpln_state         | fpln_state restauré — 0 cam(s) pending, 1 cam(s) final, 0 cam(s) slots, 0 cam(s) overrides
+06:31:33.588 INFO     fbb.web.briefing       | BA sidecar restauré : 14 container(s)
+06:31:33.590 INFO     fbb.fpln_state         | [durée] fpln_state.persist 2.0 ms
+06:31:33.591 INFO     fbb.fpln_state         | FPLN sidecar restauré (v2) : 0 pending, 5 final, 0 overrides, 0 mémoire(s)
+06:31:33.591 INFO     fbb.mission_sidecar    | Sidecar restauré : C:\Falcon\Falcon BMS 4.38\Data\Campaign\TNG_OBE1.fbbmiss
+06:31:33.600 WARNING  fbb.web.mission        | _retime_route: Gamble 1 segment [0,3] contient un temps sur station — non re-daté. BMS y produit une route incohérente (mesuré TC06_k1) ; on ne le reproduit pas.
+06:31:33.604 INFO     fbb.web.stall          | [gel] chien de garde armé : seuil 2.0 s
+06:31:33.607 INFO     uvicorn.error          | Application startup complete.
+06:31:33.610 INFO     uvicorn.error          | Uvicorn running on http://127.0.0.1:8765 (Press CTRL+C to quit)
+06:31:33.710 INFO     fbb.recon.cache        | RECON prewarm : Korea KTO déjà chauds
+06:31:33.784 INFO     fbb.web.launcher       | [SPLASH] ── Phase 1 : pré-chargement données mission…
+06:31:33.785 DEBUG    fbb.web.launcher       | Splash update OK : Chargement des données mission… 30%
+06:31:33.823 INFO     uvicorn.access         | 127.0.0.1:60971 - "GET /api/dashboard HTTP/1.1" 200
+06:31:33.824 INFO     fbb.web.launcher       | [SPLASH] ── Phase 1 OK  0.04 s
+06:31:33.824 INFO     fbb.web.launcher       | [SPLASH] ── Phase 2 : pré-chargement fond carte SITAC…
+06:31:33.825 DEBUG    fbb.web.launcher       | Splash update OK : Chargement fond carte SITAC… 65%
+06:31:33.828 INFO     uvicorn.access         | 127.0.0.1:60972 - "GET /api/map/background HTTP/1.1" 200
+06:31:33.829 INFO     fbb.web.launcher       | [SPLASH] Fond carte : pré-génération 13 tuiles (z13+z14)…
+06:31:33.832 INFO     uvicorn.access         | 127.0.0.1:60973 - "GET /api/map/bg/kto_820_3358720_r2/13/4096/4095.jpg HTTP/1.1" 200
+06:31:33.833 DEBUG    fbb.web.launcher       | [SPLASH] Tuile ok z13/4096/4095  0.00 s
+06:31:33.835 INFO     fbb.web.map            | [bg-tiles] Tuile demandée : kto z=13 x=4096 y=4096 (ctx.theater_key=kto)
+06:31:33.936 DEBUG    fbb.recon              | RECON default : My Flight vu=20007 → RKTI
+06:31:33.950 INFO     fbb.recon              | World index : 5998 objectifs ancrés
+06:31:35.622 INFO     fbb.recon              | RECON prewarm textures RKTI : 79 texture(s), 40 Mo en cache
+06:31:36.577 INFO     fbb.web.map            | [perf] bg_png_decode kto 16384x16384 en 3192 ms, résident ~768 Mo RAM
+06:31:36.578 DEBUG    fbb.web.map            | [bg-tiles] Tuile hors emprise : z=13 x=4096 y=4096
+06:31:36.578 INFO     fbb.web                | [perf] http GET /api/map/bg/kto_820_3358720_r2/13/4096/4096.jpg 2744 ms
+06:31:36.578 INFO     uvicorn.access         | 127.0.0.1:60974 - "GET /api/map/bg/kto_820_3358720_r2/13/4096/4096.jpg HTTP/1.1" 404
+06:31:36.578 DEBUG    fbb.web.launcher       | [SPLASH] Tuile hors champ z13/4096/4096 : HTTP Error 404: Not Found
+06:31:36.580 INFO     fbb.web.map            | [bg-tiles] Tuile demandée : kto z=13 x=4097 y=4095 (ctx.theater_key=kto)
+06:31:36.580 DEBUG    fbb.web.map            | [bg-tiles] Tuile hors emprise : z=13 x=4097 y=4095
+06:31:36.580 INFO     uvicorn.access         | 127.0.0.1:60977 - "GET /api/map/bg/kto_820_3358720_r2/13/4097/4095.jpg HTTP/1.1" 404
+06:31:36.581 DEBUG    fbb.web.launcher       | [SPLASH] Tuile hors champ z13/4097/4095 : HTTP Error 404: Not Found
+06:31:36.582 INFO     fbb.web.map            | [bg-tiles] Tuile demandée : kto z=13 x=4097 y=4096 (ctx.theater_key=kto)
+06:31:36.582 DEBUG    fbb.web.map            | [bg-tiles] Tuile hors emprise : z=13 x=4097 y=4096
+06:31:36.583 INFO     uvicorn.access         | 127.0.0.1:60978 - "GET /api/map/bg/kto_820_3358720_r2/13/4097/4096.jpg HTTP/1.1" 404
+06:31:36.583 DEBUG    fbb.web.launcher       | [SPLASH] Tuile hors champ z13/4097/4096 : HTTP Error 404: Not Found
+06:31:36.585 INFO     uvicorn.access         | 127.0.0.1:60979 - "GET /api/map/bg/kto_820_3358720_r2/14/8192/8190.jpg HTTP/1.1" 200
+06:31:36.585 DEBUG    fbb.web.launcher       | [SPLASH] Tuile ok z14/8192/8190  0.00 s
+06:31:36.587 INFO     uvicorn.access         | 127.0.0.1:60980 - "GET /api/map/bg/kto_820_3358720_r2/14/8192/8191.jpg HTTP/1.1" 200
+06:31:36.588 DEBUG    fbb.web.launcher       | [SPLASH] Tuile ok z14/8192/8191  0.00 s
+06:31:36.589 INFO     fbb.web.map            | [bg-tiles] Tuile demandée : kto z=14 x=8192 y=8192 (ctx.theater_key=kto)
+06:31:36.589 DEBUG    fbb.web.map            | [bg-tiles] Tuile hors emprise : z=14 x=8192 y=8192
+06:31:36.589 INFO     uvicorn.access         | 127.0.0.1:60981 - "GET /api/map/bg/kto_820_3358720_r2/14/8192/8192.jpg HTTP/1.1" 404
+06:31:36.589 DEBUG    fbb.web.launcher       | [SPLASH] Tuile hors champ z14/8192/8192 : HTTP Error 404: Not Found
+06:31:36.591 INFO     uvicorn.access         | 127.0.0.1:60982 - "GET /api/map/bg/kto_820_3358720_r2/14/8193/8190.jpg HTTP/1.1" 200
+06:31:36.592 DEBUG    fbb.web.launcher       | [SPLASH] Tuile ok z14/8193/8190  0.00 s
+06:31:36.593 INFO     uvicorn.access         | 127.0.0.1:60983 - "GET /api/map/bg/kto_820_3358720_r2/14/8193/8191.jpg HTTP/1.1" 200
+06:31:36.594 DEBUG    fbb.web.launcher       | [SPLASH] Tuile ok z14/8193/8191  0.00 s
+06:31:36.595 INFO     fbb.web.map            | [bg-tiles] Tuile demandée : kto z=14 x=8193 y=8192 (ctx.theater_key=kto)
+06:31:36.595 DEBUG    fbb.web.map            | [bg-tiles] Tuile hors emprise : z=14 x=8193 y=8192
+06:31:36.595 INFO     uvicorn.access         | 127.0.0.1:60984 - "GET /api/map/bg/kto_820_3358720_r2/14/8193/8192.jpg HTTP/1.1" 404
+06:31:36.596 DEBUG    fbb.web.launcher       | [SPLASH] Tuile hors champ z14/8193/8192 : HTTP Error 404: Not Found
+06:31:36.597 INFO     fbb.web.map            | [bg-tiles] Tuile demandée : kto z=14 x=8194 y=8190 (ctx.theater_key=kto)
+06:31:36.597 DEBUG    fbb.web.map            | [bg-tiles] Tuile hors emprise : z=14 x=8194 y=8190
+06:31:36.597 INFO     uvicorn.access         | 127.0.0.1:60985 - "GET /api/map/bg/kto_820_3358720_r2/14/8194/8190.jpg HTTP/1.1" 404
+06:31:36.597 DEBUG    fbb.web.launcher       | [SPLASH] Tuile hors champ z14/8194/8190 : HTTP Error 404: Not Found
+06:31:36.599 INFO     fbb.web.map            | [bg-tiles] Tuile demandée : kto z=14 x=8194 y=8191 (ctx.theater_key=kto)
+06:31:36.599 DEBUG    fbb.web.map            | [bg-tiles] Tuile hors emprise : z=14 x=8194 y=8191
+06:31:36.599 INFO     uvicorn.access         | 127.0.0.1:60986 - "GET /api/map/bg/kto_820_3358720_r2/14/8194/8191.jpg HTTP/1.1" 404
+06:31:36.599 DEBUG    fbb.web.launcher       | [SPLASH] Tuile hors champ z14/8194/8191 : HTTP Error 404: Not Found
+06:31:36.601 INFO     fbb.web.map            | [bg-tiles] Tuile demandée : kto z=14 x=8194 y=8192 (ctx.theater_key=kto)
+06:31:36.601 DEBUG    fbb.web.map            | [bg-tiles] Tuile hors emprise : z=14 x=8194 y=8192
+06:31:36.601 INFO     uvicorn.access         | 127.0.0.1:60987 - "GET /api/map/bg/kto_820_3358720_r2/14/8194/8192.jpg HTTP/1.1" 404
+06:31:36.601 DEBUG    fbb.web.launcher       | [SPLASH] Tuile hors champ z14/8194/8192 : HTTP Error 404: Not Found
+06:31:36.601 INFO     fbb.web.launcher       | [SPLASH] Fond carte : 5/13 tuiles cachées — 2.77 s total
+06:31:36.602 INFO     fbb.web.launcher       | [SPLASH] ── Phase 2 OK  2.78 s
+06:31:36.602 INFO     fbb.web.launcher       | [SPLASH] ── Phase 3 : ouverture dashboard…
+06:31:36.602 DEBUG    fbb.web.launcher       | Splash update OK : Ouverture… 90%
+06:31:36.602 INFO     fbb.web.launcher       | Ouverture fenêtre Dashboard → http://127.0.0.1:8765/dashboard.html
+06:31:36.636 DEBUG    fbb.web.launcher       | Taille de naissance "dashboard" : 445x634 → 460x672 (bordure pywebview)
+06:31:36.687 INFO     uvicorn.access         | 127.0.0.1:51676 - "GET /dashboard.html HTTP/1.1" 200
+06:31:36.706 INFO     uvicorn.access         | 127.0.0.1:51676 - "GET /fbb-tokens.css HTTP/1.1" 200
+06:31:36.707 INFO     uvicorn.access         | 127.0.0.1:60067 - "GET /fbb-buttons.css HTTP/1.1" 200
+06:31:36.708 INFO     uvicorn.access         | 127.0.0.1:49833 - "GET /utils.js HTTP/1.1" 200
+06:31:36.709 INFO     uvicorn.access         | 127.0.0.1:52408 - "GET /js/debrief-prefstore.js HTTP/1.1" 200
+06:31:36.710 INFO     uvicorn.access         | 127.0.0.1:52711 - "GET /fbb-tuto.css HTTP/1.1" 200
+06:31:36.710 INFO     uvicorn.access         | 127.0.0.1:54720 - "GET /fbb-tooltips.css HTTP/1.1" 200
+06:31:36.719 INFO     uvicorn.access         | 127.0.0.1:51676 - "GET /js/i18n.js?v=20261012b HTTP/1.1" 200
+06:31:36.723 INFO     uvicorn.access         | 127.0.0.1:52408 - "GET /js/fbb-plan-sync.js?v=20261014a HTTP/1.1" 200
+06:31:36.723 INFO     uvicorn.access         | 127.0.0.1:60067 - "GET /js/fbb-dialog.js HTTP/1.1" 200
+06:31:36.724 INFO     uvicorn.access         | 127.0.0.1:49833 - "GET /js/fbb-poll.js HTTP/1.1" 200
+06:31:36.725 INFO     uvicorn.access         | 127.0.0.1:54720 - "GET /js/dashboard-presence.js HTTP/1.1" 200
+06:31:36.726 INFO     uvicorn.access         | 127.0.0.1:52711 - "GET /js/mfd-msg.js?v=20261013a HTTP/1.1" 200
+06:31:36.729 INFO     uvicorn.access         | 127.0.0.1:63582 - "GET /api/debrief/prefs HTTP/1.1" 200
+06:31:36.737 INFO     uvicorn.access         | 127.0.0.1:52408 - "GET /js/knb-print-report.js?v=20261013a HTTP/1.1" 200
+06:31:36.739 INFO     uvicorn.access         | 127.0.0.1:63582 - "GET /js/dash-save-wipe.js?v=20261031a HTTP/1.1" 200
+06:31:36.740 INFO     uvicorn.access         | 127.0.0.1:60067 - "GET /js/knb-mission-map-prep.js?v=20261128a HTTP/1.1" 200
+06:31:36.741 INFO     uvicorn.access         | 127.0.0.1:54720 - "GET /js/dash-editor.js?v=20261108a HTTP/1.1" 200
+06:31:36.741 INFO     uvicorn.access         | 127.0.0.1:49833 - "GET /js/te-tac-browser.js HTTP/1.1" 200
+06:31:36.742 INFO     uvicorn.access         | 127.0.0.1:52711 - "GET /js/dash-mode-switch.js?v=20261108a HTTP/1.1" 200
+06:31:36.752 INFO     uvicorn.access         | 127.0.0.1:63582 - "GET /js/dash-import-banner.js?v=20261101a HTTP/1.1" 200
+06:31:36.754 INFO     uvicorn.access         | 127.0.0.1:60067 - "GET /assets/ui/FBB_Main_UI_web_v5.png?v=20261009a HTTP/1.1" 304
+06:31:36.754 INFO     uvicorn.access         | 127.0.0.1:49833 - "GET /assets/ui/FBB_Debrief_band_v2.png?v=20261009a HTTP/1.1" 304
+06:31:36.762 INFO     uvicorn.access         | 127.0.0.1:49833 - "POST /api/fbb/light/dashboard_visible HTTP/1.1" 200
+06:31:36.768 INFO     uvicorn.access         | 127.0.0.1:60067 - "GET /js/win-keys.js HTTP/1.1" 200
+06:31:36.769 INFO     uvicorn.access         | 127.0.0.1:54720 - "GET /api/health HTTP/1.1" 200
+06:31:36.769 INFO     uvicorn.access         | 127.0.0.1:51676 - "GET /js/fbb-tooltips.js?v=20261008a HTTP/1.1" 200
+06:31:36.770 INFO     uvicorn.access         | 127.0.0.1:63582 - "GET /js/fbb-pointer.js?v=20261013a HTTP/1.1" 200
+06:31:36.770 INFO     uvicorn.access         | 127.0.0.1:52711 - "GET /js/fbb-tuto.js?v=20261013a HTTP/1.1" 200
+06:31:36.779 INFO     uvicorn.error          | 127.0.0.1:63047 - "WebSocket /ws" [accepted]
+06:31:36.779 DEBUG    fbb.ws                 | WS connect — 1 clients
+06:31:36.779 INFO     uvicorn.error          | connection open
+06:31:36.802 INFO     uvicorn.access         | 127.0.0.1:51676 - "GET /api/fbb_mode HTTP/1.1" 200
+06:31:36.803 INFO     uvicorn.access         | 127.0.0.1:52711 - "GET /api/dashboard HTTP/1.1" 200
+06:31:36.806 INFO     uvicorn.access         | 127.0.0.1:63582 - "GET /api/setup/prefs HTTP/1.1" 200
+06:31:36.809 INFO     uvicorn.access         | 127.0.0.1:54720 - "GET /api/online/status HTTP/1.1" 200
+06:31:36.810 INFO     uvicorn.access         | 127.0.0.1:52408 - "GET /fbb-pointer.css HTTP/1.1" 200
+06:31:36.811 INFO     uvicorn.access         | 127.0.0.1:60067 - "GET /api/fbb/light HTTP/1.1" 200
+06:31:36.813 INFO     uvicorn.access         | 127.0.0.1:52711 - "GET /api/online/pointer/state HTTP/1.1" 200
+06:31:36.814 INFO     uvicorn.access         | 127.0.0.1:49833 - "GET /api/telemetry/status HTTP/1.1" 200
+06:31:36.817 INFO     uvicorn.access         | 127.0.0.1:51676 - "GET /api/setup/prefs HTTP/1.1" 200
+06:31:36.821 INFO     uvicorn.access         | 127.0.0.1:63582 - "GET /api/fbb_mode HTTP/1.1" 200
+06:31:36.832 INFO     uvicorn.access         | 127.0.0.1:54720 - "GET /api/fbb_mode/memo HTTP/1.1" 200
+06:31:36.838 INFO     uvicorn.access         | 127.0.0.1:60067 - "GET /api/dtc/import/sources HTTP/1.1" 200
+06:31:36.838 INFO     uvicorn.access         | 127.0.0.1:49833 - "GET /api/kneeboard/print_state HTTP/1.1" 200
+06:31:36.842 INFO     fbb.web.ui             | UI »» prefetch/start         t=0ms
+06:31:36.845 INFO     uvicorn.access         | 127.0.0.1:63582 - "POST /api/debug/log HTTP/1.1" 200
+06:31:36.847 INFO     uvicorn.access         | 127.0.0.1:51676 - "GET /api/map/background HTTP/1.1" 200
+06:31:36.848 INFO     uvicorn.access         | 127.0.0.1:54720 - "GET /api/update/pending HTTP/1.1" 200
+06:31:36.852 INFO     uvicorn.access         | 127.0.0.1:60067 - "GET /api/pilot_logo?v=<empreinte masquée> HTTP/1.1" 200
+06:31:36.860 INFO     uvicorn.access         | 127.0.0.1:51676 - "GET /api/dashboard/airframe_badge.png?k=TNG_OBE1%7CGamble%201 HTTP/1.1" 204
+06:31:36.860 INFO     fbb.web.ui             | UI »» prefetch/launched      t=40ms n=1 theater=kto
+06:31:36.861 INFO     uvicorn.access         | 127.0.0.1:54720 - "POST /api/debug/log HTTP/1.1" 200
+06:31:37.016 INFO     uvicorn.access         | 127.0.0.1:51676 - "GET /assets/theater/Korea/KoreaWhite.png HTTP/1.1" 304
+06:31:37.164 INFO     fbb.web.ui             | UI »» prefetch/img_done      t=211ms dt=170ms url=/assets/theater/Korea/KoreaWhite.png
+06:31:37.164 INFO     uvicorn.access         | 127.0.0.1:51676 - "POST /api/debug/log HTTP/1.1" 200
+06:31:37.530 DEBUG    fbb.web.launcher       | window_layout.json sauvegardé (30 fenêtres)
+06:31:38.080 INFO     fbb.web                | [perf] http GET /api/update/check 1223 ms
+06:31:38.096 INFO     uvicorn.access         | 127.0.0.1:63582 - "GET /api/update/check HTTP/1.1" 200
+06:31:38.497 INFO     fbb.campaign_mods      | [durée] build_campaign_mods 1658.2 ms
+06:31:38.615 INFO     fbb.web                | [perf] http GET /api/mission/save_campaign_state 1794 ms
+06:31:38.626 INFO     uvicorn.access         | 127.0.0.1:52408 - "GET /api/mission/save_campaign_state HTTP/1.1" 200
+06:31:40.088 DEBUG    utils.bms_rsc          | bms_rsc: loaded 294 icons from Patches
+06:31:40.096 INFO     fbb.web                | [perf] http GET /api/loadout3d/crew_art/patch/70062 3251 ms
+06:31:40.097 INFO     uvicorn.access         | 127.0.0.1:49833 - "GET /api/loadout3d/crew_art/patch/70062 HTTP/1.1" 200
+06:31:40.113 INFO     uvicorn.access         | 127.0.0.1:49833 - "GET /favicon.ico HTTP/1.1" 404
+06:31:40.870 INFO     uvicorn.access         | 127.0.0.1:49833 - "GET /api/fbb/light HTTP/1.1" 200
+06:31:42.046 INFO     uvicorn.access         | 127.0.0.1:49833 - "GET /api/online/status HTTP/1.1" 200
+06:31:42.280 DEBUG    utils.bms_cam_meta     | plan Link 16 .l16.txtpb absent : C:\Falcon\Falcon BMS 4.38\Data\Campaign\TNG_OBE1.l16.txtpb
+06:31:42.375 DEBUG    utils.bms_cam_meta     | plan IFF .iff absent : C:\Falcon\Falcon BMS 4.38\Data\Campaign\TNG_OBE1.iff
+06:31:42.384 INFO     fbb.web                | [perf] http GET /api/dtc/pending 5566 ms
+06:31:42.384 INFO     uvicorn.access         | 127.0.0.1:52711 - "GET /api/dtc/pending HTTP/1.1" 200
+06:31:44.884 INFO     uvicorn.access         | 127.0.0.1:52711 - "GET /api/fbb/light HTTP/1.1" 200
+06:31:47.050 INFO     uvicorn.access         | 127.0.0.1:52711 - "GET /api/online/status HTTP/1.1" 200
+06:31:48.899 INFO     uvicorn.access         | 127.0.0.1:63260 - "GET /api/fbb/light HTTP/1.1" 200
+06:31:48.931 INFO     fbb.web                | [perf] http POST /api/report/snapshot 486 ms
+06:31:48.932 INFO     uvicorn.access         | 127.0.0.1:52711 - "POST /api/report/snapshot HTTP/1.1" 200
+06:31:48.950 DEBUG    fbb.web.launcher       | Taille de naissance "report" : 505x590 → 520x628 (bordure pywebview)
+06:31:48.991 INFO     uvicorn.access         | 127.0.0.1:52711 - "GET /report.html?reporter=Obe1&origin_page=FBB%20%E2%80%94%20Dashboard&origin_area=dashboard HTTP/1.1" 200
+06:31:49.011 INFO     uvicorn.access         | 127.0.0.1:52711 - "GET /fbb-tokens.css HTTP/1.1" 200
+06:31:49.011 INFO     uvicorn.access         | 127.0.0.1:63260 - "GET /theme.js?v=20261014a HTTP/1.1" 200
+06:31:49.012 INFO     uvicorn.access         | 127.0.0.1:61161 - "GET /fbb-buttons.css HTTP/1.1" 200
+06:31:49.013 INFO     uvicorn.access         | 127.0.0.1:57335 - "GET /js/fbb-drag-guard.js HTTP/1.1" 200
+06:31:49.013 INFO     uvicorn.access         | 127.0.0.1:49378 - "GET /utils.js HTTP/1.1" 200
+06:31:49.013 INFO     uvicorn.access         | 127.0.0.1:56919 - "GET /js/i18n.js?v=20261028a HTTP/1.1" 200
+06:31:49.018 INFO     uvicorn.access         | 127.0.0.1:52711 - "GET /js/fbb-pointer.js?v=20261013a HTTP/1.1" 200
+06:31:49.028 INFO     uvicorn.access         | 127.0.0.1:56919 - "GET /fbb-pointer.css HTTP/1.1" 200
+06:31:49.029 INFO     uvicorn.access         | 127.0.0.1:57335 - "GET /api/online/pointer/state HTTP/1.1" 200
+06:31:49.030 INFO     uvicorn.access         | 127.0.0.1:49378 - "GET /api/setup/prefs HTTP/1.1" 200
+06:31:49.030 INFO     uvicorn.access         | 127.0.0.1:52711 - "GET /api/setup/prefs HTTP/1.1" 200
+06:31:49.045 INFO     uvicorn.access         | 127.0.0.1:49378 - "GET /api/report/config HTTP/1.1" 200
+06:31:49.076 INFO     uvicorn.access         | 127.0.0.1:49378 - "POST /api/report/snapshot?reuse=1 HTTP/1.1" 200
+06:31:49.100 DEBUG    fbb.web.launcher       | native pywebview: resize "report" tid=Thread-23 (_call) w=520 h=643
+06:31:49.915 DEBUG    fbb.web.launcher       | window_layout.json sauvegardé (30 fenêtres)
+06:31:51.532 INFO     uvicorn.error          | 127.0.0.1:56036 - "WebSocket /ws" [accepted]
+06:31:51.532 DEBUG    fbb.ws                 | WS connect — 2 clients
+06:31:51.532 INFO     uvicorn.error          | connection open
+06:31:52.063 INFO     uvicorn.access         | 127.0.0.1:49378 - "GET /api/online/status HTTP/1.1" 200
+06:31:52.911 INFO     uvicorn.access         | 127.0.0.1:49378 - "GET /api/fbb/light HTTP/1.1" 200
+06:31:56.917 INFO     uvicorn.access         | 127.0.0.1:49378 - "GET /api/fbb/light HTTP/1.1" 200
+06:31:57.067 INFO     uvicorn.access         | 127.0.0.1:49378 - "GET /api/online/status HTTP/1.1" 200
+06:32:00.928 INFO     uvicorn.access         | 127.0.0.1:49378 - "GET /api/fbb/light HTTP/1.1" 200
+06:32:02.078 INFO     uvicorn.access         | 127.0.0.1:49378 - "GET /api/online/status HTTP/1.1" 200
