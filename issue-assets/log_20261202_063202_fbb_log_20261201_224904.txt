@@ -1,0 +1,605 @@
+22:49:04.118 INFO     fbb.web.launcher       | Session log : C:\Falcon\Admin\Logiciels annexes\FBB\_internal\Log\fbb_log_20261201_224904.txt
+22:49:04.118 INFO     fbb.web.launcher       | FBB version : 1.106.47
+22:49:04.120 INFO     fbb.web.launcher       | Icône fenêtre : C:\Falcon\Admin\Logiciels annexes\FBB\_internal\Art\FBB.ico
+22:49:04.167 INFO     fbb.web.launcher       | TLS : truststore actif (vérification via magasin Windows)
+22:49:04.208 WARNING  fbb.license            | Licence liée à une empreinte héritée (4FD0-33FB-FE2E) — acceptée. Empreinte actuelle : CAD2-8830-D9AD. Demande une licence régénérée à Obe1 pour repasser sur la vérification rapide.
+22:49:04.210 INFO     fbb.license            | Licence valide — Obe1, expire 2030-01-01
+22:49:04.210 INFO     fbb.license_gate       | Licence OK — Obe1 (expire 2030-01-01)
+22:49:04.214 INFO     fbb.web.launcher       | Log : 7 ancien(s) fichier(s) purgé(s) (rétention 30 par famille, FBB_LOG_RETENTION pour ajuster)
+22:49:04.227 INFO     fbb.web.launcher       | Démarrage uvicorn sur 127.0.0.1:8765
+22:49:04.258 DEBUG    fbb.web.launcher       | Splash : 774x790 @ (893,325) — file:///C:/Users/ADMINI~1/AppData/Local/Temp/fbb_splash_13si3snf.html
+22:49:04.853 DEBUG    fbb.web.launcher       | Taille de naissance "splash" : 759x752 → 774x790 (bordure pywebview)
+22:49:05.698 DEBUG    asyncio                | Using proactor: IocpProactor
+22:49:05.722 INFO     uvicorn.error          | Started server process [14260]
+22:49:05.722 INFO     uvicorn.error          | Waiting for application startup.
+22:49:05.722 INFO     fbb.web                | Bootstrap AppContext…
+22:49:05.750 INFO     fbb.web.context        | Session précédente : cam=C:\Falcon\Falcon BMS 4.38\Data\Add-On LKTO-\Campaign\EN04a.cam html=C:\Falcon\Admin\Briefing\2026-09-06_213112_briefing.html
+22:49:06.074 INFO     fbb.web.context        | UCD 615 entries, VCD 452 entries
+22:49:06.274 DEBUG    utils.parse_health     | parse OK — TNG_OBE1.tac: records 30/30, bytes 19948/19948, rejects=0, exc=0, constr_err=0, first_desync=None
+22:49:06.652 INFO     fbb.web.context        | theater_objects : 7 objectif(s) reposé(s) sur l'ancre du .obj (≠ CampObjData.XML)
+22:49:06.652 INFO     fbb.web.context        | Theater objects validés (Korea KTO) : 5999 objets, recouvrement noms 49/49 [objectives_Korea_KTO.json]
+22:49:06.793 INFO     fbb.web.context        | INI DTC chargé : 17 sections
+22:49:06.794 INFO     fbb.web.context        | MissionData : surcouche théâtre appliquée — 485 valeurs sur 50 missions (MissionData_XX.XML)
+22:49:06.886 INFO     fbb.web.context        | Terrain DB chargée
+22:49:06.887 INFO     fbb.web.context        | HiresTileCache initialise : C:\Falcon\Falcon BMS 4.38\Data\TerrData\Korea\NewTerrain\Photoreal\16K (calibrated=True, echelle=16K+4K)
+22:49:06.890 INFO     fbb.web.context        | HiresOverlayCache initialise : C:\Falcon\Falcon BMS 4.38\Data\TerrData\Korea\NewTerrain\Photoreal\Hires\Day (1643 tuiles)
+22:49:06.899 INFO     fbb.web.context        | Airports (Korea KTO) : 87 aérodromes
+22:49:06.900 INFO     fbb.web.context        | désignation ⭐ Mon Vol restaurée du sidecar : Gamble 1 (vu=20007)
+22:49:06.905 INFO     fbb.web.context        | Context chargé : 30 units, 49 objectives depuis TNG_OBE1.tac
+22:49:06.905 INFO     fbb.web.context        | [perf] build_context 30 unités, 49 objectifs, 5999 theater_objects en 1183 ms — TNG_OBE1.tac
+22:49:06.905 INFO     fbb.web.context        | Palette équipes BMS (Korea KTO) : {1: '#00F800', 2: '#00F8F8', 3: '#885018', 4: '#F8A800', 5: '#F8F800', 6: '#F80000', 7: '#388088'}
+22:49:06.906 INFO     fbb.web.map            | [bg-tiles] Chargement PNG kto en mémoire…
+22:49:06.906 DEBUG    fbb.recon              | RECON default : My Flight vu=20007 → RKTI
+22:49:06.908 INFO     utils.bms_rsc          | init_image_ids: 338 entrées chargées depuis C:\Falcon\Falcon BMS 4.38\Data\Art\Main\ImageIds.id
+22:49:06.908 INFO     utils.bms_rsc          | init_irc_map: 82 icônes IRC chargées depuis C:\Falcon\Falcon BMS 4.38\Data\Art\Resource\BluDark.idx
+22:49:06.998 INFO     fbb.web                | [perf] rsc_sprites 3983 + 656 theater en 91 ms
+22:49:07.093 INFO     fbb.web.online         | OnlineManager : boucle asyncio liée
+22:49:07.094 INFO     fbb.dpi                | DPI init depuis DTC : 0 items (target_83..98)
+22:49:07.112 INFO     fbb.web.briefing       | BA sidecar restauré : 14 container(s)
+22:49:07.116 INFO     fbb.fpln_state         | [durée] fpln_state.persist 2.7 ms
+22:49:07.117 INFO     fbb.fpln_state         | FPLN sidecar restauré (v2) : 0 pending, 5 final, 0 overrides, 0 mémoire(s)
+22:49:07.117 INFO     fbb.mission_sidecar    | Sidecar restauré : C:\Falcon\Falcon BMS 4.38\Data\Campaign\TNG_OBE1.fbbmiss
+22:49:07.127 WARNING  fbb.web.mission        | _retime_route: Gamble 1 segment [0,3] contient un temps sur station — non re-daté. BMS y produit une route incohérente (mesuré TC06_k1) ; on ne le reproduit pas.
+22:49:07.132 INFO     fbb.web.stall          | [gel] chien de garde armé : seuil 2.0 s
+22:49:07.136 INFO     uvicorn.error          | Application startup complete.
+22:49:07.138 INFO     uvicorn.error          | Uvicorn running on http://127.0.0.1:8765 (Press CTRL+C to quit)
+22:49:07.376 INFO     fbb.web.launcher       | [SPLASH] ── Phase 1 : pré-chargement données mission…
+22:49:07.378 DEBUG    fbb.web.launcher       | Splash update OK : Chargement des données mission… 30%
+22:49:07.379 INFO     fbb.recon.cache        | RECON prewarm : Korea KTO déjà chauds
+22:49:07.422 INFO     uvicorn.access         | 127.0.0.1:63787 - "GET /api/dashboard HTTP/1.1" 200
+22:49:07.424 INFO     fbb.web.launcher       | [SPLASH] ── Phase 1 OK  0.05 s
+22:49:07.424 INFO     fbb.web.launcher       | [SPLASH] ── Phase 2 : pré-chargement fond carte SITAC…
+22:49:07.425 DEBUG    fbb.web.launcher       | Splash update OK : Chargement fond carte SITAC… 65%
+22:49:07.430 INFO     uvicorn.access         | 127.0.0.1:54120 - "GET /api/map/background HTTP/1.1" 200
+22:49:07.431 INFO     fbb.web.launcher       | [SPLASH] Fond carte : pré-génération 13 tuiles (z13+z14)…
+22:49:07.435 INFO     uvicorn.access         | 127.0.0.1:54121 - "GET /api/map/bg/kto_820_3358720_r2/13/4096/4095.jpg HTTP/1.1" 200
+22:49:07.438 DEBUG    fbb.web.launcher       | [SPLASH] Tuile ok z13/4096/4095  0.01 s
+22:49:07.440 INFO     fbb.web.map            | [bg-tiles] Tuile demandée : kto z=13 x=4096 y=4096 (ctx.theater_key=kto)
+22:49:07.566 DEBUG    fbb.recon              | RECON default : My Flight vu=20007 → RKTI
+22:49:07.591 INFO     fbb.recon              | World index : 5998 objectifs ancrés
+22:49:09.317 INFO     fbb.recon              | RECON prewarm textures RKTI : 79 texture(s), 40 Mo en cache
+22:49:10.704 INFO     fbb.web.map            | [perf] bg_png_decode kto 16384x16384 en 3798 ms, résident ~768 Mo RAM
+22:49:10.705 DEBUG    fbb.web.map            | [bg-tiles] Tuile hors emprise : z=13 x=4096 y=4096
+22:49:10.705 INFO     fbb.web                | [perf] http GET /api/map/bg/kto_820_3358720_r2/13/4096/4096.jpg 3265 ms
+22:49:10.705 INFO     uvicorn.access         | 127.0.0.1:54122 - "GET /api/map/bg/kto_820_3358720_r2/13/4096/4096.jpg HTTP/1.1" 404
+22:49:10.706 DEBUG    fbb.web.launcher       | [SPLASH] Tuile hors champ z13/4096/4096 : HTTP Error 404: Not Found
+22:49:10.708 INFO     fbb.web.map            | [bg-tiles] Tuile demandée : kto z=13 x=4097 y=4095 (ctx.theater_key=kto)
+22:49:10.709 DEBUG    fbb.web.map            | [bg-tiles] Tuile hors emprise : z=13 x=4097 y=4095
+22:49:10.709 INFO     uvicorn.access         | 127.0.0.1:59441 - "GET /api/map/bg/kto_820_3358720_r2/13/4097/4095.jpg HTTP/1.1" 404
+22:49:10.710 DEBUG    fbb.web.launcher       | [SPLASH] Tuile hors champ z13/4097/4095 : HTTP Error 404: Not Found
+22:49:10.713 INFO     fbb.web.map            | [bg-tiles] Tuile demandée : kto z=13 x=4097 y=4096 (ctx.theater_key=kto)
+22:49:10.713 DEBUG    fbb.web.map            | [bg-tiles] Tuile hors emprise : z=13 x=4097 y=4096
+22:49:10.713 INFO     uvicorn.access         | 127.0.0.1:59442 - "GET /api/map/bg/kto_820_3358720_r2/13/4097/4096.jpg HTTP/1.1" 404
+22:49:10.714 DEBUG    fbb.web.launcher       | [SPLASH] Tuile hors champ z13/4097/4096 : HTTP Error 404: Not Found
+22:49:10.717 INFO     uvicorn.access         | 127.0.0.1:59443 - "GET /api/map/bg/kto_820_3358720_r2/14/8192/8190.jpg HTTP/1.1" 200
+22:49:10.720 DEBUG    fbb.web.launcher       | [SPLASH] Tuile ok z14/8192/8190  0.01 s
+22:49:10.723 INFO     uvicorn.access         | 127.0.0.1:59444 - "GET /api/map/bg/kto_820_3358720_r2/14/8192/8191.jpg HTTP/1.1" 200
+22:49:10.725 DEBUG    fbb.web.launcher       | [SPLASH] Tuile ok z14/8192/8191  0.00 s
+22:49:10.727 INFO     fbb.web.map            | [bg-tiles] Tuile demandée : kto z=14 x=8192 y=8192 (ctx.theater_key=kto)
+22:49:10.727 DEBUG    fbb.web.map            | [bg-tiles] Tuile hors emprise : z=14 x=8192 y=8192
+22:49:10.728 INFO     uvicorn.access         | 127.0.0.1:59447 - "GET /api/map/bg/kto_820_3358720_r2/14/8192/8192.jpg HTTP/1.1" 404
+22:49:10.728 DEBUG    fbb.web.launcher       | [SPLASH] Tuile hors champ z14/8192/8192 : HTTP Error 404: Not Found
+22:49:10.732 INFO     uvicorn.access         | 127.0.0.1:59448 - "GET /api/map/bg/kto_820_3358720_r2/14/8193/8190.jpg HTTP/1.1" 200
+22:49:10.734 DEBUG    fbb.web.launcher       | [SPLASH] Tuile ok z14/8193/8190  0.01 s
+22:49:10.737 INFO     uvicorn.access         | 127.0.0.1:59449 - "GET /api/map/bg/kto_820_3358720_r2/14/8193/8191.jpg HTTP/1.1" 200
+22:49:10.739 DEBUG    fbb.web.launcher       | [SPLASH] Tuile ok z14/8193/8191  0.00 s
+22:49:10.741 INFO     fbb.web.map            | [bg-tiles] Tuile demandée : kto z=14 x=8193 y=8192 (ctx.theater_key=kto)
+22:49:10.742 DEBUG    fbb.web.map            | [bg-tiles] Tuile hors emprise : z=14 x=8193 y=8192
+22:49:10.742 INFO     uvicorn.access         | 127.0.0.1:59450 - "GET /api/map/bg/kto_820_3358720_r2/14/8193/8192.jpg HTTP/1.1" 404
+22:49:10.742 DEBUG    fbb.web.launcher       | [SPLASH] Tuile hors champ z14/8193/8192 : HTTP Error 404: Not Found
+22:49:10.744 INFO     fbb.web.map            | [bg-tiles] Tuile demandée : kto z=14 x=8194 y=8190 (ctx.theater_key=kto)
+22:49:10.745 DEBUG    fbb.web.map            | [bg-tiles] Tuile hors emprise : z=14 x=8194 y=8190
+22:49:10.745 INFO     uvicorn.access         | 127.0.0.1:59451 - "GET /api/map/bg/kto_820_3358720_r2/14/8194/8190.jpg HTTP/1.1" 404
+22:49:10.745 DEBUG    fbb.web.launcher       | [SPLASH] Tuile hors champ z14/8194/8190 : HTTP Error 404: Not Found
+22:49:10.748 INFO     fbb.web.map            | [bg-tiles] Tuile demandée : kto z=14 x=8194 y=8191 (ctx.theater_key=kto)
+22:49:10.748 DEBUG    fbb.web.map            | [bg-tiles] Tuile hors emprise : z=14 x=8194 y=8191
+22:49:10.748 INFO     uvicorn.access         | 127.0.0.1:59452 - "GET /api/map/bg/kto_820_3358720_r2/14/8194/8191.jpg HTTP/1.1" 404
+22:49:10.748 DEBUG    fbb.web.launcher       | [SPLASH] Tuile hors champ z14/8194/8191 : HTTP Error 404: Not Found
+22:49:10.751 INFO     fbb.web.map            | [bg-tiles] Tuile demandée : kto z=14 x=8194 y=8192 (ctx.theater_key=kto)
+22:49:10.751 DEBUG    fbb.web.map            | [bg-tiles] Tuile hors emprise : z=14 x=8194 y=8192
+22:49:10.751 INFO     uvicorn.access         | 127.0.0.1:59453 - "GET /api/map/bg/kto_820_3358720_r2/14/8194/8192.jpg HTTP/1.1" 404
+22:49:10.752 DEBUG    fbb.web.launcher       | [SPLASH] Tuile hors champ z14/8194/8192 : HTTP Error 404: Not Found
+22:49:10.752 INFO     fbb.web.launcher       | [SPLASH] Fond carte : 5/13 tuiles cachées — 3.32 s total
+22:49:10.752 INFO     fbb.web.launcher       | [SPLASH] ── Phase 2 OK  3.33 s
+22:49:10.752 INFO     fbb.web.launcher       | [SPLASH] ── Phase 3 : ouverture dashboard…
+22:49:10.754 DEBUG    fbb.web.launcher       | Splash update OK : Ouverture… 90%
+22:49:10.754 INFO     fbb.web.launcher       | Ouverture fenêtre Dashboard → http://127.0.0.1:8765/dashboard.html
+22:49:10.808 DEBUG    fbb.web.launcher       | Taille de naissance "dashboard" : 445x634 → 460x672 (bordure pywebview)
+22:49:10.898 INFO     uvicorn.access         | 127.0.0.1:57559 - "GET /dashboard.html HTTP/1.1" 200
+22:49:10.918 INFO     uvicorn.access         | 127.0.0.1:57559 - "GET /fbb-tokens.css HTTP/1.1" 200
+22:49:10.920 INFO     uvicorn.access         | 127.0.0.1:64335 - "GET /fbb-buttons.css HTTP/1.1" 200
+22:49:10.921 INFO     uvicorn.access         | 127.0.0.1:54132 - "GET /utils.js HTTP/1.1" 200
+22:49:10.922 INFO     uvicorn.access         | 127.0.0.1:64474 - "GET /js/debrief-prefstore.js HTTP/1.1" 200
+22:49:10.922 INFO     uvicorn.access         | 127.0.0.1:59666 - "GET /fbb-tooltips.css HTTP/1.1" 200
+22:49:10.922 INFO     uvicorn.access         | 127.0.0.1:53580 - "GET /js/i18n.js?v=20261012b HTTP/1.1" 200
+22:49:10.929 INFO     uvicorn.access         | 127.0.0.1:57559 - "GET /fbb-tuto.css HTTP/1.1" 200
+22:49:10.932 INFO     uvicorn.access         | 127.0.0.1:64335 - "GET /js/fbb-dialog.js HTTP/1.1" 200
+22:49:10.933 INFO     uvicorn.access         | 127.0.0.1:64474 - "GET /js/fbb-plan-sync.js?v=20261014a HTTP/1.1" 200
+22:49:10.936 INFO     uvicorn.access         | 127.0.0.1:54132 - "GET /js/fbb-poll.js HTTP/1.1" 200
+22:49:10.937 INFO     uvicorn.access         | 127.0.0.1:59666 - "GET /js/dashboard-presence.js HTTP/1.1" 200
+22:49:10.947 INFO     uvicorn.access         | 127.0.0.1:49623 - "GET /api/debrief/prefs HTTP/1.1" 200
+22:49:10.948 INFO     uvicorn.access         | 127.0.0.1:57559 - "GET /js/mfd-msg.js?v=20261013a HTTP/1.1" 200
+22:49:10.949 INFO     uvicorn.access         | 127.0.0.1:64335 - "GET /js/knb-print-report.js?v=20261013a HTTP/1.1" 200
+22:49:10.952 INFO     uvicorn.access         | 127.0.0.1:64474 - "GET /js/dash-editor.js?v=20261108a HTTP/1.1" 200
+22:49:10.954 INFO     uvicorn.access         | 127.0.0.1:59666 - "GET /js/knb-mission-map-prep.js?v=20261128a HTTP/1.1" 200
+22:49:10.955 INFO     uvicorn.access         | 127.0.0.1:54132 - "GET /js/te-tac-browser.js HTTP/1.1" 200
+22:49:10.956 INFO     uvicorn.access         | 127.0.0.1:49623 - "GET /js/dash-mode-switch.js?v=20261108a HTTP/1.1" 200
+22:49:10.961 INFO     uvicorn.access         | 127.0.0.1:57559 - "GET /js/dash-save-wipe.js?v=20261031a HTTP/1.1" 200
+22:49:10.966 INFO     uvicorn.access         | 127.0.0.1:64474 - "GET /js/dash-import-banner.js?v=20261101a HTTP/1.1" 200
+22:49:10.967 INFO     uvicorn.access         | 127.0.0.1:59666 - "GET /assets/ui/FBB_Main_UI_web_v5.png?v=20261009a HTTP/1.1" 200
+22:49:10.969 INFO     uvicorn.access         | 127.0.0.1:49623 - "GET /assets/ui/FBB_Debrief_band_v2.png?v=20261009a HTTP/1.1" 200
+22:49:10.981 INFO     uvicorn.access         | 127.0.0.1:64474 - "POST /api/fbb/light/dashboard_visible HTTP/1.1" 200
+22:49:10.983 INFO     uvicorn.access         | 127.0.0.1:57559 - "GET /js/win-keys.js HTTP/1.1" 200
+22:49:10.985 INFO     uvicorn.access         | 127.0.0.1:53580 - "GET /js/fbb-pointer.js?v=20261013a HTTP/1.1" 200
+22:49:10.985 INFO     uvicorn.access         | 127.0.0.1:54132 - "GET /js/fbb-tooltips.js?v=20261008a HTTP/1.1" 200
+22:49:10.988 INFO     uvicorn.access         | 127.0.0.1:64335 - "GET /api/health HTTP/1.1" 200
+22:49:10.992 INFO     uvicorn.access         | 127.0.0.1:64474 - "GET /js/fbb-tuto.js?v=20261013a HTTP/1.1" 200
+22:49:10.994 INFO     uvicorn.error          | 127.0.0.1:59331 - "WebSocket /ws" [accepted]
+22:49:10.994 DEBUG    fbb.ws                 | WS connect — 1 clients
+22:49:10.996 INFO     uvicorn.error          | connection open
+22:49:11.027 INFO     uvicorn.access         | 127.0.0.1:64335 - "GET /api/dashboard HTTP/1.1" 200
+22:49:11.029 INFO     uvicorn.access         | 127.0.0.1:49623 - "GET /api/fbb_mode HTTP/1.1" 200
+22:49:11.030 INFO     uvicorn.access         | 127.0.0.1:53580 - "GET /api/setup/prefs HTTP/1.1" 200
+22:49:11.032 INFO     uvicorn.access         | 127.0.0.1:57559 - "GET /api/fbb/light HTTP/1.1" 200
+22:49:11.035 INFO     uvicorn.access         | 127.0.0.1:54132 - "GET /api/online/status HTTP/1.1" 200
+22:49:11.036 INFO     uvicorn.access         | 127.0.0.1:64474 - "GET /fbb-pointer.css HTTP/1.1" 200
+22:49:11.041 INFO     uvicorn.access         | 127.0.0.1:49623 - "GET /api/setup/prefs HTTP/1.1" 200
+22:49:11.041 INFO     uvicorn.access         | 127.0.0.1:53580 - "GET /api/online/pointer/state HTTP/1.1" 200
+22:49:11.042 INFO     fbb.web.ui             | UI »» prefetch/start         t=0ms
+22:49:11.042 INFO     uvicorn.access         | 127.0.0.1:57559 - "GET /api/fbb_mode HTTP/1.1" 200
+22:49:11.043 INFO     uvicorn.access         | 127.0.0.1:54132 - "POST /api/debug/log HTTP/1.1" 200
+22:49:11.044 INFO     uvicorn.access         | 127.0.0.1:64335 - "GET /api/telemetry/status HTTP/1.1" 200
+22:49:11.058 INFO     uvicorn.access         | 127.0.0.1:49623 - "GET /api/update/pending HTTP/1.1" 200
+22:49:11.063 INFO     uvicorn.access         | 127.0.0.1:53580 - "GET /api/fbb_mode/memo HTTP/1.1" 200
+22:49:11.066 INFO     uvicorn.access         | 127.0.0.1:57559 - "GET /api/dtc/import/sources HTTP/1.1" 200
+22:49:11.068 INFO     uvicorn.access         | 127.0.0.1:64474 - "GET /api/map/background HTTP/1.1" 200
+22:49:11.069 INFO     uvicorn.access         | 127.0.0.1:64335 - "GET /api/kneeboard/print_state HTTP/1.1" 200
+22:49:11.086 INFO     uvicorn.access         | 127.0.0.1:64335 - "GET /api/pilot_logo?v=<empreinte masquée> HTTP/1.1" 200
+22:49:11.088 INFO     fbb.web.ui             | UI »» prefetch/launched      t=48ms n=1 theater=kto
+22:49:11.090 INFO     uvicorn.access         | 127.0.0.1:57559 - "POST /api/debug/log HTTP/1.1" 200
+22:49:11.540 INFO     fbb.web                | [perf] http GET /api/dashboard/airframe_badge.png 368 ms
+22:49:11.555 INFO     uvicorn.access         | 127.0.0.1:57559 - "GET /api/dashboard/airframe_badge.png?k=TNG_OBE1%7CGamble%201 HTTP/1.1" 204
+22:49:11.722 DEBUG    fbb.web.launcher       | window_layout.json sauvegardé (30 fenêtres)
+22:49:11.871 INFO     fbb.web                | [perf] http GET /api/update/check 802 ms
+22:49:11.884 INFO     uvicorn.access         | 127.0.0.1:53580 - "GET /api/update/check HTTP/1.1" 200
+22:49:11.898 INFO     uvicorn.access         | 127.0.0.1:57559 - "GET /assets/theater/Korea/KoreaWhite.png HTTP/1.1" 304
+22:49:12.070 INFO     fbb.web.ui             | UI »» prefetch/img_done      t=874ms dt=825ms url=/assets/theater/Korea/KoreaWhite.png
+22:49:12.071 INFO     uvicorn.access         | 127.0.0.1:57559 - "POST /api/debug/log HTTP/1.1" 200
+22:49:12.653 INFO     fbb.campaign_mods      | [durée] build_campaign_mods 1577.6 ms
+22:49:12.755 INFO     fbb.web                | [perf] http GET /api/mission/save_campaign_state 1689 ms
+22:49:12.768 INFO     uvicorn.access         | 127.0.0.1:49623 - "GET /api/mission/save_campaign_state HTTP/1.1" 200
+22:49:14.433 DEBUG    utils.bms_rsc          | bms_rsc: loaded 294 icons from Patches
+22:49:14.451 INFO     fbb.web                | [perf] http GET /api/loadout3d/crew_art/patch/70062 3377 ms
+22:49:14.451 INFO     uvicorn.access         | 127.0.0.1:64474 - "GET /api/loadout3d/crew_art/patch/70062 HTTP/1.1" 200
+22:49:14.462 INFO     uvicorn.access         | 127.0.0.1:64474 - "GET /favicon.ico HTTP/1.1" 404
+22:49:15.092 INFO     uvicorn.access         | 127.0.0.1:64474 - "GET /api/fbb/light HTTP/1.1" 200
+22:49:16.253 INFO     uvicorn.access         | 127.0.0.1:64474 - "GET /api/online/status HTTP/1.1" 200
+22:49:16.625 DEBUG    utils.bms_cam_meta     | plan Link 16 .l16.txtpb absent : C:\Falcon\Falcon BMS 4.38\Data\Campaign\TNG_OBE1.l16.txtpb
+22:49:16.732 DEBUG    utils.bms_cam_meta     | plan IFF .iff absent : C:\Falcon\Falcon BMS 4.38\Data\Campaign\TNG_OBE1.iff
+22:49:16.745 INFO     fbb.web                | [perf] http GET /api/dtc/pending 5696 ms
+22:49:16.746 INFO     uvicorn.access         | 127.0.0.1:54132 - "GET /api/dtc/pending HTTP/1.1" 200
+22:49:19.110 INFO     uvicorn.access         | 127.0.0.1:54132 - "GET /api/fbb/light HTTP/1.1" 200
+22:49:21.306 INFO     uvicorn.access         | 127.0.0.1:54132 - "GET /api/online/status HTTP/1.1" 200
+22:49:23.124 INFO     uvicorn.access         | 127.0.0.1:54132 - "GET /api/fbb/light HTTP/1.1" 200
+22:49:26.321 INFO     uvicorn.access         | 127.0.0.1:54132 - "GET /api/online/status HTTP/1.1" 200
+22:49:27.142 INFO     uvicorn.access         | 127.0.0.1:54132 - "GET /api/fbb/light HTTP/1.1" 200
+22:49:31.157 INFO     uvicorn.access         | 127.0.0.1:54132 - "GET /api/fbb/light HTTP/1.1" 200
+22:49:31.339 INFO     uvicorn.access         | 127.0.0.1:54132 - "GET /api/online/status HTTP/1.1" 200
+22:49:35.174 INFO     uvicorn.access         | 127.0.0.1:54132 - "GET /api/fbb/light HTTP/1.1" 200
+22:49:36.356 INFO     uvicorn.access         | 127.0.0.1:54132 - "GET /api/online/status HTTP/1.1" 200
+22:49:39.191 INFO     uvicorn.access         | 127.0.0.1:54132 - "GET /api/fbb/light HTTP/1.1" 200
+22:49:40.973 INFO     uvicorn.access         | 127.0.0.1:54132 - "POST /api/fbb/light/dashboard_visible HTTP/1.1" 200
+22:49:41.373 INFO     uvicorn.access         | 127.0.0.1:54132 - "GET /api/online/status HTTP/1.1" 200
+22:49:43.207 INFO     uvicorn.access         | 127.0.0.1:54132 - "GET /api/fbb/light HTTP/1.1" 200
+22:49:46.382 INFO     uvicorn.access         | 127.0.0.1:54132 - "GET /api/online/status HTTP/1.1" 200
+22:49:47.221 INFO     uvicorn.access         | 127.0.0.1:54132 - "GET /api/fbb/light HTTP/1.1" 200
+22:49:51.240 INFO     uvicorn.access         | 127.0.0.1:54132 - "GET /api/fbb/light HTTP/1.1" 200
+22:49:51.388 INFO     uvicorn.access         | 127.0.0.1:54132 - "GET /api/online/status HTTP/1.1" 200
+22:49:55.257 INFO     uvicorn.access         | 127.0.0.1:54132 - "GET /api/fbb/light HTTP/1.1" 200
+22:49:56.393 INFO     uvicorn.access         | 127.0.0.1:54132 - "GET /api/online/status HTTP/1.1" 200
+22:49:59.274 INFO     uvicorn.access         | 127.0.0.1:54132 - "GET /api/fbb/light HTTP/1.1" 200
+22:50:01.405 INFO     uvicorn.access         | 127.0.0.1:54132 - "GET /api/online/status HTTP/1.1" 200
+22:50:03.289 INFO     uvicorn.access         | 127.0.0.1:54132 - "GET /api/fbb/light HTTP/1.1" 200
+22:50:06.422 INFO     uvicorn.access         | 127.0.0.1:54132 - "GET /api/online/status HTTP/1.1" 200
+22:50:07.306 INFO     uvicorn.access         | 127.0.0.1:54132 - "GET /api/fbb/light HTTP/1.1" 200
+22:50:10.972 INFO     uvicorn.access         | 127.0.0.1:54132 - "POST /api/fbb/light/dashboard_visible HTTP/1.1" 200
+22:50:11.321 INFO     uvicorn.access         | 127.0.0.1:54132 - "GET /api/fbb/light HTTP/1.1" 200
+22:50:11.438 INFO     uvicorn.access         | 127.0.0.1:54132 - "GET /api/online/status HTTP/1.1" 200
+22:50:15.340 INFO     uvicorn.access         | 127.0.0.1:54132 - "GET /api/fbb/light HTTP/1.1" 200
+22:50:16.455 INFO     uvicorn.access         | 127.0.0.1:54132 - "GET /api/online/status HTTP/1.1" 200
+22:50:19.355 INFO     uvicorn.access         | 127.0.0.1:54132 - "GET /api/fbb/light HTTP/1.1" 200
+22:50:21.472 INFO     uvicorn.access         | 127.0.0.1:54132 - "GET /api/online/status HTTP/1.1" 200
+22:50:23.373 INFO     uvicorn.access         | 127.0.0.1:54132 - "GET /api/fbb/light HTTP/1.1" 200
+22:50:26.488 INFO     uvicorn.access         | 127.0.0.1:54132 - "GET /api/online/status HTTP/1.1" 200
+22:50:27.383 INFO     uvicorn.access         | 127.0.0.1:54132 - "GET /api/fbb/light HTTP/1.1" 200
+22:50:31.390 INFO     uvicorn.access         | 127.0.0.1:54132 - "GET /api/fbb/light HTTP/1.1" 200
+22:50:31.505 INFO     uvicorn.access         | 127.0.0.1:54132 - "GET /api/online/status HTTP/1.1" 200
+22:50:35.406 INFO     uvicorn.access         | 127.0.0.1:54132 - "GET /api/fbb/light HTTP/1.1" 200
+22:50:36.515 INFO     uvicorn.access         | 127.0.0.1:54132 - "GET /api/online/status HTTP/1.1" 200
+22:50:39.426 INFO     uvicorn.access         | 127.0.0.1:54132 - "GET /api/fbb/light HTTP/1.1" 200
+22:50:40.974 INFO     uvicorn.access         | 127.0.0.1:54132 - "POST /api/fbb/light/dashboard_visible HTTP/1.1" 200
+22:50:41.524 INFO     uvicorn.access         | 127.0.0.1:54132 - "GET /api/online/status HTTP/1.1" 200
+22:50:43.441 INFO     uvicorn.access         | 127.0.0.1:54132 - "GET /api/fbb/light HTTP/1.1" 200
+22:50:46.540 INFO     uvicorn.access         | 127.0.0.1:54132 - "GET /api/online/status HTTP/1.1" 200
+22:50:47.450 INFO     uvicorn.access         | 127.0.0.1:54132 - "GET /api/fbb/light HTTP/1.1" 200
+22:50:51.460 INFO     uvicorn.access         | 127.0.0.1:54132 - "GET /api/fbb/light HTTP/1.1" 200
+22:50:51.555 INFO     uvicorn.access         | 127.0.0.1:54132 - "GET /api/online/status HTTP/1.1" 200
+22:50:55.475 INFO     uvicorn.access         | 127.0.0.1:54132 - "GET /api/fbb/light HTTP/1.1" 200
+22:50:56.572 INFO     uvicorn.access         | 127.0.0.1:54132 - "GET /api/online/status HTTP/1.1" 200
+22:50:59.492 INFO     uvicorn.access         | 127.0.0.1:54132 - "GET /api/fbb/light HTTP/1.1" 200
+22:51:01.586 INFO     uvicorn.access         | 127.0.0.1:54132 - "GET /api/online/status HTTP/1.1" 200
+22:51:03.507 INFO     uvicorn.access         | 127.0.0.1:54132 - "GET /api/fbb/light HTTP/1.1" 200
+22:51:06.603 INFO     uvicorn.access         | 127.0.0.1:54132 - "GET /api/online/status HTTP/1.1" 200
+22:51:07.518 INFO     uvicorn.access         | 127.0.0.1:54132 - "GET /api/fbb/light HTTP/1.1" 200
+22:51:10.974 INFO     uvicorn.access         | 127.0.0.1:54132 - "POST /api/fbb/light/dashboard_visible HTTP/1.1" 200
+22:51:11.525 INFO     uvicorn.access         | 127.0.0.1:54132 - "GET /api/fbb/light HTTP/1.1" 200
+22:51:11.621 INFO     uvicorn.access         | 127.0.0.1:54132 - "GET /api/online/status HTTP/1.1" 200
+22:51:15.541 INFO     uvicorn.access         | 127.0.0.1:54132 - "GET /api/fbb/light HTTP/1.1" 200
+22:51:16.640 INFO     uvicorn.access         | 127.0.0.1:54132 - "GET /api/online/status HTTP/1.1" 200
+22:51:19.557 INFO     uvicorn.access         | 127.0.0.1:54132 - "GET /api/fbb/light HTTP/1.1" 200
+22:51:21.654 INFO     uvicorn.access         | 127.0.0.1:54132 - "GET /api/online/status HTTP/1.1" 200
+22:51:23.575 INFO     uvicorn.access         | 127.0.0.1:54132 - "GET /api/fbb/light HTTP/1.1" 200
+22:51:26.673 INFO     uvicorn.access         | 127.0.0.1:54132 - "GET /api/online/status HTTP/1.1" 200
+22:51:27.591 INFO     uvicorn.access         | 127.0.0.1:54132 - "GET /api/fbb/light HTTP/1.1" 200
+22:51:31.607 INFO     uvicorn.access         | 127.0.0.1:54132 - "GET /api/fbb/light HTTP/1.1" 200
+22:51:31.689 INFO     uvicorn.access         | 127.0.0.1:54132 - "GET /api/online/status HTTP/1.1" 200
+22:51:35.622 INFO     uvicorn.access         | 127.0.0.1:54132 - "GET /api/fbb/light HTTP/1.1" 200
+22:51:36.705 INFO     uvicorn.access         | 127.0.0.1:54132 - "GET /api/online/status HTTP/1.1" 200
+22:51:39.639 INFO     uvicorn.access         | 127.0.0.1:54132 - "GET /api/fbb/light HTTP/1.1" 200
+22:51:40.985 INFO     uvicorn.access         | 127.0.0.1:54132 - "POST /api/fbb/light/dashboard_visible HTTP/1.1" 200
+22:51:41.721 INFO     uvicorn.access         | 127.0.0.1:54132 - "GET /api/online/status HTTP/1.1" 200
+22:51:43.658 INFO     uvicorn.access         | 127.0.0.1:54132 - "GET /api/fbb/light HTTP/1.1" 200
+22:51:46.739 INFO     uvicorn.access         | 127.0.0.1:54132 - "GET /api/online/status HTTP/1.1" 200
+22:51:47.673 INFO     uvicorn.access         | 127.0.0.1:54132 - "GET /api/fbb/light HTTP/1.1" 200
+22:51:51.689 INFO     uvicorn.access         | 127.0.0.1:54132 - "GET /api/fbb/light HTTP/1.1" 200
+22:51:51.753 INFO     uvicorn.access         | 127.0.0.1:54132 - "GET /api/online/status HTTP/1.1" 200
+22:51:55.700 INFO     uvicorn.access         | 127.0.0.1:54132 - "GET /api/fbb/light HTTP/1.1" 200
+22:51:56.759 INFO     uvicorn.access         | 127.0.0.1:54132 - "GET /api/online/status HTTP/1.1" 200
+22:51:59.708 INFO     uvicorn.access         | 127.0.0.1:54132 - "GET /api/fbb/light HTTP/1.1" 200
+22:52:01.772 INFO     uvicorn.access         | 127.0.0.1:54132 - "GET /api/online/status HTTP/1.1" 200
+22:52:03.717 INFO     uvicorn.access         | 127.0.0.1:54132 - "GET /api/fbb/light HTTP/1.1" 200
+22:52:06.778 INFO     uvicorn.access         | 127.0.0.1:54132 - "GET /api/online/status HTTP/1.1" 200
+22:52:07.729 INFO     uvicorn.access         | 127.0.0.1:54132 - "GET /api/fbb/light HTTP/1.1" 200
+22:52:10.979 INFO     uvicorn.access         | 127.0.0.1:54132 - "POST /api/fbb/light/dashboard_visible HTTP/1.1" 200
+22:52:11.743 INFO     uvicorn.access         | 127.0.0.1:54132 - "GET /api/fbb/light HTTP/1.1" 200
+22:52:11.790 INFO     uvicorn.access         | 127.0.0.1:54132 - "GET /api/online/status HTTP/1.1" 200
+22:52:15.765 INFO     uvicorn.access         | 127.0.0.1:54132 - "GET /api/fbb/light HTTP/1.1" 200
+22:52:16.797 INFO     uvicorn.access         | 127.0.0.1:54132 - "GET /api/online/status HTTP/1.1" 200
+22:52:19.782 INFO     uvicorn.access         | 127.0.0.1:54132 - "GET /api/fbb/light HTTP/1.1" 200
+22:52:21.806 INFO     uvicorn.access         | 127.0.0.1:54132 - "GET /api/online/status HTTP/1.1" 200
+22:52:23.803 INFO     uvicorn.access         | 127.0.0.1:54132 - "GET /api/fbb/light HTTP/1.1" 200
+22:52:26.821 INFO     uvicorn.access         | 127.0.0.1:54132 - "GET /api/online/status HTTP/1.1" 200
+22:52:27.818 INFO     uvicorn.access         | 127.0.0.1:54132 - "GET /api/fbb/light HTTP/1.1" 200
+22:52:31.831 INFO     uvicorn.access         | 127.0.0.1:59004 - "GET /api/online/status HTTP/1.1" 200
+22:52:31.832 INFO     uvicorn.access         | 127.0.0.1:54132 - "GET /api/fbb/light HTTP/1.1" 200
+22:52:35.847 INFO     uvicorn.access         | 127.0.0.1:54132 - "GET /api/fbb/light HTTP/1.1" 200
+22:52:36.852 INFO     uvicorn.access         | 127.0.0.1:54132 - "GET /api/online/status HTTP/1.1" 200
+22:52:39.858 INFO     uvicorn.access         | 127.0.0.1:54132 - "GET /api/fbb/light HTTP/1.1" 200
+22:52:40.977 INFO     uvicorn.access         | 127.0.0.1:54132 - "POST /api/fbb/light/dashboard_visible HTTP/1.1" 200
+22:52:41.874 INFO     uvicorn.access         | 127.0.0.1:54132 - "GET /api/online/status HTTP/1.1" 200
+22:52:43.871 INFO     uvicorn.access         | 127.0.0.1:54132 - "GET /api/fbb/light HTTP/1.1" 200
+22:52:46.887 INFO     uvicorn.access         | 127.0.0.1:54132 - "GET /api/online/status HTTP/1.1" 200
+22:52:47.882 INFO     uvicorn.access         | 127.0.0.1:54132 - "GET /api/fbb/light HTTP/1.1" 200
+22:52:51.899 INFO     uvicorn.access         | 127.0.0.1:62330 - "GET /api/online/status HTTP/1.1" 200
+22:52:51.901 INFO     uvicorn.access         | 127.0.0.1:54132 - "GET /api/fbb/light HTTP/1.1" 200
+22:52:55.908 INFO     uvicorn.access         | 127.0.0.1:54132 - "GET /api/fbb/light HTTP/1.1" 200
+22:52:56.913 INFO     uvicorn.access         | 127.0.0.1:54132 - "GET /api/online/status HTTP/1.1" 200
+22:52:59.917 INFO     uvicorn.access         | 127.0.0.1:54132 - "GET /api/fbb/light HTTP/1.1" 200
+22:53:01.919 INFO     uvicorn.access         | 127.0.0.1:54132 - "GET /api/online/status HTTP/1.1" 200
+22:53:03.930 INFO     uvicorn.access         | 127.0.0.1:54132 - "GET /api/fbb/light HTTP/1.1" 200
+22:53:06.932 INFO     uvicorn.access         | 127.0.0.1:54132 - "GET /api/online/status HTTP/1.1" 200
+22:53:07.944 INFO     uvicorn.access         | 127.0.0.1:54132 - "GET /api/fbb/light HTTP/1.1" 200
+22:53:10.984 INFO     uvicorn.access         | 127.0.0.1:54132 - "POST /api/fbb/light/dashboard_visible HTTP/1.1" 200
+22:53:11.945 INFO     uvicorn.access         | 127.0.0.1:54132 - "GET /api/online/status HTTP/1.1" 200
+22:53:11.954 INFO     uvicorn.access         | 127.0.0.1:54132 - "GET /api/fbb/light HTTP/1.1" 200
+22:53:15.960 INFO     uvicorn.access         | 127.0.0.1:54132 - "GET /api/fbb/light HTTP/1.1" 200
+22:53:16.965 INFO     uvicorn.access         | 127.0.0.1:54132 - "GET /api/online/status HTTP/1.1" 200
+22:53:19.977 INFO     uvicorn.access         | 127.0.0.1:54132 - "GET /api/fbb/light HTTP/1.1" 200
+22:53:21.976 INFO     uvicorn.access         | 127.0.0.1:54132 - "GET /api/online/status HTTP/1.1" 200
+22:53:23.987 INFO     uvicorn.access         | 127.0.0.1:54132 - "GET /api/fbb/light HTTP/1.1" 200
+22:53:26.994 INFO     uvicorn.access         | 127.0.0.1:54132 - "GET /api/online/status HTTP/1.1" 200
+22:53:27.999 INFO     uvicorn.access         | 127.0.0.1:54132 - "GET /api/fbb/light HTTP/1.1" 200
+22:53:32.001 INFO     uvicorn.access         | 127.0.0.1:54132 - "GET /api/online/status HTTP/1.1" 200
+22:53:32.005 INFO     uvicorn.access         | 127.0.0.1:54132 - "GET /api/fbb/light HTTP/1.1" 200
+22:53:36.013 INFO     uvicorn.access         | 127.0.0.1:54132 - "GET /api/fbb/light HTTP/1.1" 200
+22:53:37.017 INFO     uvicorn.access         | 127.0.0.1:54132 - "GET /api/online/status HTTP/1.1" 200
+22:53:40.029 INFO     uvicorn.access         | 127.0.0.1:54132 - "GET /api/fbb/light HTTP/1.1" 200
+22:53:40.975 INFO     uvicorn.access         | 127.0.0.1:54132 - "POST /api/fbb/light/dashboard_visible HTTP/1.1" 200
+22:53:42.034 INFO     uvicorn.access         | 127.0.0.1:54132 - "GET /api/online/status HTTP/1.1" 200
+22:53:44.034 INFO     uvicorn.access         | 127.0.0.1:54132 - "GET /api/fbb/light HTTP/1.1" 200
+22:53:47.049 INFO     uvicorn.access         | 127.0.0.1:54132 - "GET /api/online/status HTTP/1.1" 200
+22:53:48.053 INFO     uvicorn.access         | 127.0.0.1:54132 - "GET /api/fbb/light HTTP/1.1" 200
+22:53:52.054 INFO     uvicorn.access         | 127.0.0.1:54132 - "GET /api/online/status HTTP/1.1" 200
+22:53:52.061 INFO     uvicorn.access         | 127.0.0.1:54132 - "GET /api/fbb/light HTTP/1.1" 200
+22:53:56.072 INFO     uvicorn.access         | 127.0.0.1:54132 - "GET /api/fbb/light HTTP/1.1" 200
+22:53:57.067 INFO     uvicorn.access         | 127.0.0.1:54132 - "GET /api/online/status HTTP/1.1" 200
+22:54:00.084 INFO     uvicorn.access         | 127.0.0.1:54132 - "GET /api/fbb/light HTTP/1.1" 200
+22:54:02.081 INFO     uvicorn.access         | 127.0.0.1:54132 - "GET /api/online/status HTTP/1.1" 200
+22:54:04.097 INFO     uvicorn.access         | 127.0.0.1:54132 - "GET /api/fbb/light HTTP/1.1" 200
+22:54:07.100 INFO     uvicorn.access         | 127.0.0.1:54132 - "GET /api/online/status HTTP/1.1" 200
+22:54:08.114 INFO     uvicorn.access         | 127.0.0.1:54132 - "GET /api/fbb/light HTTP/1.1" 200
+22:54:10.985 INFO     uvicorn.access         | 127.0.0.1:54132 - "POST /api/fbb/light/dashboard_visible HTTP/1.1" 200
+22:54:12.112 INFO     uvicorn.access         | 127.0.0.1:54132 - "GET /api/online/status HTTP/1.1" 200
+22:54:12.121 INFO     uvicorn.access         | 127.0.0.1:54132 - "GET /api/fbb/light HTTP/1.1" 200
+22:54:16.131 INFO     uvicorn.access         | 127.0.0.1:54132 - "GET /api/fbb/light HTTP/1.1" 200
+22:54:17.133 INFO     uvicorn.access         | 127.0.0.1:54132 - "GET /api/online/status HTTP/1.1" 200
+22:54:20.139 INFO     uvicorn.access         | 127.0.0.1:54132 - "GET /api/fbb/light HTTP/1.1" 200
+22:54:22.142 INFO     uvicorn.access         | 127.0.0.1:54132 - "GET /api/online/status HTTP/1.1" 200
+22:54:24.144 INFO     uvicorn.access         | 127.0.0.1:54132 - "GET /api/fbb/light HTTP/1.1" 200
+22:54:27.152 INFO     uvicorn.access         | 127.0.0.1:54132 - "GET /api/online/status HTTP/1.1" 200
+22:54:28.154 INFO     uvicorn.access         | 127.0.0.1:54132 - "GET /api/fbb/light HTTP/1.1" 200
+22:54:32.164 INFO     uvicorn.access         | 127.0.0.1:54132 - "GET /api/online/status HTTP/1.1" 200
+22:54:32.167 INFO     uvicorn.access         | 127.0.0.1:60028 - "GET /api/fbb/light HTTP/1.1" 200
+22:54:36.178 INFO     uvicorn.access         | 127.0.0.1:60028 - "GET /api/fbb/light HTTP/1.1" 200
+22:54:37.170 INFO     uvicorn.access         | 127.0.0.1:60028 - "GET /api/online/status HTTP/1.1" 200
+22:54:40.195 INFO     uvicorn.access         | 127.0.0.1:60028 - "GET /api/fbb/light HTTP/1.1" 200
+22:54:40.978 INFO     uvicorn.access         | 127.0.0.1:60028 - "POST /api/fbb/light/dashboard_visible HTTP/1.1" 200
+22:54:42.183 INFO     uvicorn.access         | 127.0.0.1:60028 - "GET /api/online/status HTTP/1.1" 200
+22:54:44.206 INFO     uvicorn.access         | 127.0.0.1:60028 - "GET /api/fbb/light HTTP/1.1" 200
+22:54:47.198 INFO     uvicorn.access         | 127.0.0.1:60028 - "GET /api/online/status HTTP/1.1" 200
+22:54:48.217 INFO     uvicorn.access         | 127.0.0.1:60028 - "GET /api/fbb/light HTTP/1.1" 200
+22:54:52.213 INFO     uvicorn.access         | 127.0.0.1:60028 - "GET /api/online/status HTTP/1.1" 200
+22:54:52.233 INFO     uvicorn.access         | 127.0.0.1:60028 - "GET /api/fbb/light HTTP/1.1" 200
+22:54:56.254 INFO     uvicorn.access         | 127.0.0.1:60028 - "GET /api/fbb/light HTTP/1.1" 200
+22:54:57.222 INFO     uvicorn.access         | 127.0.0.1:60028 - "GET /api/online/status HTTP/1.1" 200
+22:55:00.270 INFO     uvicorn.access         | 127.0.0.1:60028 - "GET /api/fbb/light HTTP/1.1" 200
+22:55:02.242 INFO     uvicorn.access         | 127.0.0.1:60028 - "GET /api/online/status HTTP/1.1" 200
+22:55:04.282 INFO     uvicorn.access         | 127.0.0.1:60028 - "GET /api/fbb/light HTTP/1.1" 200
+22:55:07.253 INFO     uvicorn.access         | 127.0.0.1:60028 - "GET /api/online/status HTTP/1.1" 200
+22:55:08.292 INFO     uvicorn.access         | 127.0.0.1:60028 - "GET /api/fbb/light HTTP/1.1" 200
+22:55:10.984 INFO     uvicorn.access         | 127.0.0.1:60028 - "POST /api/fbb/light/dashboard_visible HTTP/1.1" 200
+22:55:12.273 INFO     uvicorn.access         | 127.0.0.1:60028 - "GET /api/online/status HTTP/1.1" 200
+22:55:12.308 INFO     uvicorn.access         | 127.0.0.1:60028 - "GET /api/fbb/light HTTP/1.1" 200
+22:55:16.324 INFO     uvicorn.access         | 127.0.0.1:60028 - "GET /api/fbb/light HTTP/1.1" 200
+22:55:17.293 INFO     uvicorn.access         | 127.0.0.1:60028 - "GET /api/online/status HTTP/1.1" 200
+22:55:20.336 INFO     uvicorn.access         | 127.0.0.1:60028 - "GET /api/fbb/light HTTP/1.1" 200
+22:55:22.313 INFO     uvicorn.access         | 127.0.0.1:60028 - "GET /api/online/status HTTP/1.1" 200
+22:55:24.342 INFO     uvicorn.access         | 127.0.0.1:60028 - "GET /api/fbb/light HTTP/1.1" 200
+22:55:27.328 INFO     uvicorn.access         | 127.0.0.1:60028 - "GET /api/online/status HTTP/1.1" 200
+22:55:28.364 INFO     uvicorn.access         | 127.0.0.1:60028 - "GET /api/fbb/light HTTP/1.1" 200
+22:55:32.336 INFO     uvicorn.access         | 127.0.0.1:60028 - "GET /api/online/status HTTP/1.1" 200
+22:55:32.386 INFO     uvicorn.access         | 127.0.0.1:60028 - "GET /api/fbb/light HTTP/1.1" 200
+22:55:36.399 INFO     uvicorn.access         | 127.0.0.1:60028 - "GET /api/fbb/light HTTP/1.1" 200
+22:55:37.349 INFO     uvicorn.access         | 127.0.0.1:60028 - "GET /api/online/status HTTP/1.1" 200
+22:55:40.419 INFO     uvicorn.access         | 127.0.0.1:60028 - "GET /api/fbb/light HTTP/1.1" 200
+22:55:40.983 INFO     uvicorn.access         | 127.0.0.1:60028 - "POST /api/fbb/light/dashboard_visible HTTP/1.1" 200
+22:55:42.369 INFO     uvicorn.access         | 127.0.0.1:60028 - "GET /api/online/status HTTP/1.1" 200
+22:55:44.437 INFO     uvicorn.access         | 127.0.0.1:60028 - "GET /api/fbb/light HTTP/1.1" 200
+22:55:47.380 INFO     uvicorn.access         | 127.0.0.1:60028 - "GET /api/online/status HTTP/1.1" 200
+22:55:48.445 INFO     uvicorn.access         | 127.0.0.1:60028 - "GET /api/fbb/light HTTP/1.1" 200
+22:55:52.399 INFO     uvicorn.access         | 127.0.0.1:60028 - "GET /api/online/status HTTP/1.1" 200
+22:55:52.466 INFO     uvicorn.access         | 127.0.0.1:60028 - "GET /api/fbb/light HTTP/1.1" 200
+22:55:56.480 INFO     uvicorn.access         | 127.0.0.1:60028 - "GET /api/fbb/light HTTP/1.1" 200
+22:55:57.412 INFO     uvicorn.access         | 127.0.0.1:60028 - "GET /api/online/status HTTP/1.1" 200
+22:56:00.502 INFO     uvicorn.access         | 127.0.0.1:60028 - "GET /api/fbb/light HTTP/1.1" 200
+22:56:02.430 INFO     uvicorn.access         | 127.0.0.1:60028 - "GET /api/online/status HTTP/1.1" 200
+22:56:04.509 INFO     uvicorn.access         | 127.0.0.1:60028 - "GET /api/fbb/light HTTP/1.1" 200
+22:56:07.448 INFO     uvicorn.access         | 127.0.0.1:60028 - "GET /api/online/status HTTP/1.1" 200
+22:56:08.518 INFO     uvicorn.access         | 127.0.0.1:60028 - "GET /api/fbb/light HTTP/1.1" 200
+22:56:10.983 INFO     uvicorn.access         | 127.0.0.1:60028 - "POST /api/fbb/light/dashboard_visible HTTP/1.1" 200
+22:56:12.454 INFO     uvicorn.access         | 127.0.0.1:60028 - "GET /api/online/status HTTP/1.1" 200
+22:56:12.537 INFO     uvicorn.access         | 127.0.0.1:60028 - "GET /api/fbb/light HTTP/1.1" 200
+22:56:16.552 INFO     uvicorn.access         | 127.0.0.1:60028 - "GET /api/fbb/light HTTP/1.1" 200
+22:56:17.467 INFO     uvicorn.access         | 127.0.0.1:60028 - "GET /api/online/status HTTP/1.1" 200
+22:56:20.568 INFO     uvicorn.access         | 127.0.0.1:60028 - "GET /api/fbb/light HTTP/1.1" 200
+22:56:22.482 INFO     uvicorn.access         | 127.0.0.1:60028 - "GET /api/online/status HTTP/1.1" 200
+22:56:24.581 INFO     uvicorn.access         | 127.0.0.1:60028 - "GET /api/fbb/light HTTP/1.1" 200
+22:56:27.499 INFO     uvicorn.access         | 127.0.0.1:60028 - "GET /api/online/status HTTP/1.1" 200
+22:56:28.587 INFO     uvicorn.access         | 127.0.0.1:60028 - "GET /api/fbb/light HTTP/1.1" 200
+22:56:32.509 INFO     uvicorn.access         | 127.0.0.1:60028 - "GET /api/online/status HTTP/1.1" 200
+22:56:32.599 INFO     uvicorn.access         | 127.0.0.1:60028 - "GET /api/fbb/light HTTP/1.1" 200
+22:56:36.605 INFO     uvicorn.access         | 127.0.0.1:60028 - "GET /api/fbb/light HTTP/1.1" 200
+22:56:37.518 INFO     uvicorn.access         | 127.0.0.1:60028 - "GET /api/online/status HTTP/1.1" 200
+22:56:40.619 INFO     uvicorn.access         | 127.0.0.1:60028 - "GET /api/fbb/light HTTP/1.1" 200
+22:56:40.987 INFO     uvicorn.access         | 127.0.0.1:60028 - "POST /api/fbb/light/dashboard_visible HTTP/1.1" 200
+22:56:42.532 INFO     uvicorn.access         | 127.0.0.1:60028 - "GET /api/online/status HTTP/1.1" 200
+22:56:44.636 INFO     uvicorn.access         | 127.0.0.1:60028 - "GET /api/fbb/light HTTP/1.1" 200
+22:56:47.548 INFO     uvicorn.access         | 127.0.0.1:60028 - "GET /api/online/status HTTP/1.1" 200
+22:56:48.650 INFO     uvicorn.access         | 127.0.0.1:60028 - "GET /api/fbb/light HTTP/1.1" 200
+22:56:52.565 INFO     uvicorn.access         | 127.0.0.1:60028 - "GET /api/online/status HTTP/1.1" 200
+22:56:52.669 INFO     uvicorn.access         | 127.0.0.1:60028 - "GET /api/fbb/light HTTP/1.1" 200
+22:56:56.691 INFO     uvicorn.access         | 127.0.0.1:60028 - "GET /api/fbb/light HTTP/1.1" 200
+22:56:57.576 INFO     uvicorn.access         | 127.0.0.1:60028 - "GET /api/online/status HTTP/1.1" 200
+22:57:00.701 INFO     uvicorn.access         | 127.0.0.1:60028 - "GET /api/fbb/light HTTP/1.1" 200
+22:57:02.595 INFO     uvicorn.access         | 127.0.0.1:60028 - "GET /api/online/status HTTP/1.1" 200
+22:57:04.716 INFO     uvicorn.access         | 127.0.0.1:60028 - "GET /api/fbb/light HTTP/1.1" 200
+22:57:07.614 INFO     uvicorn.access         | 127.0.0.1:60028 - "GET /api/online/status HTTP/1.1" 200
+22:57:08.734 INFO     uvicorn.access         | 127.0.0.1:60028 - "GET /api/fbb/light HTTP/1.1" 200
+22:57:10.980 INFO     uvicorn.access         | 127.0.0.1:60028 - "POST /api/fbb/light/dashboard_visible HTTP/1.1" 200
+22:57:12.620 INFO     uvicorn.access         | 127.0.0.1:60028 - "GET /api/online/status HTTP/1.1" 200
+22:57:12.752 INFO     uvicorn.access         | 127.0.0.1:60028 - "GET /api/fbb/light HTTP/1.1" 200
+22:57:16.760 INFO     uvicorn.access         | 127.0.0.1:60028 - "GET /api/fbb/light HTTP/1.1" 200
+22:57:17.633 INFO     uvicorn.access         | 127.0.0.1:60028 - "GET /api/online/status HTTP/1.1" 200
+22:57:20.779 INFO     uvicorn.access         | 127.0.0.1:60028 - "GET /api/fbb/light HTTP/1.1" 200
+22:57:22.652 INFO     uvicorn.access         | 127.0.0.1:60028 - "GET /api/online/status HTTP/1.1" 200
+22:57:24.790 INFO     uvicorn.access         | 127.0.0.1:60028 - "GET /api/fbb/light HTTP/1.1" 200
+22:57:27.660 INFO     uvicorn.access         | 127.0.0.1:60028 - "GET /api/online/status HTTP/1.1" 200
+22:57:28.802 INFO     uvicorn.access         | 127.0.0.1:60028 - "GET /api/fbb/light HTTP/1.1" 200
+22:57:32.674 INFO     uvicorn.access         | 127.0.0.1:60028 - "GET /api/online/status HTTP/1.1" 200
+22:57:32.812 INFO     uvicorn.access         | 127.0.0.1:60028 - "GET /api/fbb/light HTTP/1.1" 200
+22:57:36.819 INFO     uvicorn.access         | 127.0.0.1:60028 - "GET /api/fbb/light HTTP/1.1" 200
+22:57:37.683 INFO     uvicorn.access         | 127.0.0.1:60028 - "GET /api/online/status HTTP/1.1" 200
+22:57:40.836 INFO     uvicorn.access         | 127.0.0.1:60028 - "GET /api/fbb/light HTTP/1.1" 200
+22:57:40.975 INFO     uvicorn.access         | 127.0.0.1:60028 - "POST /api/fbb/light/dashboard_visible HTTP/1.1" 200
+22:57:42.689 INFO     uvicorn.access         | 127.0.0.1:60028 - "GET /api/online/status HTTP/1.1" 200
+22:57:44.853 INFO     uvicorn.access         | 127.0.0.1:60028 - "GET /api/fbb/light HTTP/1.1" 200
+22:57:47.706 INFO     uvicorn.access         | 127.0.0.1:60028 - "GET /api/online/status HTTP/1.1" 200
+22:57:48.866 INFO     uvicorn.access         | 127.0.0.1:60028 - "GET /api/fbb/light HTTP/1.1" 200
+22:57:52.718 INFO     uvicorn.access         | 127.0.0.1:60028 - "GET /api/online/status HTTP/1.1" 200
+22:57:52.873 INFO     uvicorn.access         | 127.0.0.1:60028 - "GET /api/fbb/light HTTP/1.1" 200
+22:57:56.883 INFO     uvicorn.access         | 127.0.0.1:60028 - "GET /api/fbb/light HTTP/1.1" 200
+22:57:57.734 INFO     uvicorn.access         | 127.0.0.1:60028 - "GET /api/online/status HTTP/1.1" 200
+22:58:00.897 INFO     uvicorn.access         | 127.0.0.1:60028 - "GET /api/fbb/light HTTP/1.1" 200
+22:58:02.754 INFO     uvicorn.access         | 127.0.0.1:60028 - "GET /api/online/status HTTP/1.1" 200
+22:58:04.912 INFO     uvicorn.access         | 127.0.0.1:60028 - "GET /api/fbb/light HTTP/1.1" 200
+22:58:07.764 INFO     uvicorn.access         | 127.0.0.1:60028 - "GET /api/online/status HTTP/1.1" 200
+22:58:08.926 INFO     uvicorn.access         | 127.0.0.1:60028 - "GET /api/fbb/light HTTP/1.1" 200
+22:58:10.982 INFO     uvicorn.access         | 127.0.0.1:60028 - "POST /api/fbb/light/dashboard_visible HTTP/1.1" 200
+22:58:12.771 INFO     uvicorn.access         | 127.0.0.1:60028 - "GET /api/online/status HTTP/1.1" 200
+22:58:12.935 INFO     uvicorn.access         | 127.0.0.1:60028 - "GET /api/fbb/light HTTP/1.1" 200
+22:58:16.949 INFO     uvicorn.access         | 127.0.0.1:60028 - "GET /api/fbb/light HTTP/1.1" 200
+22:58:17.780 INFO     uvicorn.access         | 127.0.0.1:60028 - "GET /api/online/status HTTP/1.1" 200
+22:58:20.971 INFO     uvicorn.access         | 127.0.0.1:60028 - "GET /api/fbb/light HTTP/1.1" 200
+22:58:22.791 INFO     uvicorn.access         | 127.0.0.1:60028 - "GET /api/online/status HTTP/1.1" 200
+22:58:24.992 INFO     uvicorn.access         | 127.0.0.1:60028 - "GET /api/fbb/light HTTP/1.1" 200
+22:58:27.811 INFO     uvicorn.access         | 127.0.0.1:60028 - "GET /api/online/status HTTP/1.1" 200
+22:58:29.007 INFO     uvicorn.access         | 127.0.0.1:60028 - "GET /api/fbb/light HTTP/1.1" 200
+22:58:32.816 INFO     uvicorn.access         | 127.0.0.1:60028 - "GET /api/online/status HTTP/1.1" 200
+22:58:33.025 INFO     uvicorn.access         | 127.0.0.1:60028 - "GET /api/fbb/light HTTP/1.1" 200
+22:58:37.040 INFO     uvicorn.access         | 127.0.0.1:60028 - "GET /api/fbb/light HTTP/1.1" 200
+22:58:37.823 INFO     uvicorn.access         | 127.0.0.1:60028 - "GET /api/online/status HTTP/1.1" 200
+22:58:40.979 INFO     uvicorn.access         | 127.0.0.1:60028 - "POST /api/fbb/light/dashboard_visible HTTP/1.1" 200
+22:58:41.053 INFO     uvicorn.access         | 127.0.0.1:60028 - "GET /api/fbb/light HTTP/1.1" 200
+22:58:42.846 INFO     uvicorn.access         | 127.0.0.1:60028 - "GET /api/online/status HTTP/1.1" 200
+22:58:45.075 INFO     uvicorn.access         | 127.0.0.1:60028 - "GET /api/fbb/light HTTP/1.1" 200
+22:58:47.868 INFO     uvicorn.access         | 127.0.0.1:60028 - "GET /api/online/status HTTP/1.1" 200
+22:58:49.087 INFO     uvicorn.access         | 127.0.0.1:60028 - "GET /api/fbb/light HTTP/1.1" 200
+22:58:52.885 INFO     uvicorn.access         | 127.0.0.1:60028 - "GET /api/online/status HTTP/1.1" 200
+22:58:53.097 INFO     uvicorn.access         | 127.0.0.1:60028 - "GET /api/fbb/light HTTP/1.1" 200
+22:58:57.106 INFO     uvicorn.access         | 127.0.0.1:60028 - "GET /api/fbb/light HTTP/1.1" 200
+22:58:57.898 INFO     uvicorn.access         | 127.0.0.1:60028 - "GET /api/online/status HTTP/1.1" 200
+22:59:01.130 INFO     uvicorn.access         | 127.0.0.1:60028 - "GET /api/fbb/light HTTP/1.1" 200
+22:59:02.918 INFO     uvicorn.access         | 127.0.0.1:60028 - "GET /api/online/status HTTP/1.1" 200
+22:59:05.163 INFO     uvicorn.access         | 127.0.0.1:60028 - "GET /api/fbb/light HTTP/1.1" 200
+22:59:07.935 INFO     uvicorn.access         | 127.0.0.1:60028 - "GET /api/online/status HTTP/1.1" 200
+22:59:09.173 INFO     uvicorn.access         | 127.0.0.1:60028 - "GET /api/fbb/light HTTP/1.1" 200
+22:59:10.978 INFO     uvicorn.access         | 127.0.0.1:60028 - "POST /api/fbb/light/dashboard_visible HTTP/1.1" 200
+22:59:12.949 INFO     uvicorn.access         | 127.0.0.1:60028 - "GET /api/online/status HTTP/1.1" 200
+22:59:13.182 INFO     uvicorn.access         | 127.0.0.1:60028 - "GET /api/fbb/light HTTP/1.1" 200
+22:59:13.542 INFO     fbb.mem                | [mem] caches relâchés (idle) : Private 2127 → 368 Mo (−1759 mesurés, ~808 estimés, 50 entrées recon)
+22:59:17.205 INFO     uvicorn.access         | 127.0.0.1:60028 - "GET /api/fbb/light HTTP/1.1" 200
+22:59:17.958 INFO     uvicorn.access         | 127.0.0.1:60028 - "GET /api/online/status HTTP/1.1" 200
+22:59:21.221 INFO     uvicorn.access         | 127.0.0.1:60028 - "GET /api/fbb/light HTTP/1.1" 200
+22:59:22.995 INFO     uvicorn.access         | 127.0.0.1:60028 - "GET /api/online/status HTTP/1.1" 200
+22:59:25.231 INFO     uvicorn.access         | 127.0.0.1:60028 - "GET /api/fbb/light HTTP/1.1" 200
+22:59:28.007 INFO     uvicorn.access         | 127.0.0.1:60028 - "GET /api/online/status HTTP/1.1" 200
+22:59:29.237 INFO     uvicorn.access         | 127.0.0.1:60028 - "GET /api/fbb/light HTTP/1.1" 200
+22:59:33.014 INFO     uvicorn.access         | 127.0.0.1:60028 - "GET /api/online/status HTTP/1.1" 200
+22:59:33.246 INFO     uvicorn.access         | 127.0.0.1:60028 - "GET /api/fbb/light HTTP/1.1" 200
+22:59:37.259 INFO     uvicorn.access         | 127.0.0.1:60028 - "GET /api/fbb/light HTTP/1.1" 200
+22:59:38.033 INFO     uvicorn.access         | 127.0.0.1:60028 - "GET /api/online/status HTTP/1.1" 200
+22:59:40.986 INFO     uvicorn.access         | 127.0.0.1:60028 - "POST /api/fbb/light/dashboard_visible HTTP/1.1" 200
+22:59:41.277 INFO     uvicorn.access         | 127.0.0.1:60028 - "GET /api/fbb/light HTTP/1.1" 200
+22:59:43.052 INFO     uvicorn.access         | 127.0.0.1:60028 - "GET /api/online/status HTTP/1.1" 200
+22:59:45.298 INFO     uvicorn.access         | 127.0.0.1:60028 - "GET /api/fbb/light HTTP/1.1" 200
+22:59:48.121 INFO     uvicorn.access         | 127.0.0.1:60028 - "GET /api/online/status HTTP/1.1" 200
+22:59:49.309 INFO     uvicorn.access         | 127.0.0.1:60028 - "GET /api/fbb/light HTTP/1.1" 200
+22:59:53.132 INFO     uvicorn.access         | 127.0.0.1:60028 - "GET /api/online/status HTTP/1.1" 200
+22:59:53.316 INFO     uvicorn.access         | 127.0.0.1:60028 - "GET /api/fbb/light HTTP/1.1" 200
+22:59:57.334 INFO     uvicorn.access         | 127.0.0.1:60028 - "GET /api/fbb/light HTTP/1.1" 200
+22:59:58.137 INFO     uvicorn.access         | 127.0.0.1:60028 - "GET /api/online/status HTTP/1.1" 200
+23:00:01.350 INFO     uvicorn.access         | 127.0.0.1:60028 - "GET /api/fbb/light HTTP/1.1" 200
+23:00:03.142 INFO     uvicorn.access         | 127.0.0.1:60028 - "GET /api/online/status HTTP/1.1" 200
+23:00:05.357 INFO     uvicorn.access         | 127.0.0.1:60028 - "GET /api/fbb/light HTTP/1.1" 200
+23:00:08.159 INFO     uvicorn.access         | 127.0.0.1:60028 - "GET /api/online/status HTTP/1.1" 200
+23:00:09.367 INFO     uvicorn.access         | 127.0.0.1:60028 - "GET /api/fbb/light HTTP/1.1" 200
+23:00:10.982 INFO     uvicorn.access         | 127.0.0.1:60028 - "POST /api/fbb/light/dashboard_visible HTTP/1.1" 200
+23:00:13.171 INFO     uvicorn.access         | 127.0.0.1:60028 - "GET /api/online/status HTTP/1.1" 200
+23:00:13.386 INFO     uvicorn.access         | 127.0.0.1:60028 - "GET /api/fbb/light HTTP/1.1" 200
+23:00:17.403 INFO     uvicorn.access         | 127.0.0.1:60028 - "GET /api/fbb/light HTTP/1.1" 200
+23:00:18.178 INFO     uvicorn.access         | 127.0.0.1:60028 - "GET /api/online/status HTTP/1.1" 200
+23:00:21.411 INFO     uvicorn.access         | 127.0.0.1:60028 - "GET /api/fbb/light HTTP/1.1" 200
+23:00:23.189 INFO     uvicorn.access         | 127.0.0.1:60028 - "GET /api/online/status HTTP/1.1" 200
+23:00:25.427 INFO     uvicorn.access         | 127.0.0.1:60028 - "GET /api/fbb/light HTTP/1.1" 200
+23:00:28.202 INFO     uvicorn.access         | 127.0.0.1:60028 - "GET /api/online/status HTTP/1.1" 200
+23:00:29.448 INFO     uvicorn.access         | 127.0.0.1:60028 - "GET /api/fbb/light HTTP/1.1" 200
+23:00:33.216 INFO     uvicorn.access         | 127.0.0.1:60028 - "GET /api/online/status HTTP/1.1" 200
+23:00:33.469 INFO     uvicorn.access         | 127.0.0.1:60028 - "GET /api/fbb/light HTTP/1.1" 200
+23:00:37.486 INFO     uvicorn.access         | 127.0.0.1:60028 - "GET /api/fbb/light HTTP/1.1" 200
+23:00:38.221 INFO     uvicorn.access         | 127.0.0.1:60028 - "GET /api/online/status HTTP/1.1" 200
+23:00:40.982 INFO     uvicorn.access         | 127.0.0.1:60028 - "POST /api/fbb/light/dashboard_visible HTTP/1.1" 200
+23:00:41.503 INFO     uvicorn.access         | 127.0.0.1:60028 - "GET /api/fbb/light HTTP/1.1" 200
+23:00:43.235 INFO     uvicorn.access         | 127.0.0.1:60028 - "GET /api/online/status HTTP/1.1" 200
+23:00:45.520 INFO     uvicorn.access         | 127.0.0.1:60028 - "GET /api/fbb/light HTTP/1.1" 200
+23:00:48.252 INFO     uvicorn.access         | 127.0.0.1:60028 - "GET /api/online/status HTTP/1.1" 200
+23:00:49.531 INFO     uvicorn.access         | 127.0.0.1:60028 - "GET /api/fbb/light HTTP/1.1" 200
+23:00:53.270 INFO     uvicorn.access         | 127.0.0.1:60028 - "GET /api/online/status HTTP/1.1" 200
+23:00:53.538 INFO     uvicorn.access         | 127.0.0.1:60028 - "GET /api/fbb/light HTTP/1.1" 200
+23:00:57.553 INFO     uvicorn.access         | 127.0.0.1:60028 - "GET /api/fbb/light HTTP/1.1" 200
+23:00:58.285 INFO     uvicorn.access         | 127.0.0.1:60028 - "GET /api/online/status HTTP/1.1" 200
+23:01:01.573 INFO     uvicorn.access         | 127.0.0.1:60028 - "GET /api/fbb/light HTTP/1.1" 200
+23:01:03.299 INFO     uvicorn.access         | 127.0.0.1:60028 - "GET /api/online/status HTTP/1.1" 200
+23:01:05.583 INFO     uvicorn.access         | 127.0.0.1:60028 - "GET /api/fbb/light HTTP/1.1" 200
+23:01:08.317 INFO     uvicorn.access         | 127.0.0.1:60028 - "GET /api/online/status HTTP/1.1" 200
+23:01:09.595 INFO     uvicorn.access         | 127.0.0.1:60028 - "GET /api/fbb/light HTTP/1.1" 200
+23:01:10.990 INFO     uvicorn.access         | 127.0.0.1:60028 - "POST /api/fbb/light/dashboard_visible HTTP/1.1" 200
+23:01:13.334 INFO     uvicorn.access         | 127.0.0.1:60028 - "GET /api/online/status HTTP/1.1" 200
+23:01:13.606 INFO     uvicorn.access         | 127.0.0.1:60028 - "GET /api/fbb/light HTTP/1.1" 200
+23:01:17.626 INFO     uvicorn.access         | 127.0.0.1:60028 - "GET /api/fbb/light HTTP/1.1" 200
+23:01:18.346 INFO     uvicorn.access         | 127.0.0.1:60028 - "GET /api/online/status HTTP/1.1" 200
+23:01:21.636 INFO     uvicorn.access         | 127.0.0.1:60028 - "GET /api/fbb/light HTTP/1.1" 200
+23:01:23.351 INFO     uvicorn.access         | 127.0.0.1:60028 - "GET /api/online/status HTTP/1.1" 200
+23:01:25.655 INFO     uvicorn.access         | 127.0.0.1:60028 - "GET /api/fbb/light HTTP/1.1" 200
+23:01:28.363 INFO     uvicorn.access         | 127.0.0.1:60028 - "GET /api/online/status HTTP/1.1" 200
+23:01:29.662 INFO     uvicorn.access         | 127.0.0.1:60028 - "GET /api/fbb/light HTTP/1.1" 200
+23:01:33.374 INFO     uvicorn.access         | 127.0.0.1:60028 - "GET /api/online/status HTTP/1.1" 200
+23:01:33.684 INFO     uvicorn.access         | 127.0.0.1:60028 - "GET /api/fbb/light HTTP/1.1" 200
+23:01:37.696 INFO     uvicorn.access         | 127.0.0.1:60028 - "GET /api/fbb/light HTTP/1.1" 200
+23:01:38.386 INFO     uvicorn.access         | 127.0.0.1:60028 - "GET /api/online/status HTTP/1.1" 200
+23:01:40.983 INFO     uvicorn.access         | 127.0.0.1:60028 - "POST /api/fbb/light/dashboard_visible HTTP/1.1" 200
+23:01:41.702 INFO     uvicorn.access         | 127.0.0.1:60028 - "GET /api/fbb/light HTTP/1.1" 200
+23:01:43.398 INFO     uvicorn.access         | 127.0.0.1:60028 - "GET /api/online/status HTTP/1.1" 200
+23:01:45.709 INFO     uvicorn.access         | 127.0.0.1:60028 - "GET /api/fbb/light HTTP/1.1" 200
+23:01:48.402 INFO     uvicorn.access         | 127.0.0.1:60028 - "GET /api/online/status HTTP/1.1" 200
+23:01:49.714 INFO     uvicorn.access         | 127.0.0.1:60028 - "GET /api/fbb/light HTTP/1.1" 200
+23:01:53.416 INFO     uvicorn.access         | 127.0.0.1:60028 - "GET /api/online/status HTTP/1.1" 200
+23:01:53.719 INFO     uvicorn.access         | 127.0.0.1:60028 - "GET /api/fbb/light HTTP/1.1" 200
+23:01:57.730 INFO     uvicorn.access         | 127.0.0.1:60028 - "GET /api/fbb/light HTTP/1.1" 200
+23:01:58.432 INFO     uvicorn.access         | 127.0.0.1:60028 - "GET /api/online/status HTTP/1.1" 200
+23:02:01.738 INFO     uvicorn.access         | 127.0.0.1:60028 - "GET /api/fbb/light HTTP/1.1" 200
+23:02:03.450 INFO     uvicorn.access         | 127.0.0.1:60028 - "GET /api/online/status HTTP/1.1" 200
+23:02:05.750 INFO     uvicorn.access         | 127.0.0.1:60028 - "GET /api/fbb/light HTTP/1.1" 200
+23:02:08.465 INFO     uvicorn.access         | 127.0.0.1:60028 - "GET /api/online/status HTTP/1.1" 200
+23:02:09.769 INFO     uvicorn.access         | 127.0.0.1:60028 - "GET /api/fbb/light HTTP/1.1" 200
+23:02:10.977 INFO     uvicorn.access         | 127.0.0.1:60028 - "POST /api/fbb/light/dashboard_visible HTTP/1.1" 200
+23:02:13.481 INFO     uvicorn.access         | 127.0.0.1:60028 - "GET /api/online/status HTTP/1.1" 200
+23:02:13.787 INFO     uvicorn.access         | 127.0.0.1:60028 - "GET /api/fbb/light HTTP/1.1" 200
+23:02:17.805 INFO     uvicorn.access         | 127.0.0.1:60028 - "GET /api/fbb/light HTTP/1.1" 200
+23:02:18.497 INFO     uvicorn.access         | 127.0.0.1:60028 - "GET /api/online/status HTTP/1.1" 200
+23:02:21.819 INFO     uvicorn.access         | 127.0.0.1:60028 - "GET /api/fbb/light HTTP/1.1" 200
+23:02:23.514 INFO     uvicorn.access         | 127.0.0.1:60028 - "GET /api/online/status HTTP/1.1" 200
+23:02:25.843 INFO     uvicorn.access         | 127.0.0.1:60028 - "GET /api/fbb/light HTTP/1.1" 200
+23:02:28.531 INFO     uvicorn.access         | 127.0.0.1:60028 - "GET /api/online/status HTTP/1.1" 200
+23:02:29.851 INFO     uvicorn.access         | 127.0.0.1:60028 - "GET /api/fbb/light HTTP/1.1" 200
+23:02:33.541 INFO     uvicorn.access         | 127.0.0.1:60028 - "GET /api/online/status HTTP/1.1" 200
+23:02:33.864 INFO     uvicorn.access         | 127.0.0.1:60028 - "GET /api/fbb/light HTTP/1.1" 200
+23:02:37.876 INFO     uvicorn.access         | 127.0.0.1:60028 - "GET /api/fbb/light HTTP/1.1" 200
+23:02:38.554 INFO     uvicorn.access         | 127.0.0.1:60028 - "GET /api/online/status HTTP/1.1" 200
+23:02:40.980 INFO     uvicorn.access         | 127.0.0.1:60028 - "POST /api/fbb/light/dashboard_visible HTTP/1.1" 200
+23:02:41.885 INFO     uvicorn.access         | 127.0.0.1:60028 - "GET /api/fbb/light HTTP/1.1" 200
+23:02:43.560 INFO     uvicorn.access         | 127.0.0.1:60028 - "GET /api/online/status HTTP/1.1" 200
+23:02:45.905 INFO     uvicorn.access         | 127.0.0.1:60028 - "GET /api/fbb/light HTTP/1.1" 200
+23:02:48.570 INFO     uvicorn.access         | 127.0.0.1:60028 - "GET /api/online/status HTTP/1.1" 200
+23:02:49.919 INFO     uvicorn.access         | 127.0.0.1:60028 - "GET /api/fbb/light HTTP/1.1" 200
+23:02:53.581 INFO     uvicorn.access         | 127.0.0.1:60028 - "GET /api/online/status HTTP/1.1" 200
+23:02:53.933 INFO     uvicorn.access         | 127.0.0.1:60028 - "GET /api/fbb/light HTTP/1.1" 200
+23:02:57.944 INFO     uvicorn.access         | 127.0.0.1:60028 - "GET /api/fbb/light HTTP/1.1" 200
+23:02:58.586 INFO     uvicorn.access         | 127.0.0.1:60028 - "GET /api/online/status HTTP/1.1" 200
+23:03:01.964 INFO     uvicorn.access         | 127.0.0.1:60028 - "GET /api/fbb/light HTTP/1.1" 200
+23:03:03.599 INFO     uvicorn.access         | 127.0.0.1:60028 - "GET /api/online/status HTTP/1.1" 200
+23:03:05.976 INFO     uvicorn.access         | 127.0.0.1:60028 - "GET /api/fbb/light HTTP/1.1" 200
+23:03:08.672 INFO     uvicorn.access         | 127.0.0.1:60028 - "GET /api/online/status HTTP/1.1" 200
+23:03:08.706 INFO     fbb.campaign_mods      | [durée] build_campaign_mods 13.9 ms
+23:03:08.710 INFO     uvicorn.access         | 127.0.0.1:56983 - "GET /api/kneeboard/print_state HTTP/1.1" 200
+23:03:08.711 INFO     uvicorn.access         | 127.0.0.1:61636 - "GET /api/mission/save_campaign_state HTTP/1.1" 200
+23:03:08.717 INFO     uvicorn.access         | 127.0.0.1:60028 - "GET /api/dtc/import/sources HTTP/1.1" 200
+23:03:08.969 INFO     uvicorn.access         | 127.0.0.1:60028 - "GET /api/dashboard HTTP/1.1" 200
+23:03:09.621 DEBUG    utils.bms_cam_meta     | plan Link 16 .l16.txtpb absent : C:\Falcon\Falcon BMS 4.38\Data\Campaign\TNG_OBE1.l16.txtpb
+23:03:09.621 DEBUG    utils.bms_cam_meta     | plan IFF .iff absent : C:\Falcon\Falcon BMS 4.38\Data\Campaign\TNG_OBE1.iff
+23:03:09.629 INFO     fbb.web                | [perf] http GET /api/dtc/pending 950 ms
+23:03:09.629 INFO     uvicorn.access         | 127.0.0.1:57399 - "GET /api/dtc/pending HTTP/1.1" 200
+23:03:09.983 INFO     uvicorn.access         | 127.0.0.1:57399 - "GET /api/fbb/light HTTP/1.1" 200
+23:03:10.739 INFO     fbb.mem                | [mem] caches relâchés (idle) : Private 390 → 383 Mo (−7 mesurés, ~0 estimés, 1 entrées recon)
+23:03:10.913 INFO     uvicorn.access         | 127.0.0.1:57399 - "GET /api/fbb_mode HTTP/1.1" 200
+23:03:10.923 INFO     fbb.web.launcher       | quit_app : fermeture de FBB demandée
+23:03:10.925 DEBUG    fbb.web.launcher       | window_layout.json sauvegardé (30 fenêtres)
+23:03:10.929 DEBUG    fbb.web.launcher       | native pywebview: read x/y/w/h (snapshot) "dashboard" tid=Dummy-5 
+23:03:10.930 DEBUG    fbb.web.launcher       | Snapshot géométrie "dashboard" : 460x672 @ (24,24)
+23:03:10.931 DEBUG    fbb.web.launcher       | window_layout.json sauvegardé (30 fenêtres)
+23:03:10.949 INFO     uvicorn.access         | 127.0.0.1:57399 - "POST /api/fbb/light/dashboard_visible HTTP/1.1" 200
+23:03:11.059 DEBUG    fbb.web                | WS keepalive terminé (déconnexion client)
+23:03:11.060 DEBUG    fbb.ws                 | WS disconnect — 0 clients
+23:03:11.064 INFO     uvicorn.error          | connection closed
+23:03:11.068 INFO     fbb.web.launcher       | Dashboard fermé. Bye.
+23:03:11.073 INFO     fbb.mem                | [mem] caches relâchés (sommeil) : Private 382 → 381 Mo (−0 mesurés, ~0 estimés, 0 entrées recon)
+23:03:19.471 WARNING  fbb.web.launcher       | quit_app : process vivant après 3 s → os._exit(0)
