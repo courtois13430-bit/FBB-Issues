@@ -1,0 +1,1722 @@
+2026-12-06 19:36:44.843 | ========================================================================
+2026-12-06 19:36:44.843 | startup                  | FBB 1.107.0 — session 2026-12-06 19:36:44
+2026-12-06 19:36:44.843 | startup                  | Répertoire : C:\Users\thcab\AppData\Local\Programs\FBB\_internal
+2026-12-06 19:36:44.843 | startup                  | Python 3.14.5
+2026-12-06 19:36:44.843 | ========================================================================
+2026-12-06 19:36:44.844 | system                   | OS : Windows 11 10.0.26300, AMD64, 12 CPU, RAM 32 GB
+2026-12-06 19:36:44.855 | system                   | Machine : <masqué> / Intel64 Family 6 Model 165 Stepping 5, GenuineIntel
+2026-12-06 19:36:44.855 | registry                 | BMS baseDir : C:\Falcon BMS 4.38
+2026-12-06 19:36:44.855 | registry                 | BMS theater : Korea KTO  pilot : Rouge
+2026-12-06 19:36:45.149 | mc_state                 | module chargé — prédicat MC unique (#222)
+2026-12-06 19:36:48.910 | telemetry                | ping OK v1.107.0 Windows 11 canal=prod → HTTP 200
+2026-12-06 19:36:49.058 | parse_health             | SA6.tac: records 4/4, bytes 2651/2651, rejects=0, exc=0, constr_err=0, first_desync=None
+2026-12-06 19:36:50.030 | dtc_mfd                  | event=read path=Rouge.ini mtime=2026-12-03 21:37:12 mfd=45/96
+2026-12-06 19:36:50.250 | bms_atc                  | 21 aérodromes avec marquage ATC dans C:\Falcon BMS 4.38\Data\Terrdata\ATC
+2026-12-06 19:36:50.780 | ato_departure            | resolved=1/1
+2026-12-06 19:36:56.125 | ato_departure            | resolved=1/1
+2026-12-06 19:36:56.548 | campaign_mods            | {'fpln': 0, 'loadout': 0, 'laser': 0, 'bullseye': 0, 'deletes': 0, 'packages': 0} sig=-
+2026-12-06 19:36:57.115 | link16_fill              | package=0 (-0) buddies=0 (-0)
+2026-12-06 19:36:57.525 | radiomap_service         | radiomap path=C:\Falcon BMS 4.38\Data\Campaign\RadioMap.dat entries=1530 (campaigndir)
+2026-12-06 19:36:59.420 | radiomap_service         | radiomap path=C:\Falcon BMS 4.38\Data\Campaign\RadioMap.dat entries=1530 (campaigndir)
+2026-12-06 19:36:59.420 | package_comms            | tactical ch=6 primary=Falcon 6 uhf=328.625
+2026-12-06 19:36:59.433 | dtc_render               | path=Rouge.ini n_stpt=24 n_lines=1 n_ppt=1 n_dpi=0 n_divert=0 n_sections=0 hash=014d2e44
+2026-12-06 19:37:45.397 | campaign_mods            | {'fpln': 0, 'loadout': 0, 'laser': 0, 'bullseye': 0, 'deletes': 0, 'packages': 0} sig=-
+2026-12-06 19:37:45.411 | link16_fill              | package=0 (-0) buddies=0 (-0)
+2026-12-06 19:37:45.415 | radiomap_service         | radiomap path=C:\Falcon BMS 4.38\Data\Campaign\RadioMap.dat entries=1530 (campaigndir)
+2026-12-06 19:37:45.418 | radiomap_service         | radiomap path=C:\Falcon BMS 4.38\Data\Campaign\RadioMap.dat entries=1530 (campaigndir)
+2026-12-06 19:37:45.418 | package_comms            | tactical ch=6 primary=Falcon 6 uhf=328.625
+2026-12-06 19:37:45.426 | dtc_render               | path=Rouge.ini n_stpt=24 n_lines=1 n_ppt=1 n_dpi=0 n_divert=0 n_sections=0 hash=014d2e44
+2026-12-06 19:37:45.523 | ato_departure            | resolved=1/1
+2026-12-06 19:38:43.963 | link16_fill              | package=0 (-0) buddies=0 (-0)
+2026-12-06 19:38:43.965 | campaign_mods            | {'fpln': 0, 'loadout': 0, 'laser': 0, 'bullseye': 0, 'deletes': 0, 'packages': 0} sig=-
+2026-12-06 19:38:43.973 | radiomap_service         | radiomap path=C:\Falcon BMS 4.38\Data\Campaign\RadioMap.dat entries=1530 (campaigndir)
+2026-12-06 19:38:43.976 | radiomap_service         | radiomap path=C:\Falcon BMS 4.38\Data\Campaign\RadioMap.dat entries=1530 (campaigndir)
+2026-12-06 19:38:43.976 | package_comms            | tactical ch=6 primary=Falcon 6 uhf=328.625
+2026-12-06 19:38:43.985 | dtc_render               | path=Rouge.ini n_stpt=24 n_lines=1 n_ppt=1 n_dpi=0 n_divert=0 n_sections=0 hash=014d2e44
+2026-12-06 19:38:44.077 | ato_departure            | resolved=1/1
+2026-12-06 19:39:35.007 | campaign_mods            | {'fpln': 0, 'loadout': 0, 'laser': 0, 'bullseye': 0, 'deletes': 0, 'packages': 0} sig=-
+2026-12-06 19:39:35.018 | link16_fill              | package=0 (-0) buddies=0 (-0)
+2026-12-06 19:39:35.022 | radiomap_service         | radiomap path=C:\Falcon BMS 4.38\Data\Campaign\RadioMap.dat entries=1530 (campaigndir)
+2026-12-06 19:39:35.024 | radiomap_service         | radiomap path=C:\Falcon BMS 4.38\Data\Campaign\RadioMap.dat entries=1530 (campaigndir)
+2026-12-06 19:39:35.025 | package_comms            | tactical ch=6 primary=Falcon 6 uhf=328.625
+2026-12-06 19:39:35.032 | dtc_render               | path=Rouge.ini n_stpt=24 n_lines=1 n_ppt=1 n_dpi=0 n_divert=0 n_sections=0 hash=014d2e44
+2026-12-06 19:39:35.143 | ato_departure            | resolved=1/1
+2026-12-06 19:39:42.351 | campaign_mods            | {'fpln': 0, 'loadout': 0, 'laser': 0, 'bullseye': 0, 'deletes': 0, 'packages': 0} sig=-
+2026-12-06 19:39:42.373 | link16_fill              | package=0 (-0) buddies=0 (-0)
+2026-12-06 19:39:42.376 | radiomap_service         | radiomap path=C:\Falcon BMS 4.38\Data\Campaign\RadioMap.dat entries=1530 (campaigndir)
+2026-12-06 19:39:42.379 | radiomap_service         | radiomap path=C:\Falcon BMS 4.38\Data\Campaign\RadioMap.dat entries=1530 (campaigndir)
+2026-12-06 19:39:42.379 | package_comms            | tactical ch=6 primary=Falcon 6 uhf=328.625
+2026-12-06 19:39:42.387 | dtc_render               | path=Rouge.ini n_stpt=24 n_lines=1 n_ppt=1 n_dpi=0 n_divert=0 n_sections=0 hash=014d2e44
+2026-12-06 19:39:42.485 | ato_departure            | resolved=1/1
+2026-12-06 19:39:52.472 | campaign_mods            | {'fpln': 0, 'loadout': 0, 'laser': 0, 'bullseye': 0, 'deletes': 0, 'packages': 0} sig=-
+2026-12-06 19:39:52.492 | link16_fill              | package=0 (-0) buddies=0 (-0)
+2026-12-06 19:39:52.496 | radiomap_service         | radiomap path=C:\Falcon BMS 4.38\Data\Campaign\RadioMap.dat entries=1530 (campaigndir)
+2026-12-06 19:39:52.498 | radiomap_service         | radiomap path=C:\Falcon BMS 4.38\Data\Campaign\RadioMap.dat entries=1530 (campaigndir)
+2026-12-06 19:39:52.498 | package_comms            | tactical ch=6 primary=Falcon 6 uhf=328.625
+2026-12-06 19:39:52.506 | dtc_render               | path=Rouge.ini n_stpt=24 n_lines=1 n_ppt=1 n_dpi=0 n_divert=0 n_sections=0 hash=014d2e44
+2026-12-06 19:39:52.600 | ato_departure            | resolved=1/1
+2026-12-06 19:47:55.688 | campaign_mods            | {'fpln': 0, 'loadout': 0, 'laser': 0, 'bullseye': 0, 'deletes': 0, 'packages': 0} sig=-
+2026-12-06 19:47:55.705 | link16_fill              | package=0 (-0) buddies=0 (-0)
+2026-12-06 19:47:55.711 | radiomap_service         | radiomap path=C:\Falcon BMS 4.38\Data\Campaign\RadioMap.dat entries=1530 (campaigndir)
+2026-12-06 19:47:56.109 | ato_departure            | resolved=1/1
+2026-12-06 19:47:56.691 | radiomap_service         | radiomap path=C:\Falcon BMS 4.38\Data\Campaign\RadioMap.dat entries=1530 (campaigndir)
+2026-12-06 19:47:56.691 | package_comms            | tactical ch=6 primary=Falcon 6 uhf=328.625
+2026-12-06 19:47:56.700 | dtc_render               | path=Rouge.ini n_stpt=24 n_lines=1 n_ppt=0 n_dpi=0 n_divert=0 n_sections=0 hash=78353ed2
+2026-12-06 19:48:03.598 | ato_departure            | resolved=1/1
+2026-12-06 19:48:03.623 | ato_target               | index_built names=6002 memo=True
+2026-12-06 19:48:03.866 | radiomap_service         | radiomap path=C:\Falcon BMS 4.38\Data\Campaign\RadioMap.dat entries=1530 (campaigndir)
+2026-12-06 19:48:03.867 | ato_target               | resolved id=8005 target=Air Defense
+2026-12-06 19:48:03.892 | ato_aircraft_details     | vu=20006 aircraft=2 details=2
+2026-12-06 19:48:03.894 | ato_target               | resolved id=8005 target=Air Defense
+2026-12-06 19:48:07.533 | campaign_mods            | {'fpln': 0, 'loadout': 0, 'laser': 0, 'bullseye': 0, 'deletes': 0, 'packages': 0} sig=-
+2026-12-06 19:48:07.566 | link16_fill              | package=0 (-0) buddies=0 (-0)
+2026-12-06 19:48:07.571 | radiomap_service         | radiomap path=C:\Falcon BMS 4.38\Data\Campaign\RadioMap.dat entries=1530 (campaigndir)
+2026-12-06 19:48:07.574 | radiomap_service         | radiomap path=C:\Falcon BMS 4.38\Data\Campaign\RadioMap.dat entries=1530 (campaigndir)
+2026-12-06 19:48:07.574 | package_comms            | tactical ch=6 primary=Falcon 6 uhf=328.625
+2026-12-06 19:48:07.583 | dtc_render               | path=Rouge.ini n_stpt=24 n_lines=1 n_ppt=0 n_dpi=0 n_divert=0 n_sections=0 hash=78353ed2
+2026-12-06 19:48:07.663 | ato_departure            | resolved=1/1
+2026-12-06 19:48:24.605 | parse_health             | temps_monté.tac: records 3/3, bytes 2371/2371, rejects=0, exc=0, constr_err=0, first_desync=None
+2026-12-06 19:48:24.746 | dtc_mfd                  | event=read path=Rouge.ini mtime=2026-12-06 19:47:38 mfd=45/96
+2026-12-06 19:48:25.213 | swap_context             | origin=load_cam cam='temps_monté.tac' loaded=True err=''
+2026-12-06 19:48:25.271 | ato_departure            | resolved=1/1
+2026-12-06 19:48:25.320 | ato_departure            | resolved=1/1
+2026-12-06 19:48:25.622 | campaign_mods            | {'fpln': 0, 'loadout': 0, 'laser': 0, 'bullseye': 0, 'deletes': 0, 'packages': 0} sig=-
+2026-12-06 19:48:25.695 | link16_fill              | package=0 (-0) buddies=0 (-0)
+2026-12-06 19:48:25.699 | radiomap_service         | radiomap path=C:\Falcon BMS 4.38\Data\Campaign\RadioMap.dat entries=1530 (campaigndir)
+2026-12-06 19:48:26.704 | radiomap_service         | radiomap path=C:\Falcon BMS 4.38\Data\Campaign\RadioMap.dat entries=1530 (campaigndir)
+2026-12-06 19:48:26.704 | package_comms            | tactical ch=6 primary=Mudhen 2 uhf=291.825
+2026-12-06 19:48:26.719 | dtc_render               | path=Rouge.ini n_stpt=24 n_lines=1 n_ppt=0 n_dpi=0 n_divert=0 n_sections=37 hash=78353ed2
+2026-12-06 19:48:26.761 | dtc_mfd                  | event=read path=Rouge.ini mtime=2026-12-06 19:47:38 mfd=45/96
+2026-12-06 19:48:26.798 | swap_context             | origin=select_cam:browse cam='temps_monté.tac' loaded=True err=''
+2026-12-06 19:48:26.809 | ato_departure            | resolved=1/1
+2026-12-06 19:48:26.839 | ato_departure            | resolved=1/1
+2026-12-06 19:48:27.236 | campaign_mods            | {'fpln': 0, 'loadout': 0, 'laser': 0, 'bullseye': 0, 'deletes': 0, 'packages': 0} sig=-
+2026-12-06 19:48:27.262 | link16_fill              | package=0 (-0) buddies=0 (-0)
+2026-12-06 19:48:27.276 | radiomap_service         | radiomap path=C:\Falcon BMS 4.38\Data\Campaign\RadioMap.dat entries=1530 (campaigndir)
+2026-12-06 19:48:27.283 | radiomap_service         | radiomap path=C:\Falcon BMS 4.38\Data\Campaign\RadioMap.dat entries=1530 (campaigndir)
+2026-12-06 19:48:27.283 | package_comms            | tactical ch=6 primary=Mudhen 2 uhf=291.825
+2026-12-06 19:48:27.297 | dtc_render               | path=Rouge.ini n_stpt=24 n_lines=1 n_ppt=0 n_dpi=0 n_divert=0 n_sections=37 hash=78353ed2
+2026-12-06 19:48:30.344 | dtc_mfd                  | event=read path=Rouge.ini mtime=2026-12-06 19:47:38 mfd=45/96
+2026-12-06 19:48:30.473 | swap_context             | origin=select_cam:browse cam='temps_monté.tac' loaded=True err=''
+2026-12-06 19:48:30.493 | ato_departure            | resolved=1/1
+2026-12-06 19:48:30.611 | ato_departure            | resolved=1/1
+2026-12-06 19:48:30.772 | dtc_mfd                  | event=read path=Rouge.ini mtime=2026-12-06 19:47:38 mfd=45/96
+2026-12-06 19:48:30.818 | swap_context             | origin=select_cam:browse cam='temps_monté.tac' loaded=True err=''
+2026-12-06 19:48:30.847 | ato_departure            | resolved=1/1
+2026-12-06 19:48:30.933 | ato_departure            | resolved=1/1
+2026-12-06 19:48:31.225 | campaign_mods            | {'fpln': 0, 'loadout': 0, 'laser': 0, 'bullseye': 0, 'deletes': 0, 'packages': 0} sig=-
+2026-12-06 19:48:31.257 | link16_fill              | package=0 (-0) buddies=0 (-0)
+2026-12-06 19:48:31.267 | radiomap_service         | radiomap path=C:\Falcon BMS 4.38\Data\Campaign\RadioMap.dat entries=1530 (campaigndir)
+2026-12-06 19:48:31.271 | radiomap_service         | radiomap path=C:\Falcon BMS 4.38\Data\Campaign\RadioMap.dat entries=1530 (campaigndir)
+2026-12-06 19:48:31.271 | package_comms            | tactical ch=6 primary=Mudhen 2 uhf=291.825
+2026-12-06 19:48:31.282 | dtc_render               | path=Rouge.ini n_stpt=24 n_lines=1 n_ppt=0 n_dpi=0 n_divert=0 n_sections=37 hash=78353ed2
+2026-12-06 19:48:32.217 | ato_departure            | resolved=1/1
+2026-12-06 19:48:32.239 | ato_target               | index_built names=6001 memo=True
+2026-12-06 19:48:32.285 | radiomap_service         | radiomap path=C:\Falcon BMS 4.38\Data\Campaign\RadioMap.dat entries=1530 (campaigndir)
+2026-12-06 19:48:32.289 | ato_aircraft_details     | vu=20006 aircraft=1 details=1
+2026-12-06 19:49:00.718 | campaign_mods            | {'fpln': 0, 'loadout': 0, 'laser': 0, 'bullseye': 0, 'deletes': 0, 'packages': 0} sig=-
+2026-12-06 19:49:00.732 | link16_fill              | package=0 (-0) buddies=0 (-0)
+2026-12-06 19:49:00.736 | radiomap_service         | radiomap path=C:\Falcon BMS 4.38\Data\Campaign\RadioMap.dat entries=1530 (campaigndir)
+2026-12-06 19:49:00.739 | radiomap_service         | radiomap path=C:\Falcon BMS 4.38\Data\Campaign\RadioMap.dat entries=1530 (campaigndir)
+2026-12-06 19:49:00.739 | package_comms            | tactical ch=6 primary=Mudhen 2 uhf=291.825
+2026-12-06 19:49:00.748 | dtc_render               | path=Rouge.ini n_stpt=24 n_lines=1 n_ppt=0 n_dpi=0 n_divert=0 n_sections=37 hash=78353ed2
+2026-12-06 19:49:00.853 | ato_departure            | resolved=1/1
+2026-12-06 19:49:02.157 | ato_departure            | resolved=1/1
+2026-12-06 19:49:02.178 | ato_departure            | resolved=1/1
+2026-12-06 19:49:02.557 | campaign_mods            | {'fpln': 0, 'loadout': 0, 'laser': 0, 'bullseye': 0, 'deletes': 0, 'packages': 0} sig=-
+2026-12-06 19:49:02.573 | link16_fill              | package=0 (-0) buddies=0 (-0)
+2026-12-06 19:49:02.578 | radiomap_service         | radiomap path=C:\Falcon BMS 4.38\Data\Campaign\RadioMap.dat entries=1530 (campaigndir)
+2026-12-06 19:49:02.580 | radiomap_service         | radiomap path=C:\Falcon BMS 4.38\Data\Campaign\RadioMap.dat entries=1530 (campaigndir)
+2026-12-06 19:49:02.580 | package_comms            | tactical ch=6 primary=Mudhen 2 uhf=291.825
+2026-12-06 19:49:02.589 | dtc_render               | path=Rouge.ini n_stpt=24 n_lines=1 n_ppt=0 n_dpi=0 n_divert=0 n_sections=37 hash=78353ed2
+2026-12-06 19:49:06.424 | campaign_mods            | {'fpln': 0, 'loadout': 0, 'laser': 0, 'bullseye': 0, 'deletes': 0, 'packages': 0} sig=-
+2026-12-06 19:49:06.444 | link16_fill              | package=0 (-0) buddies=0 (-0)
+2026-12-06 19:49:06.449 | radiomap_service         | radiomap path=C:\Falcon BMS 4.38\Data\Campaign\RadioMap.dat entries=1530 (campaigndir)
+2026-12-06 19:49:06.452 | radiomap_service         | radiomap path=C:\Falcon BMS 4.38\Data\Campaign\RadioMap.dat entries=1530 (campaigndir)
+2026-12-06 19:49:06.452 | package_comms            | tactical ch=6 primary=Mudhen 2 uhf=291.825
+2026-12-06 19:49:06.461 | dtc_render               | path=Rouge.ini n_stpt=24 n_lines=1 n_ppt=0 n_dpi=0 n_divert=0 n_sections=37 hash=78353ed2
+2026-12-06 19:49:06.555 | ato_departure            | resolved=1/1
+2026-12-06 19:49:19.941 | link16_fill              | package=0 (-0) buddies=0 (-0)
+2026-12-06 19:49:19.943 | campaign_mods            | {'fpln': 0, 'loadout': 0, 'laser': 0, 'bullseye': 0, 'deletes': 0, 'packages': 0} sig=-
+2026-12-06 19:49:19.952 | radiomap_service         | radiomap path=C:\Falcon BMS 4.38\Data\Campaign\RadioMap.dat entries=1530 (campaigndir)
+2026-12-06 19:49:19.955 | radiomap_service         | radiomap path=C:\Falcon BMS 4.38\Data\Campaign\RadioMap.dat entries=1530 (campaigndir)
+2026-12-06 19:49:19.955 | package_comms            | tactical ch=6 primary=Mudhen 2 uhf=291.825
+2026-12-06 19:49:19.964 | dtc_render               | path=Rouge.ini n_stpt=24 n_lines=1 n_ppt=0 n_dpi=0 n_divert=0 n_sections=37 hash=78353ed2
+2026-12-06 19:49:20.067 | ato_departure            | resolved=1/1
+2026-12-06 19:49:53.456 | campaign_mods            | {'fpln': 0, 'loadout': 0, 'laser': 0, 'bullseye': 0, 'deletes': 0, 'packages': 0} sig=-
+2026-12-06 19:49:53.470 | link16_fill              | package=0 (-0) buddies=0 (-0)
+2026-12-06 19:49:53.474 | radiomap_service         | radiomap path=C:\Falcon BMS 4.38\Data\Campaign\RadioMap.dat entries=1530 (campaigndir)
+2026-12-06 19:49:53.477 | radiomap_service         | radiomap path=C:\Falcon BMS 4.38\Data\Campaign\RadioMap.dat entries=1530 (campaigndir)
+2026-12-06 19:49:53.477 | package_comms            | tactical ch=6 primary=Mudhen 2 uhf=291.825
+2026-12-06 19:49:53.485 | dtc_render               | path=Rouge.ini n_stpt=24 n_lines=1 n_ppt=0 n_dpi=0 n_divert=0 n_sections=37 hash=78353ed2
+2026-12-06 19:49:53.589 | ato_departure            | resolved=1/1
+2026-12-06 19:50:53.114 | campaign_mods            | {'fpln': 0, 'loadout': 0, 'laser': 0, 'bullseye': 0, 'deletes': 0, 'packages': 0} sig=-
+2026-12-06 19:50:53.128 | link16_fill              | package=0 (-0) buddies=0 (-0)
+2026-12-06 19:50:53.132 | radiomap_service         | radiomap path=C:\Falcon BMS 4.38\Data\Campaign\RadioMap.dat entries=1530 (campaigndir)
+2026-12-06 19:50:53.135 | radiomap_service         | radiomap path=C:\Falcon BMS 4.38\Data\Campaign\RadioMap.dat entries=1530 (campaigndir)
+2026-12-06 19:50:53.135 | package_comms            | tactical ch=6 primary=Mudhen 2 uhf=291.825
+2026-12-06 19:50:53.144 | dtc_render               | path=Rouge.ini n_stpt=24 n_lines=1 n_ppt=0 n_dpi=0 n_divert=0 n_sections=37 hash=78353ed2
+2026-12-06 19:50:53.244 | ato_departure            | resolved=1/1
+2026-12-06 19:51:09.202 | campaign_mods            | {'fpln': 0, 'loadout': 0, 'laser': 0, 'bullseye': 0, 'deletes': 0, 'packages': 0} sig=-
+2026-12-06 19:51:09.211 | link16_fill              | package=0 (-0) buddies=0 (-0)
+2026-12-06 19:51:09.216 | radiomap_service         | radiomap path=C:\Falcon BMS 4.38\Data\Campaign\RadioMap.dat entries=1530 (campaigndir)
+2026-12-06 19:51:09.220 | radiomap_service         | radiomap path=C:\Falcon BMS 4.38\Data\Campaign\RadioMap.dat entries=1530 (campaigndir)
+2026-12-06 19:51:09.220 | package_comms            | tactical ch=6 primary=Mudhen 2 uhf=291.825
+2026-12-06 19:51:09.229 | dtc_render               | path=Rouge.ini n_stpt=24 n_lines=1 n_ppt=0 n_dpi=0 n_divert=0 n_sections=37 hash=78353ed2
+2026-12-06 19:51:09.316 | ato_departure            | resolved=1/1
+2026-12-06 20:15:46.981 | campaign_mods            | {'fpln': 0, 'loadout': 0, 'laser': 0, 'bullseye': 0, 'deletes': 0, 'packages': 0} sig=-
+2026-12-06 20:15:47.016 | link16_fill              | package=0 (-0) buddies=0 (-0)
+2026-12-06 20:15:47.023 | radiomap_service         | radiomap path=C:\Falcon BMS 4.38\Data\Campaign\RadioMap.dat entries=1530 (campaigndir)
+2026-12-06 20:15:47.183 | ato_departure            | resolved=1/1
+2026-12-06 20:15:48.029 | radiomap_service         | radiomap path=C:\Falcon BMS 4.38\Data\Campaign\RadioMap.dat entries=1530 (campaigndir)
+2026-12-06 20:15:48.030 | package_comms            | tactical ch=6 primary=Mudhen 2 uhf=291.825
+2026-12-06 20:15:48.045 | dtc_render               | path=Rouge.ini n_stpt=24 n_lines=1 n_ppt=0 n_dpi=0 n_divert=0 n_sections=5 hash=d1cee50c
+2026-12-06 20:16:33.122 | campaign_mods            | {'fpln': 0, 'loadout': 0, 'laser': 0, 'bullseye': 0, 'deletes': 0, 'packages': 0} sig=-
+2026-12-06 20:16:33.133 | link16_fill              | package=0 (-0) buddies=0 (-0)
+2026-12-06 20:16:33.138 | radiomap_service         | radiomap path=C:\Falcon BMS 4.38\Data\Campaign\RadioMap.dat entries=1530 (campaigndir)
+2026-12-06 20:16:33.140 | radiomap_service         | radiomap path=C:\Falcon BMS 4.38\Data\Campaign\RadioMap.dat entries=1530 (campaigndir)
+2026-12-06 20:16:33.140 | package_comms            | tactical ch=6 primary=Mudhen 2 uhf=291.825
+2026-12-06 20:16:33.149 | dtc_render               | path=Rouge.ini n_stpt=24 n_lines=1 n_ppt=0 n_dpi=0 n_divert=0 n_sections=5 hash=d1cee50c
+2026-12-06 20:16:33.251 | ato_departure            | resolved=1/1
+2026-12-06 20:16:35.013 | briefing_context         | package_overview flights=1 route_points=5 focus_points=2 unique_points=5
+2026-12-06 20:16:35.122 | briefing_context         | package_overview flights=1 route_points=5 focus_points=2 unique_points=5
+2026-12-06 20:16:35.136 | briefing_context         | package_overview flights=1 route_points=5 focus_points=2 unique_points=5
+2026-12-06 20:16:53.131 | campaign_mods            | {'fpln': 0, 'loadout': 0, 'laser': 0, 'bullseye': 0, 'deletes': 0, 'packages': 0} sig=-
+2026-12-06 20:16:53.144 | link16_fill              | package=0 (-0) buddies=0 (-0)
+2026-12-06 20:16:53.148 | radiomap_service         | radiomap path=C:\Falcon BMS 4.38\Data\Campaign\RadioMap.dat entries=1530 (campaigndir)
+2026-12-06 20:16:53.150 | radiomap_service         | radiomap path=C:\Falcon BMS 4.38\Data\Campaign\RadioMap.dat entries=1530 (campaigndir)
+2026-12-06 20:16:53.150 | package_comms            | tactical ch=6 primary=Mudhen 2 uhf=291.825
+2026-12-06 20:16:53.159 | dtc_render               | path=Rouge.ini n_stpt=24 n_lines=1 n_ppt=0 n_dpi=0 n_divert=0 n_sections=5 hash=d1cee50c
+2026-12-06 20:16:53.266 | ato_departure            | resolved=1/1
+2026-12-06 20:16:55.524 | campaign_overview        | objective_index loaded=5992
+2026-12-06 20:16:56.438 | campaign_overview        | built team=2 conditions=0 force_rows=7
+2026-12-06 20:16:56.441 | campaign_overview        | system_marks=0
+2026-12-06 20:16:56.677 | package_relevance        | package_routes pkg=943 flights=1 routes=1 points=6
+2026-12-06 20:16:56.705 | friendly_ad_zone         | wps=2 buffer_nm=20.0 hull=26
+2026-12-06 20:16:56.769 | friendly_air_defense     | pkg=943 ref=aoo sites=0 combat_wp=0 aoo_wp=2 covering=0 nearby=0 shown=0 blocked_cov=None sans_type=0 sans_portee=0 ppt_types=242 alt_ft=21000
+2026-12-06 20:16:56.826 | briefing_context         | package_overview flights=1 route_points=5 focus_points=2 unique_points=5
+2026-12-06 20:16:57.709 | msl_data                 | AA-1 : .dat lu, table range 6x2x3, loft non
+2026-12-06 20:16:57.712 | msl_data                 | AA-10A : .dat lu, table range 6x3x6, loft non
+2026-12-06 20:16:57.716 | msl_data                 | AA-10B : .dat lu, table range 6x3x6, loft non
+2026-12-06 20:16:57.718 | msl_data                 | AA-10C : .dat lu, table range 6x3x6, loft non
+2026-12-06 20:16:57.720 | msl_data                 | AA-10D : .dat lu, table range 6x3x6, loft non
+2026-12-06 20:16:57.722 | msl_data                 | AA-11 : .dat lu, table range 6x3x6, loft non
+2026-12-06 20:16:57.725 | msl_data                 | AA-12 : .dat lu, table range 6x3x6, loft non
+2026-12-06 20:16:57.727 | msl_data                 | AA-12B : .dat lu, table range 6x3x6, loft non
+2026-12-06 20:16:57.729 | msl_data                 | AA-13 : .dat lu, table range 6x3x6, loft oui
+2026-12-06 20:16:57.732 | msl_data                 | AA-2B : .dat lu, table range 6x3x6, loft non
+2026-12-06 20:16:57.733 | msl_data                 | AA-2C : .dat lu, table range 6x2x3, loft non
+2026-12-06 20:16:57.735 | msl_data                 | AA-6A : .dat lu, table range 7x3x6, loft non
+2026-12-06 20:16:57.737 | msl_data                 | AA-6B : .dat lu, table range 7x3x6, loft non
+2026-12-06 20:16:57.739 | msl_data                 | AA-7A : .dat lu, table range 6x3x6, loft non
+2026-12-06 20:16:57.742 | msl_data                 | AA-7B : .dat lu, table range 6x3x6, loft non
+2026-12-06 20:16:57.743 | msl_data                 | AA-8 : .dat lu, table range 6x2x3, loft non
+2026-12-06 20:16:57.745 | msl_data                 | AA-9 : .dat lu, table range 6x3x6, loft non
+2026-12-06 20:16:57.748 | msl_data                 | AAM-3 : .dat lu, table range 6x3x6, loft non
+2026-12-06 20:16:57.753 | msl_data                 | AAM-4 : .dat lu, table range 6x3x6, loft oui
+2026-12-06 20:16:57.756 | msl_data                 | AIM-120B : .dat lu, table range 6x3x6, loft oui
+2026-12-06 20:16:57.759 | msl_data                 | AIM-120C : .dat lu, table range 6x3x6, loft oui
+2026-12-06 20:16:57.760 | msl_data                 | AIM-132 : .dat lu, table range 6x3x6, loft non
+2026-12-06 20:16:57.763 | msl_data                 | AIM-54A : .dat lu, table range 6x3x6, loft oui
+2026-12-06 20:16:57.765 | msl_data                 | AIM-54C : .dat lu, table range 6x3x6, loft oui
+2026-12-06 20:16:57.767 | msl_data                 | AIM-7 : .dat lu, table range 6x3x6, loft non
+2026-12-06 20:16:57.769 | msl_data                 | AIM-7D : .dat lu, table range 6x2x3, loft non
+2026-12-06 20:16:57.771 | msl_data                 | AIM-7E : .dat lu, table range 6x2x3, loft non
+2026-12-06 20:16:57.772 | msl_data                 | AIM-7E2 : .dat lu, table range 6x2x3, loft non
+2026-12-06 20:16:57.774 | msl_data                 | AIM-7F : .dat lu, table range 6x3x6, loft non
+2026-12-06 20:16:57.776 | msl_data                 | AIM-9B : .dat lu, table range 6x2x3, loft non
+2026-12-06 20:16:57.777 | msl_data                 | AIM-9D : .dat lu, table range 6x2x3, loft non
+2026-12-06 20:16:57.779 | msl_data                 | AIM-9E : .dat lu, table range 6x2x3, loft non
+2026-12-06 20:16:57.780 | msl_data                 | AIM-9G : .dat lu, table range 6x2x3, loft non
+2026-12-06 20:16:57.782 | msl_data                 | AIM-9H : .dat lu, table range 6x2x3, loft non
+2026-12-06 20:16:57.783 | msl_data                 | AIM-9J : .dat lu, table range 6x2x3, loft non
+2026-12-06 20:16:57.785 | msl_data                 | AIM-9L : .dat lu, table range 6x3x6, loft non
+2026-12-06 20:16:57.788 | msl_data                 | AIM-9M : .dat lu, table range 6x3x6, loft non
+2026-12-06 20:16:57.789 | msl_data                 | AIM-9P : .dat lu, table range 6x3x6, loft non
+2026-12-06 20:16:57.792 | msl_data                 | AIM-9X : .dat lu, table range 6x3x6, loft non
+2026-12-06 20:16:57.794 | msl_data                 | CATM-120B-AA-12 : .dat lu, table range 6x3x6, loft non
+2026-12-06 20:16:57.797 | msl_data                 | CATM-120B : .dat lu, table range 6x3x6, loft oui
+2026-12-06 20:16:57.799 | msl_data                 | CATM-120C-PL-12 : .dat lu, table range 6x3x6, loft oui
+2026-12-06 20:16:57.802 | msl_data                 | CATM-120C : .dat lu, table range 6x3x6, loft oui
+2026-12-06 20:16:57.804 | msl_data                 | CATM-9M : .dat lu, table range 6x3x6, loft non
+2026-12-06 20:16:57.806 | msl_data                 | CATM-9X : .dat lu, table range 6x3x6, loft non
+2026-12-06 20:16:57.809 | msl_data                 | FIM-92 : .dat lu, table range 4x1x11, loft non
+2026-12-06 20:16:57.811 | msl_data                 | IRIS-T : .dat lu, table range 6x2x3, loft non
+2026-12-06 20:16:57.813 | msl_data                 | MICA_EM : .dat lu, table range 6x3x6, loft oui
+2026-12-06 20:16:57.816 | msl_data                 | MICA_IR : .dat lu, table range 6x3x6, loft oui
+2026-12-06 20:16:57.818 | msl_data                 | Meteor : .dat lu, table range 6x3x6, loft non
+2026-12-06 20:16:57.820 | msl_data                 | PL-10E : .dat lu, table range 6x3x6, loft non
+2026-12-06 20:16:57.822 | msl_data                 | PL-12 : .dat lu, table range 6x3x6, loft oui
+2026-12-06 20:16:57.826 | msl_data                 | PL-15 : .dat lu, table range 6x3x6, loft oui
+2026-12-06 20:16:57.828 | msl_data                 | PL-17 : .dat lu, table range 7x4x7, loft non
+2026-12-06 20:16:57.829 | msl_data                 | PL-7 : .dat lu, table range 6x3x6, loft non
+2026-12-06 20:16:57.831 | msl_data                 | PL-8 : .dat lu, table range 6x3x6, loft non
+2026-12-06 20:16:57.847 | msl_data                 | Python3 : .dat lu, table range 6x3x6, loft non
+2026-12-06 20:16:57.851 | msl_data                 | Python4 : .dat lu, table range 6x3x6, loft non
+2026-12-06 20:16:57.854 | msl_data                 | Python5 : .dat lu, table range 6x3x6, loft non
+2026-12-06 20:16:57.856 | msl_data                 | R550 : .dat lu, table range 6x3x6, loft non
+2026-12-06 20:16:57.858 | msl_data                 | R550M2 : .dat lu, table range 6x3x6, loft non
+2026-12-06 20:16:57.859 | msl_data                 | Skyflash : .dat lu, table range 6x2x3, loft non
+2026-12-06 20:16:57.860 | msl_data                 | Super_530D : .dat lu, table range 6x3x6, loft non
+2026-12-06 20:16:57.862 | msl_data                 | TC-1 : .dat lu, table range 6x3x6, loft non
+2026-12-06 20:16:57.864 | msl_data                 | TC-2 : .dat lu, table range 6x3x6, loft oui
+2026-12-06 20:16:59.268 | briefing_context         | package_overview flights=1 route_points=5 focus_points=2 unique_points=5
+2026-12-06 20:24:02.123 | campaign_mods            | {'fpln': 0, 'loadout': 0, 'laser': 0, 'bullseye': 0, 'deletes': 0, 'packages': 0} sig=-
+2026-12-06 20:24:02.144 | link16_fill              | package=0 (-0) buddies=0 (-0)
+2026-12-06 20:24:02.149 | radiomap_service         | radiomap path=C:\Falcon BMS 4.38\Data\Campaign\RadioMap.dat entries=1530 (campaigndir)
+2026-12-06 20:24:02.826 | ato_departure            | resolved=1/1
+2026-12-06 20:24:03.415 | radiomap_service         | radiomap path=C:\Falcon BMS 4.38\Data\Campaign\RadioMap.dat entries=1530 (campaigndir)
+2026-12-06 20:24:03.416 | package_comms            | tactical ch=6 primary=Mudhen 2 uhf=291.825
+2026-12-06 20:24:03.425 | dtc_render               | path=Rouge.ini n_stpt=24 n_lines=1 n_ppt=0 n_dpi=0 n_divert=0 n_sections=5 hash=d1cee50c
+2026-12-06 20:24:21.462 | campaign_mods            | {'fpln': 0, 'loadout': 0, 'laser': 0, 'bullseye': 0, 'deletes': 0, 'packages': 0} sig=-
+2026-12-06 20:24:21.474 | link16_fill              | package=0 (-0) buddies=0 (-0)
+2026-12-06 20:24:21.478 | radiomap_service         | radiomap path=C:\Falcon BMS 4.38\Data\Campaign\RadioMap.dat entries=1530 (campaigndir)
+2026-12-06 20:24:21.481 | radiomap_service         | radiomap path=C:\Falcon BMS 4.38\Data\Campaign\RadioMap.dat entries=1530 (campaigndir)
+2026-12-06 20:24:21.481 | package_comms            | tactical ch=6 primary=Mudhen 2 uhf=291.825
+2026-12-06 20:24:21.490 | dtc_render               | path=Rouge.ini n_stpt=24 n_lines=1 n_ppt=0 n_dpi=0 n_divert=0 n_sections=5 hash=d1cee50c
+2026-12-06 20:24:21.599 | ato_departure            | resolved=1/1
+2026-12-06 20:24:25.285 | campaign_mods            | {'fpln': 0, 'loadout': 0, 'laser': 0, 'bullseye': 0, 'deletes': 0, 'packages': 0} sig=-
+2026-12-06 20:24:25.308 | link16_fill              | package=0 (-0) buddies=0 (-0)
+2026-12-06 20:24:25.312 | radiomap_service         | radiomap path=C:\Falcon BMS 4.38\Data\Campaign\RadioMap.dat entries=1530 (campaigndir)
+2026-12-06 20:24:25.315 | radiomap_service         | radiomap path=C:\Falcon BMS 4.38\Data\Campaign\RadioMap.dat entries=1530 (campaigndir)
+2026-12-06 20:24:25.316 | package_comms            | tactical ch=6 primary=Mudhen 2 uhf=291.825
+2026-12-06 20:24:25.325 | dtc_render               | path=Rouge.ini n_stpt=24 n_lines=1 n_ppt=0 n_dpi=0 n_divert=0 n_sections=5 hash=d1cee50c
+2026-12-06 20:24:25.430 | ato_departure            | resolved=1/1
+2026-12-06 20:24:33.772 | campaign_mods            | {'fpln': 0, 'loadout': 0, 'laser': 0, 'bullseye': 0, 'deletes': 0, 'packages': 0} sig=-
+2026-12-06 20:24:33.774 | link16_fill              | package=0 (-0) buddies=0 (-0)
+2026-12-06 20:24:33.780 | radiomap_service         | radiomap path=C:\Falcon BMS 4.38\Data\Campaign\RadioMap.dat entries=1530 (campaigndir)
+2026-12-06 20:24:33.783 | radiomap_service         | radiomap path=C:\Falcon BMS 4.38\Data\Campaign\RadioMap.dat entries=1530 (campaigndir)
+2026-12-06 20:24:33.783 | package_comms            | tactical ch=6 primary=Mudhen 2 uhf=291.825
+2026-12-06 20:24:33.792 | dtc_render               | path=Rouge.ini n_stpt=24 n_lines=1 n_ppt=0 n_dpi=0 n_divert=0 n_sections=5 hash=d1cee50c
+2026-12-06 20:24:33.901 | ato_departure            | resolved=1/1
+2026-12-06 20:30:35.862 | campaign_mods            | {'fpln': 0, 'loadout': 0, 'laser': 0, 'bullseye': 0, 'deletes': 0, 'packages': 0} sig=-
+2026-12-06 20:30:35.875 | link16_fill              | package=0 (-0) buddies=0 (-0)
+2026-12-06 20:30:35.879 | radiomap_service         | radiomap path=C:\Falcon BMS 4.38\Data\Campaign\RadioMap.dat entries=1530 (campaigndir)
+2026-12-06 20:30:35.881 | radiomap_service         | radiomap path=C:\Falcon BMS 4.38\Data\Campaign\RadioMap.dat entries=1530 (campaigndir)
+2026-12-06 20:30:35.881 | package_comms            | tactical ch=6 primary=Mudhen 2 uhf=291.825
+2026-12-06 20:30:35.890 | dtc_render               | path=Rouge.ini n_stpt=24 n_lines=1 n_ppt=0 n_dpi=0 n_divert=0 n_sections=5 hash=d1cee50c
+2026-12-06 20:30:35.992 | ato_departure            | resolved=1/1
+2026-12-06 20:30:41.114 | parse_health             | temps_monté_F15.tac: records 3/3, bytes 2371/2371, rejects=0, exc=0, constr_err=0, first_desync=None
+2026-12-06 20:30:41.274 | dtc_mfd                  | event=read path=Rouge.ini mtime=2026-12-06 20:15:40 mfd=45/96
+2026-12-06 20:30:41.312 | swap_context             | origin=load_cam cam='temps_monté_f15.tac' loaded=True err=''
+2026-12-06 20:30:41.720 | campaign_mods            | {'fpln': 0, 'loadout': 0, 'laser': 0, 'bullseye': 0, 'deletes': 0, 'packages': 0} sig=-
+2026-12-06 20:30:41.727 | dtc_render               | path=Rouge.ini n_stpt=0 n_lines=1 n_ppt=0 n_dpi=0 n_divert=0 n_sections=0 hash=d1cee50c
+2026-12-06 20:30:46.145 | campaign_mods            | {'fpln': 0, 'loadout': 0, 'laser': 0, 'bullseye': 0, 'deletes': 0, 'packages': 0} sig=-
+2026-12-06 20:30:46.152 | dtc_render               | path=Rouge.ini n_stpt=0 n_lines=1 n_ppt=0 n_dpi=0 n_divert=0 n_sections=0 hash=d1cee50c
+2026-12-06 20:32:48.021 | campaign_mods            | {'fpln': 0, 'loadout': 0, 'laser': 0, 'bullseye': 0, 'deletes': 0, 'packages': 0} sig=-
+2026-12-06 20:32:48.025 | dtc_render               | path=Rouge.ini n_stpt=0 n_lines=1 n_ppt=0 n_dpi=0 n_divert=0 n_sections=0 hash=d1cee50c
+2026-12-06 20:33:35.560 | campaign_mods            | {'fpln': 0, 'loadout': 0, 'laser': 0, 'bullseye': 0, 'deletes': 0, 'packages': 0} sig=-
+2026-12-06 20:33:35.562 | dtc_render               | path=Rouge.ini n_stpt=0 n_lines=1 n_ppt=0 n_dpi=0 n_divert=0 n_sections=0 hash=dcdaff2b
+2026-12-06 20:33:37.885 | dtc_mfd                  | event=read path=Rouge.ini mtime=2026-12-06 20:33:27 mfd=45/96
+2026-12-06 20:33:37.920 | swap_context             | origin=select_cam:browse cam='temps_monté_f15.tac' loaded=True err=''
+2026-12-06 20:33:38.328 | campaign_mods            | {'fpln': 0, 'loadout': 0, 'laser': 0, 'bullseye': 0, 'deletes': 0, 'packages': 0} sig=-
+2026-12-06 20:33:38.335 | dtc_render               | path=Rouge.ini n_stpt=0 n_lines=1 n_ppt=0 n_dpi=0 n_divert=0 n_sections=0 hash=dcdaff2b
+2026-12-06 20:33:40.617 | dtc_mfd                  | event=read path=Rouge.ini mtime=2026-12-06 20:33:27 mfd=45/96
+2026-12-06 20:33:40.650 | swap_context             | origin=select_cam:browse cam='temps_monté_f15.tac' loaded=True err=''
+2026-12-06 20:33:41.058 | campaign_mods            | {'fpln': 0, 'loadout': 0, 'laser': 0, 'bullseye': 0, 'deletes': 0, 'packages': 0} sig=-
+2026-12-06 20:33:41.065 | dtc_render               | path=Rouge.ini n_stpt=0 n_lines=1 n_ppt=0 n_dpi=0 n_divert=0 n_sections=0 hash=dcdaff2b
+2026-12-06 20:33:43.225 | dtc_mfd                  | event=read path=Rouge.ini mtime=2026-12-06 20:33:27 mfd=45/96
+2026-12-06 20:33:43.255 | swap_context             | origin=select_cam:browse cam='temps_monté_f15.tac' loaded=True err=''
+2026-12-06 20:33:43.664 | campaign_mods            | {'fpln': 0, 'loadout': 0, 'laser': 0, 'bullseye': 0, 'deletes': 0, 'packages': 0} sig=-
+2026-12-06 20:33:43.670 | dtc_render               | path=Rouge.ini n_stpt=0 n_lines=1 n_ppt=0 n_dpi=0 n_divert=0 n_sections=0 hash=dcdaff2b
+2026-12-06 20:33:46.605 | dtc_mfd                  | event=read path=Rouge.ini mtime=2026-12-06 20:33:27 mfd=45/96
+2026-12-06 20:33:46.639 | swap_context             | origin=load_cam cam='temps_monté_f15.tac' loaded=True err=''
+2026-12-06 20:33:47.047 | campaign_mods            | {'fpln': 0, 'loadout': 0, 'laser': 0, 'bullseye': 0, 'deletes': 0, 'packages': 0} sig=-
+2026-12-06 20:33:47.053 | dtc_render               | path=Rouge.ini n_stpt=0 n_lines=1 n_ppt=0 n_dpi=0 n_divert=0 n_sections=0 hash=dcdaff2b
+2026-12-06 20:33:51.116 | dtc_render               | path=Rouge.ini n_stpt=0 n_lines=1 n_ppt=0 n_dpi=0 n_divert=0 n_sections=0 hash=dcdaff2b
+2026-12-06 20:33:51.566 | dtc_render               | path=Rouge.ini n_stpt=0 n_lines=1 n_ppt=0 n_dpi=0 n_divert=0 n_sections=4 hash=dcdaff2b
+2026-12-06 20:33:57.922 | dtc_render               | path=Rouge.ini n_stpt=0 n_lines=0 n_ppt=0 n_dpi=0 n_divert=0 n_sections=4 hash=dcdaff2b
+2026-12-06 20:33:58.302 | dtc_render               | path=Rouge.ini n_stpt=0 n_lines=0 n_ppt=0 n_dpi=0 n_divert=0 n_sections=4 hash=dcdaff2b
+2026-12-06 20:33:58.899 | dtc_render               | path=Rouge.ini n_stpt=0 n_lines=0 n_ppt=0 n_dpi=0 n_divert=0 n_sections=4 hash=dcdaff2b
+2026-12-06 20:34:11.346 | dtc_render               | path=Rouge.ini n_stpt=0 n_lines=0 n_ppt=0 n_dpi=0 n_divert=0 n_sections=4 hash=dcdaff2b
+2026-12-06 20:34:11.356 | campaign_mods            | {'fpln': 0, 'loadout': 0, 'laser': 0, 'bullseye': 0, 'deletes': 0, 'packages': 0} sig=-
+2026-12-06 20:34:11.756 | radiomap_service         | radiomap path=C:\Falcon BMS 4.38\Data\Campaign\RadioMap.dat entries=1530 (campaigndir)
+2026-12-06 20:34:11.844 | package_comms            | tactical ch=6 primary=? uhf=?
+2026-12-06 20:34:11.880 | radiomap_service         | radiomap path=C:\Falcon BMS 4.38\Data\Campaign\RadioMap.dat entries=1530 (campaigndir)
+2026-12-06 20:34:11.885 | package_comms            | tactical ch=6 primary=? uhf=?
+2026-12-06 20:34:12.110 | datacard_pil             | truncate page=ROE - BVR block='ROE - BVR' avail=582 need=731.0 full='DR / DOR / TR / FR : M0.90 FL250 · notch 15 s · recommit 20 s · 5 G · threat M0.90 FL250'
+2026-12-06 20:34:12.230 | radiomap_service         | radiomap path=C:\Falcon BMS 4.38\Data\Campaign\RadioMap.dat entries=1530 (campaigndir)
+2026-12-06 20:34:12.241 | package_comms            | tactical ch=6 primary=? uhf=?
+2026-12-06 20:34:12.284 | radiomap_service         | radiomap path=C:\Falcon BMS 4.38\Data\Campaign\RadioMap.dat entries=1530 (campaigndir)
+2026-12-06 20:34:12.291 | package_comms            | tactical ch=6 primary=? uhf=?
+2026-12-06 20:34:30.736 | radiomap_service         | radiomap path=C:\Falcon BMS 4.38\Data\Campaign\RadioMap.dat entries=1530 (campaigndir)
+2026-12-06 20:34:30.741 | package_comms            | tactical ch=6 primary=? uhf=?
+2026-12-06 20:34:30.766 | radiomap_service         | radiomap path=C:\Falcon BMS 4.38\Data\Campaign\RadioMap.dat entries=1530 (campaigndir)
+2026-12-06 20:34:30.775 | package_comms            | tactical ch=6 primary=? uhf=?
+2026-12-06 20:34:30.781 | radiomap_service         | radiomap path=C:\Falcon BMS 4.38\Data\Campaign\RadioMap.dat entries=1530 (campaigndir)
+2026-12-06 20:34:30.788 | package_comms            | tactical ch=6 primary=? uhf=?
+2026-12-06 20:34:30.823 | radiomap_service         | radiomap path=C:\Falcon BMS 4.38\Data\Campaign\RadioMap.dat entries=1530 (campaigndir)
+2026-12-06 20:34:30.829 | package_comms            | tactical ch=6 primary=? uhf=?
+2026-12-06 20:35:46.581 | campaign_mods            | {'fpln': 0, 'loadout': 0, 'laser': 0, 'bullseye': 0, 'deletes': 0, 'packages': 0} sig=-
+2026-12-06 20:35:46.589 | dtc_render               | path=Rouge.ini n_stpt=0 n_lines=0 n_ppt=0 n_dpi=0 n_divert=0 n_sections=4 hash=dcdaff2b
+2026-12-06 20:35:55.333 | ato_departure            | resolved=1/1
+2026-12-06 20:35:55.358 | ato_target               | index_built names=6001 memo=True
+2026-12-06 20:35:55.406 | radiomap_service         | radiomap path=C:\Falcon BMS 4.38\Data\Campaign\RadioMap.dat entries=1530 (campaigndir)
+2026-12-06 20:35:55.408 | ato_aircraft_details     | vu=20006 aircraft=1 details=1
+2026-12-06 20:36:26.184 | campaign_mods            | {'fpln': 0, 'loadout': 0, 'laser': 0, 'bullseye': 0, 'deletes': 0, 'packages': 0} sig=-
+2026-12-06 20:36:26.187 | dtc_render               | path=Rouge.ini n_stpt=0 n_lines=0 n_ppt=0 n_dpi=0 n_divert=0 n_sections=4 hash=dcdaff2b
+2026-12-06 20:36:26.353 | dtc_mfd                  | event=read path=Rouge.ini mtime=2026-12-06 20:33:27 mfd=45/96
+2026-12-06 20:36:26.404 | swap_context             | origin=select_cam:browse cam='temps_monté_f15.tac' loaded=True err=''
+2026-12-06 20:36:26.853 | campaign_mods            | {'fpln': 0, 'loadout': 0, 'laser': 0, 'bullseye': 0, 'deletes': 0, 'packages': 0} sig=-
+2026-12-06 20:36:26.856 | dtc_render               | path=Rouge.ini n_stpt=0 n_lines=0 n_ppt=0 n_dpi=0 n_divert=0 n_sections=4 hash=dcdaff2b
+2026-12-06 20:36:26.948 | dtc_render               | path=Rouge.ini n_stpt=0 n_lines=0 n_ppt=0 n_dpi=0 n_divert=0 n_sections=4 hash=dcdaff2b
+2026-12-06 20:36:26.994 | ato_departure            | resolved=1/1
+2026-12-06 20:36:27.061 | dtc_mfd                  | event=read path=Rouge.ini mtime=2026-12-06 20:33:27 mfd=45/96
+2026-12-06 20:36:27.106 | radiomap_service         | radiomap path=C:\Falcon BMS 4.38\Data\Campaign\RadioMap.dat entries=1530 (campaigndir)
+2026-12-06 20:36:27.108 | ato_aircraft_details     | vu=20006 aircraft=1 details=1
+2026-12-06 20:36:27.132 | swap_context             | origin=select_cam:browse cam='temps_monté_f15.tac' loaded=True err=''
+2026-12-06 20:36:27.586 | campaign_mods            | {'fpln': 0, 'loadout': 0, 'laser': 0, 'bullseye': 0, 'deletes': 0, 'packages': 0} sig=-
+2026-12-06 20:36:27.614 | dtc_render               | path=Rouge.ini n_stpt=0 n_lines=0 n_ppt=0 n_dpi=0 n_divert=0 n_sections=4 hash=dcdaff2b
+2026-12-06 20:36:27.745 | ato_departure            | resolved=1/1
+2026-12-06 20:36:27.768 | dtc_render               | path=Rouge.ini n_stpt=0 n_lines=0 n_ppt=0 n_dpi=0 n_divert=0 n_sections=4 hash=dcdaff2b
+2026-12-06 20:36:27.852 | radiomap_service         | radiomap path=C:\Falcon BMS 4.38\Data\Campaign\RadioMap.dat entries=1530 (campaigndir)
+2026-12-06 20:36:27.854 | ato_aircraft_details     | vu=20006 aircraft=1 details=1
+2026-12-06 20:36:28.029 | dtc_mfd                  | event=read path=Rouge.ini mtime=2026-12-06 20:33:27 mfd=45/96
+2026-12-06 20:36:28.068 | swap_context             | origin=select_cam:browse cam='temps_monté_f15.tac' loaded=True err=''
+2026-12-06 20:36:28.497 | campaign_mods            | {'fpln': 0, 'loadout': 0, 'laser': 0, 'bullseye': 0, 'deletes': 0, 'packages': 0} sig=-
+2026-12-06 20:36:28.509 | dtc_render               | path=Rouge.ini n_stpt=0 n_lines=0 n_ppt=0 n_dpi=0 n_divert=0 n_sections=4 hash=dcdaff2b
+2026-12-06 20:36:28.663 | dtc_render               | path=Rouge.ini n_stpt=0 n_lines=0 n_ppt=0 n_dpi=0 n_divert=0 n_sections=4 hash=dcdaff2b
+2026-12-06 20:36:28.705 | ato_departure            | resolved=1/1
+2026-12-06 20:36:28.759 | radiomap_service         | radiomap path=C:\Falcon BMS 4.38\Data\Campaign\RadioMap.dat entries=1530 (campaigndir)
+2026-12-06 20:36:28.762 | ato_aircraft_details     | vu=20006 aircraft=1 details=1
+2026-12-06 20:36:29.110 | dtc_render               | path=Rouge.ini n_stpt=0 n_lines=0 n_ppt=0 n_dpi=0 n_divert=0 n_sections=4 hash=dcdaff2b
+2026-12-06 20:36:42.381 | ato_departure            | resolved=1/1
+2026-12-06 20:36:47.568 | campaign_mods            | {'fpln': 0, 'loadout': 0, 'laser': 0, 'bullseye': 0, 'deletes': 0, 'packages': 0} sig=-
+2026-12-06 20:36:47.594 | ato_departure            | resolved=1/1
+2026-12-06 20:36:47.601 | link16_fill              | package=0 (-0) buddies=0 (-0)
+2026-12-06 20:36:47.607 | radiomap_service         | radiomap path=C:\Falcon BMS 4.38\Data\Campaign\RadioMap.dat entries=1530 (campaigndir)
+2026-12-06 20:36:48.963 | radiomap_service         | radiomap path=C:\Falcon BMS 4.38\Data\Campaign\RadioMap.dat entries=1530 (campaigndir)
+2026-12-06 20:36:48.963 | package_comms            | tactical ch=6 primary=Sawbuck 4 uhf=382.900
+2026-12-06 20:36:48.972 | dtc_render               | path=Rouge.ini n_stpt=24 n_lines=0 n_ppt=0 n_dpi=0 n_divert=0 n_sections=5 hash=dcdaff2b
+2026-12-06 20:36:49.027 | campaign_mods            | {'fpln': 0, 'loadout': 0, 'laser': 0, 'bullseye': 0, 'deletes': 0, 'packages': 0} sig=-
+2026-12-06 20:36:49.065 | link16_fill              | package=0 (-0) buddies=0 (-0)
+2026-12-06 20:36:49.065 | radiomap_service         | radiomap path=C:\Falcon BMS 4.38\Data\Campaign\RadioMap.dat entries=1530 (campaigndir)
+2026-12-06 20:36:49.073 | radiomap_service         | radiomap path=C:\Falcon BMS 4.38\Data\Campaign\RadioMap.dat entries=1530 (campaigndir)
+2026-12-06 20:36:49.074 | package_comms            | tactical ch=6 primary=Sawbuck 4 uhf=382.900
+2026-12-06 20:36:49.078 | radiomap_service         | radiomap path=C:\Falcon BMS 4.38\Data\Campaign\RadioMap.dat entries=1530 (campaigndir)
+2026-12-06 20:36:49.086 | radiomap_service         | radiomap path=C:\Falcon BMS 4.38\Data\Campaign\RadioMap.dat entries=1530 (campaigndir)
+2026-12-06 20:36:49.086 | package_comms            | tactical ch=6 primary=Sawbuck 4 uhf=382.900
+2026-12-06 20:36:49.112 | dtc_render               | path=Rouge.ini n_stpt=24 n_lines=0 n_ppt=0 n_dpi=0 n_divert=0 n_sections=5 hash=dcdaff2b
+2026-12-06 20:36:49.185 | link16_fill              | package=0 (-0) buddies=0 (-0)
+2026-12-06 20:36:49.213 | takeoff                  | dep='RKSI' rwy='33L' stpt=1 ok=True
+2026-12-06 20:36:49.229 | link16_fill              | package=0 (-0) buddies=0 (-0)
+2026-12-06 20:36:49.390 | vrp_app                  | arr='RKSI' rwy='33L' side='left' ok=True
+2026-12-06 20:36:50.046 | ato_departure            | resolved=1/1
+2026-12-06 20:36:50.048 | link16_fill              | package=0 (-0) buddies=0 (-0)
+2026-12-06 20:36:50.085 | radiomap_service         | radiomap path=C:\Falcon BMS 4.38\Data\Campaign\RadioMap.dat entries=1530 (campaigndir)
+2026-12-06 20:36:50.106 | radiomap_service         | radiomap path=C:\Falcon BMS 4.38\Data\Campaign\RadioMap.dat entries=1530 (campaigndir)
+2026-12-06 20:36:50.109 | radiomap_service         | radiomap path=C:\Falcon BMS 4.38\Data\Campaign\RadioMap.dat entries=1530 (campaigndir)
+2026-12-06 20:36:50.109 | package_comms            | tactical ch=6 primary=Sawbuck 4 uhf=382.900
+2026-12-06 20:36:50.126 | dtc_render               | path=Rouge.ini n_stpt=24 n_lines=0 n_ppt=0 n_dpi=0 n_divert=0 n_sections=5 hash=dcdaff2b
+2026-12-06 20:36:50.148 | radiomap_service         | radiomap path=C:\Falcon BMS 4.38\Data\Campaign\RadioMap.dat entries=1530 (campaigndir)
+2026-12-06 20:36:50.148 | package_comms            | tactical ch=6 primary=Sawbuck 4 uhf=382.900
+2026-12-06 20:36:50.161 | dtc_render               | path=Rouge.ini n_stpt=24 n_lines=0 n_ppt=0 n_dpi=0 n_divert=0 n_sections=5 hash=dcdaff2b
+2026-12-06 20:36:50.342 | campaign_mods            | {'fpln': 0, 'loadout': 0, 'laser': 0, 'bullseye': 0, 'deletes': 0, 'packages': 0} sig=-
+2026-12-06 20:36:50.511 | link16_fill              | package=0 (-0) buddies=0 (-0)
+2026-12-06 20:36:50.521 | radiomap_service         | radiomap path=C:\Falcon BMS 4.38\Data\Campaign\RadioMap.dat entries=1530 (campaigndir)
+2026-12-06 20:36:50.527 | radiomap_service         | radiomap path=C:\Falcon BMS 4.38\Data\Campaign\RadioMap.dat entries=1530 (campaigndir)
+2026-12-06 20:36:50.528 | package_comms            | tactical ch=6 primary=Sawbuck 4 uhf=382.900
+2026-12-06 20:36:50.837 | dtc_render               | path=Rouge.ini n_stpt=24 n_lines=0 n_ppt=0 n_dpi=0 n_divert=0 n_sections=5 hash=dcdaff2b
+2026-12-06 20:36:51.063 | ato_departure            | resolved=1/1
+2026-12-06 20:36:51.103 | ato_departure            | resolved=1/1
+2026-12-06 20:36:51.281 | radiomap_service         | radiomap path=C:\Falcon BMS 4.38\Data\Campaign\RadioMap.dat entries=1530 (campaigndir)
+2026-12-06 20:36:51.297 | radiomap_service         | radiomap path=C:\Falcon BMS 4.38\Data\Campaign\RadioMap.dat entries=1530 (campaigndir)
+2026-12-06 20:36:51.298 | package_comms            | tactical ch=6 primary=Sawbuck 4 uhf=382.900
+2026-12-06 20:36:51.319 | link16_fill              | package=0 (-0) buddies=0 (-0)
+2026-12-06 20:36:51.356 | takeoff                  | dep='RKSI' rwy='33L' stpt=1 ok=True
+2026-12-06 20:36:51.370 | link16_fill              | package=0 (-0) buddies=0 (-0)
+2026-12-06 20:36:51.387 | vrp_app                  | arr='RKSI' rwy='33L' side='left' ok=True
+2026-12-06 20:36:51.407 | radiomap_service         | radiomap path=C:\Falcon BMS 4.38\Data\Campaign\RadioMap.dat entries=1530 (campaigndir)
+2026-12-06 20:36:51.416 | radiomap_service         | radiomap path=C:\Falcon BMS 4.38\Data\Campaign\RadioMap.dat entries=1530 (campaigndir)
+2026-12-06 20:36:51.416 | package_comms            | tactical ch=6 primary=Sawbuck 4 uhf=382.900
+2026-12-06 20:36:51.437 | dtc_render               | path=Rouge.ini n_stpt=24 n_lines=0 n_ppt=0 n_dpi=0 n_divert=0 n_sections=5 hash=dcdaff2b
+2026-12-06 20:36:51.470 | campaign_mods            | {'fpln': 0, 'loadout': 0, 'laser': 0, 'bullseye': 0, 'deletes': 0, 'packages': 0} sig=-
+2026-12-06 20:36:51.833 | link16_fill              | package=0 (-0) buddies=0 (-0)
+2026-12-06 20:36:51.837 | radiomap_service         | radiomap path=C:\Falcon BMS 4.38\Data\Campaign\RadioMap.dat entries=1530 (campaigndir)
+2026-12-06 20:36:51.840 | radiomap_service         | radiomap path=C:\Falcon BMS 4.38\Data\Campaign\RadioMap.dat entries=1530 (campaigndir)
+2026-12-06 20:36:51.840 | package_comms            | tactical ch=6 primary=Sawbuck 4 uhf=382.900
+2026-12-06 20:36:51.849 | dtc_render               | path=Rouge.ini n_stpt=24 n_lines=0 n_ppt=0 n_dpi=0 n_divert=0 n_sections=5 hash=dcdaff2b
+2026-12-06 20:37:39.638 | campaign_mods            | {'fpln': 0, 'loadout': 0, 'laser': 0, 'bullseye': 0, 'deletes': 0, 'packages': 0} sig=-
+2026-12-06 20:37:39.654 | link16_fill              | package=0 (-0) buddies=0 (-0)
+2026-12-06 20:37:39.658 | radiomap_service         | radiomap path=C:\Falcon BMS 4.38\Data\Campaign\RadioMap.dat entries=1530 (campaigndir)
+2026-12-06 20:37:39.661 | radiomap_service         | radiomap path=C:\Falcon BMS 4.38\Data\Campaign\RadioMap.dat entries=1530 (campaigndir)
+2026-12-06 20:37:39.661 | package_comms            | tactical ch=6 primary=Sawbuck 4 uhf=382.900
+2026-12-06 20:37:39.669 | dtc_render               | path=Rouge.ini n_stpt=24 n_lines=0 n_ppt=0 n_dpi=0 n_divert=0 n_sections=5 hash=dcdaff2b
+2026-12-06 20:37:39.777 | ato_departure            | resolved=1/1
+2026-12-06 20:37:40.265 | campaign_mods            | {'fpln': 0, 'loadout': 0, 'laser': 0, 'bullseye': 0, 'deletes': 0, 'packages': 0} sig=-
+2026-12-06 20:37:40.278 | link16_fill              | package=0 (-0) buddies=0 (-0)
+2026-12-06 20:37:40.283 | radiomap_service         | radiomap path=C:\Falcon BMS 4.38\Data\Campaign\RadioMap.dat entries=1530 (campaigndir)
+2026-12-06 20:37:40.286 | radiomap_service         | radiomap path=C:\Falcon BMS 4.38\Data\Campaign\RadioMap.dat entries=1530 (campaigndir)
+2026-12-06 20:37:40.286 | package_comms            | tactical ch=6 primary=Sawbuck 4 uhf=382.900
+2026-12-06 20:37:40.295 | dtc_render               | path=Rouge.ini n_stpt=24 n_lines=0 n_ppt=0 n_dpi=0 n_divert=0 n_sections=5 hash=dcdaff2b
+2026-12-06 20:37:41.103 | radiomap_service         | radiomap path=C:\Falcon BMS 4.38\Data\Campaign\RadioMap.dat entries=1530 (campaigndir)
+2026-12-06 20:37:41.108 | radiomap_service         | radiomap path=C:\Falcon BMS 4.38\Data\Campaign\RadioMap.dat entries=1530 (campaigndir)
+2026-12-06 20:37:41.109 | package_comms            | tactical ch=6 primary=Sawbuck 4 uhf=382.900
+2026-12-06 20:37:41.810 | campaign_overview        | objective_index loaded=5992
+2026-12-06 20:37:41.966 | campaign_overview        | built team=2 conditions=0 force_rows=7
+2026-12-06 20:37:41.974 | campaign_overview        | system_marks=0
+2026-12-06 20:37:42.902 | package_relevance        | package_routes pkg=943 flights=1 routes=1 points=6
+2026-12-06 20:37:42.909 | friendly_ad_zone         | wps=2 buffer_nm=20.0 hull=26
+2026-12-06 20:37:42.937 | friendly_air_defense     | pkg=943 ref=aoo sites=0 combat_wp=0 aoo_wp=2 covering=0 nearby=0 shown=0 blocked_cov=None sans_type=0 sans_portee=0 ppt_types=242 alt_ft=31000
+2026-12-06 20:37:43.629 | briefing_context         | package_overview flights=1 route_points=5 focus_points=2 unique_points=5
+2026-12-06 20:37:43.993 | campaign_mods            | {'fpln': 0, 'loadout': 0, 'laser': 0, 'bullseye': 0, 'deletes': 0, 'packages': 0} sig=-
+2026-12-06 20:37:44.058 | campaign_mods            | {'fpln': 0, 'loadout': 0, 'laser': 0, 'bullseye': 0, 'deletes': 0, 'packages': 0} sig=-
+2026-12-06 20:37:44.112 | link16_fill              | package=0 (-0) buddies=0 (-0)
+2026-12-06 20:37:44.119 | link16_fill              | package=0 (-0) buddies=0 (-0)
+2026-12-06 20:37:44.140 | ato_departure            | resolved=1/1
+2026-12-06 20:37:44.151 | radiomap_service         | radiomap path=C:\Falcon BMS 4.38\Data\Campaign\RadioMap.dat entries=1530 (campaigndir)
+2026-12-06 20:37:44.153 | radiomap_service         | radiomap path=C:\Falcon BMS 4.38\Data\Campaign\RadioMap.dat entries=1530 (campaigndir)
+2026-12-06 20:37:44.175 | radiomap_service         | radiomap path=C:\Falcon BMS 4.38\Data\Campaign\RadioMap.dat entries=1530 (campaigndir)
+2026-12-06 20:37:44.175 | package_comms            | tactical ch=6 primary=Sawbuck 4 uhf=382.900
+2026-12-06 20:37:44.181 | radiomap_service         | radiomap path=C:\Falcon BMS 4.38\Data\Campaign\RadioMap.dat entries=1530 (campaigndir)
+2026-12-06 20:37:44.183 | package_comms            | tactical ch=6 primary=Sawbuck 4 uhf=382.900
+2026-12-06 20:37:44.197 | dtc_render               | path=Rouge.ini n_stpt=24 n_lines=0 n_ppt=0 n_dpi=0 n_divert=0 n_sections=5 hash=dcdaff2b
+2026-12-06 20:37:44.208 | dtc_render               | path=Rouge.ini n_stpt=24 n_lines=0 n_ppt=0 n_dpi=0 n_divert=0 n_sections=5 hash=dcdaff2b
+2026-12-06 20:37:44.355 | link16_fill              | package=0 (-0) buddies=0 (-0)
+2026-12-06 20:37:44.380 | link16_fill              | package=0 (-0) buddies=0 (-0)
+2026-12-06 20:37:44.393 | radiomap_service         | radiomap path=C:\Falcon BMS 4.38\Data\Campaign\RadioMap.dat entries=1530 (campaigndir)
+2026-12-06 20:37:44.400 | radiomap_service         | radiomap path=C:\Falcon BMS 4.38\Data\Campaign\RadioMap.dat entries=1530 (campaigndir)
+2026-12-06 20:37:44.400 | package_comms            | tactical ch=6 primary=Sawbuck 4 uhf=382.900
+2026-12-06 20:37:44.452 | dtc_save_verbatim        | Rouge.ini | debut 690 lignes
+2026-12-06 20:37:44.453 | dtc_save_verbatim        | Rouge.ini | [EWS]
+2026-12-06 20:37:44.453 | dtc_save_verbatim        | Rouge.ini | Reqctr=1
+2026-12-06 20:37:44.453 | dtc_save_verbatim        | Rouge.ini | Bingo=1
+2026-12-06 20:37:44.453 | dtc_save_verbatim        | Rouge.ini | Fdbk=1
+2026-12-06 20:37:44.453 | dtc_save_verbatim        | Rouge.ini | Flare Bingo=5
+2026-12-06 20:37:44.453 | dtc_save_verbatim        | Rouge.ini | Chaff Bingo=8
+2026-12-06 20:37:44.453 | dtc_save_verbatim        | Rouge.ini | PGM 0 Chaff BQ=1
+2026-12-06 20:37:44.454 | dtc_save_verbatim        | Rouge.ini | PGM 0 Chaff BI=0
+2026-12-06 20:37:44.454 | dtc_save_verbatim        | Rouge.ini | PGM 0 Chaff SQ=1
+2026-12-06 20:37:44.454 | dtc_save_verbatim        | Rouge.ini | PGM 0 Chaff SI=0
+2026-12-06 20:37:44.454 | dtc_save_verbatim        | Rouge.ini | PGM 0 Flare BQ=1
+2026-12-06 20:37:44.454 | dtc_save_verbatim        | Rouge.ini | PGM 0 Flare BI=0
+2026-12-06 20:37:44.454 | dtc_save_verbatim        | Rouge.ini | PGM 0 Flare SQ=1
+2026-12-06 20:37:44.454 | dtc_save_verbatim        | Rouge.ini | PGM 0 Flare SI=0
+2026-12-06 20:37:44.454 | dtc_save_verbatim        | Rouge.ini | PGM 1 Chaff BQ=3
+2026-12-06 20:37:44.454 | dtc_save_verbatim        | Rouge.ini | PGM 1 Chaff BI=750
+2026-12-06 20:37:44.455 | dtc_save_verbatim        | Rouge.ini | PGM 1 Chaff SQ=2
+2026-12-06 20:37:44.455 | dtc_save_verbatim        | Rouge.ini | PGM 1 Chaff SI=1500
+2026-12-06 20:37:44.455 | dtc_save_verbatim        | Rouge.ini | PGM 1 Flare BQ=1
+2026-12-06 20:37:44.455 | dtc_save_verbatim        | Rouge.ini | PGM 1 Flare BI=0
+2026-12-06 20:37:44.455 | dtc_save_verbatim        | Rouge.ini | PGM 1 Flare SQ=1
+2026-12-06 20:37:44.456 | dtc_save_verbatim        | Rouge.ini | PGM 1 Flare SI=0
+2026-12-06 20:37:44.456 | dtc_save_verbatim        | Rouge.ini | PGM 2 Chaff BQ=2
+2026-12-06 20:37:44.456 | dtc_save_verbatim        | Rouge.ini | PGM 2 Chaff BI=750
+2026-12-06 20:37:44.456 | dtc_save_verbatim        | Rouge.ini | PGM 2 Chaff SQ=4
+2026-12-06 20:37:44.456 | dtc_save_verbatim        | Rouge.ini | PGM 2 Chaff SI=3000
+2026-12-06 20:37:44.456 | dtc_save_verbatim        | Rouge.ini | PGM 2 Flare BQ=1
+2026-12-06 20:37:44.457 | dtc_save_verbatim        | Rouge.ini | PGM 2 Flare BI=0
+2026-12-06 20:37:44.457 | dtc_save_verbatim        | Rouge.ini | PGM 2 Flare SQ=1
+2026-12-06 20:37:44.457 | dtc_save_verbatim        | Rouge.ini | PGM 2 Flare SI=0
+2026-12-06 20:37:44.458 | dtc_save_verbatim        | Rouge.ini | PGM 3 Chaff BQ=2
+2026-12-06 20:37:44.458 | dtc_save_verbatim        | Rouge.ini | PGM 3 Chaff BI=750
+2026-12-06 20:37:44.458 | dtc_save_verbatim        | Rouge.ini | PGM 3 Chaff SQ=4
+2026-12-06 20:37:44.463 | dtc_save_verbatim        | Rouge.ini | PGM 3 Chaff SI=3000
+2026-12-06 20:37:44.463 | dtc_save_verbatim        | Rouge.ini | PGM 3 Flare BQ=2
+2026-12-06 20:37:44.463 | dtc_save_verbatim        | Rouge.ini | PGM 3 Flare BI=750
+2026-12-06 20:37:44.463 | dtc_save_verbatim        | Rouge.ini | PGM 3 Flare SQ=4
+2026-12-06 20:37:44.463 | dtc_save_verbatim        | Rouge.ini | PGM 3 Flare SI=2000
+2026-12-06 20:37:44.464 | dtc_save_verbatim        | Rouge.ini | PGM 4 Chaff BQ=1
+2026-12-06 20:37:44.464 | dtc_save_verbatim        | Rouge.ini | PGM 4 Chaff BI=0
+2026-12-06 20:37:44.464 | dtc_save_verbatim        | Rouge.ini | PGM 4 Chaff SQ=1
+2026-12-06 20:37:44.464 | dtc_save_verbatim        | Rouge.ini | PGM 4 Chaff SI=0
+2026-12-06 20:37:44.464 | dtc_save_verbatim        | Rouge.ini | PGM 4 Flare BQ=1
+2026-12-06 20:37:44.464 | dtc_save_verbatim        | Rouge.ini | PGM 4 Flare BI=0
+2026-12-06 20:37:44.464 | dtc_save_verbatim        | Rouge.ini | PGM 4 Flare SQ=1
+2026-12-06 20:37:44.464 | dtc_save_verbatim        | Rouge.ini | PGM 4 Flare SI=0
+2026-12-06 20:37:44.464 | dtc_save_verbatim        | Rouge.ini | PGM 5 Chaff BQ=1
+2026-12-06 20:37:44.464 | dtc_save_verbatim        | Rouge.ini | PGM 5 Chaff BI=0
+2026-12-06 20:37:44.465 | dtc_save_verbatim        | Rouge.ini | PGM 5 Chaff SQ=1
+2026-12-06 20:37:44.465 | dtc_save_verbatim        | Rouge.ini | PGM 5 Chaff SI=0
+2026-12-06 20:37:44.465 | dtc_save_verbatim        | Rouge.ini | PGM 5 Flare BQ=1
+2026-12-06 20:37:44.465 | dtc_save_verbatim        | Rouge.ini | PGM 5 Flare BI=0
+2026-12-06 20:37:44.465 | dtc_save_verbatim        | Rouge.ini | PGM 5 Flare SQ=1
+2026-12-06 20:37:44.465 | dtc_save_verbatim        | Rouge.ini | PGM 5 Flare SI=0
+2026-12-06 20:37:44.466 | dtc_save_verbatim        | Rouge.ini | Reqjam=0
+2026-12-06 20:37:44.466 | dtc_save_verbatim        | Rouge.ini | PGM 0 Comment=
+2026-12-06 20:37:44.466 | dtc_save_verbatim        | Rouge.ini | PGM 1 Comment=
+2026-12-06 20:37:44.466 | dtc_save_verbatim        | Rouge.ini | PGM 2 Comment=
+2026-12-06 20:37:44.466 | dtc_save_verbatim        | Rouge.ini | PGM 3 Comment=
+2026-12-06 20:37:44.466 | dtc_save_verbatim        | Rouge.ini | PGM 4 Comment=
+2026-12-06 20:37:44.466 | dtc_save_verbatim        | Rouge.ini | PGM 5 Comment=
+2026-12-06 20:37:44.467 | dtc_save_verbatim        | Rouge.ini | [MFD]
+2026-12-06 20:37:44.467 | dtc_save_verbatim        | Rouge.ini | Display0-5-0=0
+2026-12-06 20:37:44.467 | dtc_save_verbatim        | Rouge.ini | Display0-5-1=0
+2026-12-06 20:37:44.467 | dtc_save_verbatim        | Rouge.ini | Display0-5-2=11
+2026-12-06 20:37:44.467 | dtc_save_verbatim        | Rouge.ini | Display0-5-csel=2
+2026-12-06 20:37:44.467 | dtc_save_verbatim        | Rouge.ini | Display1-5-0=0
+2026-12-06 20:37:44.467 | dtc_save_verbatim        | Rouge.ini | Display1-5-1=0
+2026-12-06 20:37:44.467 | dtc_save_verbatim        | Rouge.ini | Display1-5-2=12
+2026-12-06 20:37:44.467 | dtc_save_verbatim        | Rouge.ini | Display1-5-csel=2
+2026-12-06 20:37:44.468 | dtc_save_verbatim        | Rouge.ini | Display2-5-0=0
+2026-12-06 20:37:44.468 | dtc_save_verbatim        | Rouge.ini | Display2-5-1=0
+2026-12-06 20:37:44.468 | dtc_save_verbatim        | Rouge.ini | Display2-5-2=0
+2026-12-06 20:37:44.468 | dtc_save_verbatim        | Rouge.ini | Display2-5-csel=2
+2026-12-06 20:37:44.468 | dtc_save_verbatim        | Rouge.ini | Display3-5-0=0
+2026-12-06 20:37:44.468 | dtc_save_verbatim        | Rouge.ini | Display3-5-1=0
+2026-12-06 20:37:44.469 | dtc_save_verbatim        | Rouge.ini | Display3-5-2=0
+2026-12-06 20:37:44.469 | dtc_save_verbatim        | Rouge.ini | Display3-5-csel=2
+2026-12-06 20:37:44.469 | dtc_save_verbatim        | Rouge.ini | Display0-0-0=7
+2026-12-06 20:37:44.469 | dtc_save_verbatim        | Rouge.ini | Display0-0-1=12
+2026-12-06 20:37:44.469 | dtc_save_verbatim        | Rouge.ini | Display0-0-2=11
+2026-12-06 20:37:44.469 | dtc_save_verbatim        | Rouge.ini | Display0-0-csel=2
+2026-12-06 20:37:44.469 | dtc_save_verbatim        | Rouge.ini | Display0-1-0=0
+2026-12-06 20:37:44.469 | dtc_save_verbatim        | Rouge.ini | Display0-1-1=7
+2026-12-06 20:37:44.469 | dtc_save_verbatim        | Rouge.ini | Display0-1-2=11
+2026-12-06 20:37:44.470 | dtc_save_verbatim        | Rouge.ini | Display0-1-csel=2
+2026-12-06 20:37:44.470 | dtc_save_verbatim        | Rouge.ini | Display0-2-0=16
+2026-12-06 20:37:44.470 | dtc_save_verbatim        | Rouge.ini | Display0-2-1=9
+2026-12-06 20:37:44.470 | dtc_save_verbatim        | Rouge.ini | Display0-2-2=11
+2026-12-06 20:37:44.470 | dtc_save_verbatim        | Rouge.ini | Display0-2-csel=2
+2026-12-06 20:37:44.470 | dtc_save_verbatim        | Rouge.ini | Display0-3-0=16
+2026-12-06 20:37:44.470 | dtc_save_verbatim        | Rouge.ini | Display0-3-1=7
+2026-12-06 20:37:44.470 | dtc_save_verbatim        | Rouge.ini | Display0-3-2=11
+2026-12-06 20:37:44.470 | dtc_save_verbatim        | Rouge.ini | Display0-3-csel=2
+2026-12-06 20:37:44.470 | dtc_save_verbatim        | Rouge.ini | Display0-4-0=4
+2026-12-06 20:37:44.470 | dtc_save_verbatim        | Rouge.ini | Display0-4-1=6
+2026-12-06 20:37:44.471 | dtc_save_verbatim        | Rouge.ini | Display0-4-2=11
+2026-12-06 20:37:44.471 | dtc_save_verbatim        | Rouge.ini | Display0-4-csel=2
+2026-12-06 20:37:44.471 | dtc_save_verbatim        | Rouge.ini | Display1-0-0=16
+2026-12-06 20:37:44.471 | dtc_save_verbatim        | Rouge.ini | Display1-0-1=8
+2026-12-06 20:37:44.471 | dtc_save_verbatim        | Rouge.ini | Display1-0-2=10
+2026-12-06 20:37:44.471 | dtc_save_verbatim        | Rouge.ini | Display1-0-csel=2
+2026-12-06 20:37:44.471 | dtc_save_verbatim        | Rouge.ini | Display1-1-0=12
+2026-12-06 20:37:44.471 | dtc_save_verbatim        | Rouge.ini | Display1-1-1=8
+2026-12-06 20:37:44.473 | dtc_save_verbatim        | Rouge.ini | Display1-1-2=10
+2026-12-06 20:37:44.473 | dtc_save_verbatim        | Rouge.ini | Display1-1-csel=2
+2026-12-06 20:37:44.473 | dtc_save_verbatim        | Rouge.ini | Display1-2-0=12
+2026-12-06 20:37:44.473 | dtc_save_verbatim        | Rouge.ini | Display1-2-1=8
+2026-12-06 20:37:44.474 | dtc_save_verbatim        | Rouge.ini | Display1-2-2=10
+2026-12-06 20:37:44.474 | dtc_save_verbatim        | Rouge.ini | Display1-2-csel=2
+2026-12-06 20:37:44.474 | dtc_save_verbatim        | Rouge.ini | Display1-3-0=12
+2026-12-06 20:37:44.474 | dtc_save_verbatim        | Rouge.ini | Display1-3-1=8
+2026-12-06 20:37:44.474 | dtc_save_verbatim        | Rouge.ini | Display1-3-2=10
+2026-12-06 20:37:44.474 | dtc_save_verbatim        | Rouge.ini | Display1-3-csel=2
+2026-12-06 20:37:44.474 | dtc_save_verbatim        | Rouge.ini | Display1-4-0=12
+2026-12-06 20:37:44.475 | dtc_save_verbatim        | Rouge.ini | Display1-4-1=10
+2026-12-06 20:37:44.475 | dtc_save_verbatim        | Rouge.ini | Display1-4-2=8
+2026-12-06 20:37:44.475 | dtc_save_verbatim        | Rouge.ini | Display1-4-csel=2
+2026-12-06 20:37:44.475 | dtc_save_verbatim        | Rouge.ini | Display2-0-0=0
+2026-12-06 20:37:44.475 | dtc_save_verbatim        | Rouge.ini | Display2-0-1=0
+2026-12-06 20:37:44.475 | dtc_save_verbatim        | Rouge.ini | Display2-0-2=0
+2026-12-06 20:37:44.475 | dtc_save_verbatim        | Rouge.ini | Display2-0-csel=0
+2026-12-06 20:37:44.475 | dtc_save_verbatim        | Rouge.ini | Display2-1-0=0
+2026-12-06 20:37:44.475 | dtc_save_verbatim        | Rouge.ini | Display2-1-1=0
+2026-12-06 20:37:44.475 | dtc_save_verbatim        | Rouge.ini | Display2-1-2=0
+2026-12-06 20:37:44.475 | dtc_save_verbatim        | Rouge.ini | Display2-1-csel=0
+2026-12-06 20:37:44.476 | dtc_save_verbatim        | Rouge.ini | Display2-2-0=0
+2026-12-06 20:37:44.477 | dtc_save_verbatim        | Rouge.ini | Display2-2-1=0
+2026-12-06 20:37:44.477 | dtc_save_verbatim        | Rouge.ini | Display2-2-2=0
+2026-12-06 20:37:44.478 | dtc_save_verbatim        | Rouge.ini | Display2-2-csel=0
+2026-12-06 20:37:44.478 | dtc_save_verbatim        | Rouge.ini | Display2-3-0=0
+2026-12-06 20:37:44.478 | dtc_save_verbatim        | Rouge.ini | Display2-3-1=0
+2026-12-06 20:37:44.478 | dtc_save_verbatim        | Rouge.ini | Display2-3-2=0
+2026-12-06 20:37:44.479 | dtc_save_verbatim        | Rouge.ini | Display2-3-csel=0
+2026-12-06 20:37:44.479 | dtc_save_verbatim        | Rouge.ini | Display2-4-0=0
+2026-12-06 20:37:44.479 | dtc_save_verbatim        | Rouge.ini | Display2-4-1=0
+2026-12-06 20:37:44.479 | dtc_save_verbatim        | Rouge.ini | Display2-4-2=0
+2026-12-06 20:37:44.479 | dtc_save_verbatim        | Rouge.ini | Display2-4-csel=0
+2026-12-06 20:37:44.479 | dtc_save_verbatim        | Rouge.ini | Display3-0-0=0
+2026-12-06 20:37:44.480 | dtc_save_verbatim        | Rouge.ini | Display3-0-1=0
+2026-12-06 20:37:44.480 | dtc_save_verbatim        | Rouge.ini | Display3-0-2=0
+2026-12-06 20:37:44.480 | dtc_save_verbatim        | Rouge.ini | Display3-0-csel=0
+2026-12-06 20:37:44.480 | dtc_save_verbatim        | Rouge.ini | Display3-1-0=0
+2026-12-06 20:37:44.480 | dtc_save_verbatim        | Rouge.ini | Display3-1-1=0
+2026-12-06 20:37:44.480 | dtc_save_verbatim        | Rouge.ini | Display3-1-2=0
+2026-12-06 20:37:44.480 | dtc_save_verbatim        | Rouge.ini | Display3-1-csel=0
+2026-12-06 20:37:44.480 | dtc_save_verbatim        | Rouge.ini | Display3-2-0=0
+2026-12-06 20:37:44.480 | dtc_save_verbatim        | Rouge.ini | Display3-2-1=0
+2026-12-06 20:37:44.481 | dtc_save_verbatim        | Rouge.ini | Display3-2-2=0
+2026-12-06 20:37:44.481 | dtc_save_verbatim        | Rouge.ini | Display3-2-csel=0
+2026-12-06 20:37:44.482 | dtc_save_verbatim        | Rouge.ini | Display3-3-0=0
+2026-12-06 20:37:44.482 | dtc_save_verbatim        | Rouge.ini | Display3-3-1=0
+2026-12-06 20:37:44.482 | dtc_save_verbatim        | Rouge.ini | Display3-3-2=0
+2026-12-06 20:37:44.482 | dtc_save_verbatim        | Rouge.ini | Display3-3-csel=0
+2026-12-06 20:37:44.482 | dtc_save_verbatim        | Rouge.ini | Display3-4-0=0
+2026-12-06 20:37:44.482 | dtc_save_verbatim        | Rouge.ini | Display3-4-1=0
+2026-12-06 20:37:44.482 | dtc_save_verbatim        | Rouge.ini | Display3-4-2=0
+2026-12-06 20:37:44.487 | dtc_save_verbatim        | Rouge.ini | Display3-4-csel=0
+2026-12-06 20:37:44.487 | dtc_save_verbatim        | Rouge.ini | [Bullseye]
+2026-12-06 20:37:44.487 | dtc_save_verbatim        | Rouge.ini | BullseyeInfoOnMFD=1
+2026-12-06 20:37:44.487 | dtc_save_verbatim        | Rouge.ini | [IFF]
+2026-12-06 20:37:44.487 | dtc_save_verbatim        | Rouge.ini | Mode1 On=1
+2026-12-06 20:37:44.487 | dtc_save_verbatim        | Rouge.ini | Mode2 On=1
+2026-12-06 20:37:44.487 | dtc_save_verbatim        | Rouge.ini | Mode3A On=0
+2026-12-06 20:37:44.487 | dtc_save_verbatim        | Rouge.ini | Mode4 On=1
+2026-12-06 20:37:44.488 | dtc_save_verbatim        | Rouge.ini | ModeC On=0
+2026-12-06 20:37:44.488 | dtc_save_verbatim        | Rouge.ini | ModeS On=0
+2026-12-06 20:37:44.488 | dtc_save_verbatim        | Rouge.ini | Mode1 Code=33
+2026-12-06 20:37:44.488 | dtc_save_verbatim        | Rouge.ini | Mode2 Code=0204
+2026-12-06 20:37:44.488 | dtc_save_verbatim        | Rouge.ini | Mode3A Code=2254
+2026-12-06 20:37:44.488 | dtc_save_verbatim        | Rouge.ini | Mode4 Key=1
+2026-12-06 20:37:44.488 | dtc_save_verbatim        | Rouge.ini | AutoChange=2
+2026-12-06 20:37:44.488 | dtc_save_verbatim        | Rouge.ini | TIME 0 Mode1 Code=21
+2026-12-06 20:37:44.488 | dtc_save_verbatim        | Rouge.ini | TIME 0 Mode3A Code=1404
+2026-12-06 20:37:44.488 | dtc_save_verbatim        | Rouge.ini | TIME 0 Mode4 Key=1
+2026-12-06 20:37:44.489 | dtc_save_verbatim        | Rouge.ini | TIME 0 Criteria=0600
+2026-12-06 20:37:44.489 | dtc_save_verbatim        | Rouge.ini | TIME 1 Mode1 Code=22
+2026-12-06 20:37:44.489 | dtc_save_verbatim        | Rouge.ini | TIME 1 Mode3A Code=7204
+2026-12-06 20:37:44.489 | dtc_save_verbatim        | Rouge.ini | TIME 1 Mode4 Key=1
+2026-12-06 20:37:44.489 | dtc_save_verbatim        | Rouge.ini | TIME 1 Criteria=0700
+2026-12-06 20:37:44.489 | dtc_save_verbatim        | Rouge.ini | TIME 2 Mode1 Code=13
+2026-12-06 20:37:44.489 | dtc_save_verbatim        | Rouge.ini | TIME 2 Mode3A Code=3154
+2026-12-06 20:37:44.489 | dtc_save_verbatim        | Rouge.ini | TIME 2 Mode4 Key=1
+2026-12-06 20:37:44.489 | dtc_save_verbatim        | Rouge.ini | TIME 2 Criteria=0800
+2026-12-06 20:37:44.489 | dtc_save_verbatim        | Rouge.ini | TIME 3 Mode1 Code=61
+2026-12-06 20:37:44.490 | dtc_save_verbatim        | Rouge.ini | TIME 3 Mode3A Code=0654
+2026-12-06 20:37:44.490 | dtc_save_verbatim        | Rouge.ini | TIME 3 Mode4 Key=1
+2026-12-06 20:37:44.490 | dtc_save_verbatim        | Rouge.ini | TIME 3 Criteria=0900
+2026-12-06 20:37:44.490 | dtc_save_verbatim        | Rouge.ini | TIME 4 Mode1 Code=72
+2026-12-06 20:37:44.490 | dtc_save_verbatim        | Rouge.ini | TIME 4 Mode3A Code=3654
+2026-12-06 20:37:44.490 | dtc_save_verbatim        | Rouge.ini | TIME 4 Mode4 Key=1
+2026-12-06 20:37:44.490 | dtc_save_verbatim        | Rouge.ini | TIME 4 Criteria=1000
+2026-12-06 20:37:44.491 | dtc_save_verbatim        | Rouge.ini | TIME 5 Mode1 Code=22
+2026-12-06 20:37:44.491 | dtc_save_verbatim        | Rouge.ini | TIME 5 Mode3A Code=0604
+2026-12-06 20:37:44.491 | dtc_save_verbatim        | Rouge.ini | TIME 5 Mode4 Key=1
+2026-12-06 20:37:44.491 | dtc_save_verbatim        | Rouge.ini | TIME 5 Criteria=1100
+2026-12-06 20:37:44.491 | dtc_save_verbatim        | Rouge.ini | TIME 6 Mode1 Code=51
+2026-12-06 20:37:44.492 | dtc_save_verbatim        | Rouge.ini | TIME 6 Mode3A Code=6504
+2026-12-06 20:37:44.492 | dtc_save_verbatim        | Rouge.ini | TIME 6 Mode4 Key=1
+2026-12-06 20:37:44.492 | dtc_save_verbatim        | Rouge.ini | TIME 6 Criteria=1200
+2026-12-06 20:37:44.492 | dtc_save_verbatim        | Rouge.ini | TIME 7 Mode1 Code=63
+2026-12-06 20:37:44.492 | dtc_save_verbatim        | Rouge.ini | TIME 7 Mode3A Code=4604
+2026-12-06 20:37:44.492 | dtc_save_verbatim        | Rouge.ini | TIME 7 Mode4 Key=1
+2026-12-06 20:37:44.492 | dtc_save_verbatim        | Rouge.ini | TIME 7 Criteria=1300
+2026-12-06 20:37:44.492 | dtc_save_verbatim        | Rouge.ini | TIME 8 Mode1 Code=30
+2026-12-06 20:37:44.493 | dtc_save_verbatim        | Rouge.ini | TIME 8 Mode3A Code=5154
+2026-12-06 20:37:44.493 | dtc_save_verbatim        | Rouge.ini | TIME 8 Mode4 Key=1
+2026-12-06 20:37:44.493 | dtc_save_verbatim        | Rouge.ini | TIME 8 Criteria=1400
+2026-12-06 20:37:44.493 | dtc_save_verbatim        | Rouge.ini | TIME 9 Mode1 Code=13
+2026-12-06 20:37:44.493 | dtc_save_verbatim        | Rouge.ini | TIME 9 Mode3A Code=7204
+2026-12-06 20:37:44.493 | dtc_save_verbatim        | Rouge.ini | TIME 9 Mode4 Key=1
+2026-12-06 20:37:44.494 | dtc_save_verbatim        | Rouge.ini | TIME 9 Criteria=1500
+2026-12-06 20:37:44.494 | dtc_save_verbatim        | Rouge.ini | TIME 10 Mode1 Code=03
+2026-12-06 20:37:44.494 | dtc_save_verbatim        | Rouge.ini | TIME 10 Mode3A Code=6354
+2026-12-06 20:37:44.494 | dtc_save_verbatim        | Rouge.ini | TIME 10 Mode4 Key=1
+2026-12-06 20:37:44.494 | dtc_save_verbatim        | Rouge.ini | TIME 10 Criteria=1600
+2026-12-06 20:37:44.494 | dtc_save_verbatim        | Rouge.ini | TIME 11 Mode1 Code=60
+2026-12-06 20:37:44.494 | dtc_save_verbatim        | Rouge.ini | TIME 11 Mode3A Code=5730
+2026-12-06 20:37:44.494 | dtc_save_verbatim        | Rouge.ini | TIME 11 Mode4 Key=1
+2026-12-06 20:37:44.495 | dtc_save_verbatim        | Rouge.ini | TIME 11 Criteria=1700
+2026-12-06 20:37:44.495 | dtc_save_verbatim        | Rouge.ini | POS 0 Mode1=1
+2026-12-06 20:37:44.496 | dtc_save_verbatim        | Rouge.ini | POS 0 Mode2=1
+2026-12-06 20:37:44.496 | dtc_save_verbatim        | Rouge.ini | POS 0 Mode3A=0
+2026-12-06 20:37:44.496 | dtc_save_verbatim        | Rouge.ini | POS 0 Mode4=1
+2026-12-06 20:37:44.496 | dtc_save_verbatim        | Rouge.ini | POS 0 ModeC=0
+2026-12-06 20:37:44.496 | dtc_save_verbatim        | Rouge.ini | POS 0 ModeS=0
+2026-12-06 20:37:44.496 | dtc_save_verbatim        | Rouge.ini | POS 0 WayPoint=0
+2026-12-06 20:37:44.496 | dtc_save_verbatim        | Rouge.ini | POS 0 Direction=0
+2026-12-06 20:37:44.496 | dtc_save_verbatim        | Rouge.ini | POS 1 Mode1=1
+2026-12-06 20:37:44.497 | dtc_save_verbatim        | Rouge.ini | POS 1 Mode2=1
+2026-12-06 20:37:44.497 | dtc_save_verbatim        | Rouge.ini | POS 1 Mode3A=0
+2026-12-06 20:37:44.497 | dtc_save_verbatim        | Rouge.ini | POS 1 Mode4=1
+2026-12-06 20:37:44.497 | dtc_save_verbatim        | Rouge.ini | POS 1 ModeC=0
+2026-12-06 20:37:44.497 | dtc_save_verbatim        | Rouge.ini | POS 1 ModeS=0
+2026-12-06 20:37:44.497 | dtc_save_verbatim        | Rouge.ini | POS 1 WayPoint=0
+2026-12-06 20:37:44.498 | dtc_save_verbatim        | Rouge.ini | POS 1 Direction=0
+2026-12-06 20:37:44.498 | dtc_save_verbatim        | Rouge.ini | [HARM]
+2026-12-06 20:37:44.498 | dtc_save_verbatim        | Rouge.ini | THREAT 0 0=0403
+2026-12-06 20:37:44.498 | dtc_save_verbatim        | Rouge.ini | THREAT 0 1=0206
+2026-12-06 20:37:44.498 | dtc_save_verbatim        | Rouge.ini | THREAT 0 2=0000
+2026-12-06 20:37:44.498 | dtc_save_verbatim        | Rouge.ini | THREAT 0 3=0000
+2026-12-06 20:37:44.498 | dtc_save_verbatim        | Rouge.ini | THREAT 0 4=0000
+2026-12-06 20:37:44.498 | dtc_save_verbatim        | Rouge.ini | THREAT 1 0=0000
+2026-12-06 20:37:44.498 | dtc_save_verbatim        | Rouge.ini | THREAT 1 1=0000
+2026-12-06 20:37:44.499 | dtc_save_verbatim        | Rouge.ini | THREAT 1 2=0000
+2026-12-06 20:37:44.499 | dtc_save_verbatim        | Rouge.ini | THREAT 1 3=0000
+2026-12-06 20:37:44.499 | dtc_save_verbatim        | Rouge.ini | THREAT 1 4=0000
+2026-12-06 20:37:44.499 | dtc_save_verbatim        | Rouge.ini | THREAT 2 0=0000
+2026-12-06 20:37:44.500 | dtc_save_verbatim        | Rouge.ini | THREAT 2 1=0000
+2026-12-06 20:37:44.500 | dtc_save_verbatim        | Rouge.ini | THREAT 2 2=0000
+2026-12-06 20:37:44.500 | dtc_save_verbatim        | Rouge.ini | THREAT 2 3=0000
+2026-12-06 20:37:44.500 | dtc_save_verbatim        | Rouge.ini | THREAT 2 4=0000
+2026-12-06 20:37:44.501 | dtc_save_verbatim        | Rouge.ini | MODE=3
+2026-12-06 20:37:44.501 | dtc_save_verbatim        | Rouge.ini | SUBMODE=0
+2026-12-06 20:37:44.501 | dtc_save_verbatim        | Rouge.ini | TER=0
+2026-12-06 20:37:44.501 | dtc_save_verbatim        | Rouge.ini | [STPT]
+2026-12-06 20:37:44.501 | dtc_save_verbatim        | Rouge.ini | target_0=1307072.030000, 1375951.610000, -18.000000, 1, Not set
+2026-12-06 20:37:44.501 | dtc_save_verbatim        | Rouge.ini | target_1=1464511.070000, 1284112.170000, -157.549727, 0, Not set
+2026-12-06 20:37:44.501 | dtc_save_verbatim        | Rouge.ini | target_2=1963068.030000, 979074.030000, -0.000000, 0, Not set
+2026-12-06 20:37:44.501 | dtc_save_verbatim        | Rouge.ini | target_3=2045067.530000, 979074.030000, -0.000000, 0, Not set
+2026-12-06 20:37:44.502 | dtc_save_verbatim        | Rouge.ini | target_4=1467791.050000, 1290672.130000, -369.636126, 0, Not set
+2026-12-06 20:37:44.502 | dtc_save_verbatim        | Rouge.ini | target_5=1307072.030000, 1375951.610000, -18.000000, 7, Not set
+2026-12-06 20:37:44.502 | dtc_save_verbatim        | Rouge.ini | target_6=1336591.850000, 1474351.010000, -48.000000, 7, Not set
+2026-12-06 20:37:44.502 | dtc_save_verbatim        | Rouge.ini | target_7=0.000000, 0.000000, 0.000000, 0, Not set
+2026-12-06 20:37:44.502 | dtc_save_verbatim        | Rouge.ini | target_8=0.000000, 0.000000, 0.000000, 0, Not set
+2026-12-06 20:37:44.502 | dtc_save_verbatim        | Rouge.ini | target_10=0.000000, 0.000000, 0.000000, 0, Not set
+2026-12-06 20:37:44.502 | dtc_save_verbatim        | Rouge.ini | target_11=0.000000, 0.000000, 0.000000, 0, Not set
+2026-12-06 20:37:44.503 | dtc_save_verbatim        | Rouge.ini | target_12=0.000000, 0.000000, 0.000000, 0, Not set
+2026-12-06 20:37:44.503 | dtc_save_verbatim        | Rouge.ini | target_13=0.000000, 0.000000, 0.000000, 0, Not set
+2026-12-06 20:37:44.503 | dtc_save_verbatim        | Rouge.ini | target_14=0.000000, 0.000000, 0.000000, 0, Not set
+2026-12-06 20:37:44.503 | dtc_save_verbatim        | Rouge.ini | target_15=0.000000, 0.000000, 0.000000, 0, Not set
+2026-12-06 20:37:44.503 | dtc_save_verbatim        | Rouge.ini | target_16=0.000000, 0.000000, 0.000000, 0, Not set
+2026-12-06 20:37:44.504 | dtc_save_verbatim        | Rouge.ini | target_17=0.000000, 0.000000, 0.000000, 0, Not set
+2026-12-06 20:37:44.505 | dtc_save_verbatim        | Rouge.ini | target_18=0.000000, 0.000000, 0.000000, 0, Not set
+2026-12-06 20:37:44.505 | dtc_save_verbatim        | Rouge.ini | target_19=0.000000, 0.000000, 0.000000, 0, Not set
+2026-12-06 20:37:44.505 | dtc_save_verbatim        | Rouge.ini | target_20=0.000000, 0.000000, 0.000000, 0, Not set
+2026-12-06 20:37:44.505 | dtc_save_verbatim        | Rouge.ini | target_21=0.000000, 0.000000, 0.000000, 0, Not set
+2026-12-06 20:37:44.505 | dtc_save_verbatim        | Rouge.ini | target_22=0.000000, 0.000000, 0.000000, 0, Not set
+2026-12-06 20:37:44.505 | dtc_save_verbatim        | Rouge.ini | target_23=0.000000, 0.000000, 0.000000, 0, Not set
+2026-12-06 20:37:44.505 | dtc_save_verbatim        | Rouge.ini | target_80=0.000000, 0.000000, 0.000000, -1, Not set
+2026-12-06 20:37:44.506 | dtc_save_verbatim        | Rouge.ini | target_81=0.000000, 0.000000, 0.000000, -1, Not set
+2026-12-06 20:37:44.506 | dtc_save_verbatim        | Rouge.ini | target_82=0.000000, 0.000000, 0.000000, -1, Not set
+2026-12-06 20:37:44.506 | dtc_save_verbatim        | Rouge.ini | target_83=0.000000, 0.000000, 0.000000, -1, Not set
+2026-12-06 20:37:44.506 | dtc_save_verbatim        | Rouge.ini | target_84=0.000000, 0.000000, 0.000000, -1, Not set
+2026-12-06 20:37:44.507 | dtc_save_verbatim        | Rouge.ini | target_85=0.000000, 0.000000, 0.000000, -1, Not set
+2026-12-06 20:37:44.507 | dtc_save_verbatim        | Rouge.ini | target_86=0.000000, 0.000000, 0.000000, -1, Not set
+2026-12-06 20:37:44.507 | dtc_save_verbatim        | Rouge.ini | target_87=0.000000, 0.000000, 0.000000, -1, Not set
+2026-12-06 20:37:44.507 | dtc_save_verbatim        | Rouge.ini | target_88=0.000000, 0.000000, 0.000000, -1, Not set
+2026-12-06 20:37:44.507 | dtc_save_verbatim        | Rouge.ini | target_89=0.000000, 0.000000, 0.000000, -1, Not set
+2026-12-06 20:37:44.507 | dtc_save_verbatim        | Rouge.ini | target_90=0.000000, 0.000000, 0.000000, -1, Not set
+2026-12-06 20:37:44.507 | dtc_save_verbatim        | Rouge.ini | target_91=0.000000, 0.000000, 0.000000, -1, Not set
+2026-12-06 20:37:44.507 | dtc_save_verbatim        | Rouge.ini | target_92=0.000000, 0.000000, 0.000000, -1, Not set
+2026-12-06 20:37:44.513 | dtc_save_verbatim        | Rouge.ini | target_93=0.000000, 0.000000, 0.000000, -1, Not set
+2026-12-06 20:37:44.513 | dtc_save_verbatim        | Rouge.ini | target_94=0.000000, 0.000000, 0.000000, -1, Not set
+2026-12-06 20:37:44.513 | dtc_save_verbatim        | Rouge.ini | target_95=0.000000, 0.000000, 0.000000, -1, Not set
+2026-12-06 20:37:44.513 | dtc_save_verbatim        | Rouge.ini | target_96=0.000000, 0.000000, 0.000000, -1, Not set
+2026-12-06 20:37:44.513 | dtc_save_verbatim        | Rouge.ini | target_97=0.000000, 0.000000, 0.000000, -1, Not set
+2026-12-06 20:37:44.514 | dtc_save_verbatim        | Rouge.ini | target_98=0.000000, 0.000000, 0.000000, -1, Not set
+2026-12-06 20:37:44.514 | dtc_save_verbatim        | Rouge.ini | ppt_0=0.000000, 0.000000, 0.000000, 0.000000, 
+2026-12-06 20:37:44.514 | dtc_save_verbatim        | Rouge.ini | ppt_1=0.000000, 0.000000, 0.000000, 0.000000, 
+2026-12-06 20:37:44.514 | dtc_save_verbatim        | Rouge.ini | ppt_2=0.000000, 0.000000, 0.000000, 0.000000, 
+2026-12-06 20:37:44.514 | dtc_save_verbatim        | Rouge.ini | ppt_3=0.000000, 0.000000, 0.000000, 0.000000, 
+2026-12-06 20:37:44.514 | dtc_save_verbatim        | Rouge.ini | ppt_4=0.000000, 0.000000, 0.000000, 0.000000, 
+2026-12-06 20:37:44.514 | dtc_save_verbatim        | Rouge.ini | ppt_5=0.000000, 0.000000, 0.000000, 0.000000, 
+2026-12-06 20:37:44.514 | dtc_save_verbatim        | Rouge.ini | ppt_6=0.000000, 0.000000, 0.000000, 0.000000, 
+2026-12-06 20:37:44.514 | dtc_save_verbatim        | Rouge.ini | ppt_7=0.000000, 0.000000, 0.000000, 0.000000, 
+2026-12-06 20:37:44.514 | dtc_save_verbatim        | Rouge.ini | ppt_8=0.000000, 0.000000, 0.000000, 0.000000, 
+2026-12-06 20:37:44.515 | dtc_save_verbatim        | Rouge.ini | ppt_9=0.000000, 0.000000, 0.000000, 0.000000, 
+2026-12-06 20:37:44.515 | dtc_save_verbatim        | Rouge.ini | ppt_10=0.000000, 0.000000, 0.000000, 0.000000, 
+2026-12-06 20:37:44.515 | dtc_save_verbatim        | Rouge.ini | ppt_11=0.000000, 0.000000, 0.000000, 0.000000, 
+2026-12-06 20:37:44.515 | dtc_save_verbatim        | Rouge.ini | ppt_12=0.000000, 0.000000, 0.000000, 0.000000, 
+2026-12-06 20:37:44.515 | dtc_save_verbatim        | Rouge.ini | ppt_13=0.000000, 0.000000, 0.000000, 0.000000, 
+2026-12-06 20:37:44.515 | dtc_save_verbatim        | Rouge.ini | ppt_14=0.000000, 0.000000, 0.000000, 0.000000, 
+2026-12-06 20:37:44.515 | dtc_save_verbatim        | Rouge.ini | lineSTPT_0=0.000000, 0.000000, 0.000000
+2026-12-06 20:37:44.515 | dtc_save_verbatim        | Rouge.ini | lineSTPT_1=0.000000, 0.000000, 0.000000
+2026-12-06 20:37:44.515 | dtc_save_verbatim        | Rouge.ini | lineSTPT_2=1298227.131007, 3009407.406246, 0.000000
+2026-12-06 20:37:44.515 | dtc_save_verbatim        | Rouge.ini | lineSTPT_3=0.000000, 0.000000, 0.000000
+2026-12-06 20:37:44.515 | dtc_save_verbatim        | Rouge.ini | lineSTPT_4=0.000000, 0.000000, 0.000000
+2026-12-06 20:37:44.516 | dtc_save_verbatim        | Rouge.ini | lineSTPT_5=0.000000, 0.000000, 0.000000
+2026-12-06 20:37:44.516 | dtc_save_verbatim        | Rouge.ini | lineSTPT_6=0.000000, 0.000000, 0.000000
+2026-12-06 20:37:44.516 | dtc_save_verbatim        | Rouge.ini | lineSTPT_7=0.000000, 0.000000, 0.000000
+2026-12-06 20:37:44.516 | dtc_save_verbatim        | Rouge.ini | lineSTPT_8=0.000000, 0.000000, 0.000000
+2026-12-06 20:37:44.516 | dtc_save_verbatim        | Rouge.ini | lineSTPT_9=0.000000, 0.000000, 0.000000
+2026-12-06 20:37:44.517 | dtc_save_verbatim        | Rouge.ini | lineSTPT_10=0.000000, 0.000000, 0.000000
+2026-12-06 20:37:44.517 | dtc_save_verbatim        | Rouge.ini | lineSTPT_11=0.000000, 0.000000, 0.000000
+2026-12-06 20:37:44.517 | dtc_save_verbatim        | Rouge.ini | lineSTPT_12=0.000000, 0.000000, 0.000000
+2026-12-06 20:37:44.517 | dtc_save_verbatim        | Rouge.ini | lineSTPT_13=0.000000, 0.000000, 0.000000
+2026-12-06 20:37:44.517 | dtc_save_verbatim        | Rouge.ini | lineSTPT_14=0.000000, 0.000000, 0.000000
+2026-12-06 20:37:44.517 | dtc_save_verbatim        | Rouge.ini | lineSTPT_15=0.000000, 0.000000, 0.000000
+2026-12-06 20:37:44.517 | dtc_save_verbatim        | Rouge.ini | lineSTPT_16=0.000000, 0.000000, 0.000000
+2026-12-06 20:37:44.517 | dtc_save_verbatim        | Rouge.ini | lineSTPT_17=0.000000, 0.000000, 0.000000
+2026-12-06 20:37:44.518 | dtc_save_verbatim        | Rouge.ini | lineSTPT_18=0.000000, 0.000000, 0.000000
+2026-12-06 20:37:44.518 | dtc_save_verbatim        | Rouge.ini | lineSTPT_19=0.000000, 0.000000, 0.000000
+2026-12-06 20:37:44.518 | dtc_save_verbatim        | Rouge.ini | lineSTPT_20=0.000000, 0.000000, 0.000000
+2026-12-06 20:37:44.518 | dtc_save_verbatim        | Rouge.ini | lineSTPT_21=0.000000, 0.000000, 0.000000
+2026-12-06 20:37:44.518 | dtc_save_verbatim        | Rouge.ini | lineSTPT_22=0.000000, 0.000000, 0.000000
+2026-12-06 20:37:44.518 | dtc_save_verbatim        | Rouge.ini | lineSTPT_23=0.000000, 0.000000, 0.000000
+2026-12-06 20:37:44.518 | dtc_save_verbatim        | Rouge.ini | wpntarget_0=0.000000, 0.000000, 0.000000, -1, Not set
+2026-12-06 20:37:44.518 | dtc_save_verbatim        | Rouge.ini | wpntarget_1=0.000000, 0.000000, 0.000000, -1, Not set
+2026-12-06 20:37:44.518 | dtc_save_verbatim        | Rouge.ini | wpntarget_2=0.000000, 0.000000, 0.000000, -1, Not set
+2026-12-06 20:37:44.518 | dtc_save_verbatim        | Rouge.ini | wpntarget_3=0.000000, 0.000000, 0.000000, -1, Not set
+2026-12-06 20:37:44.519 | dtc_save_verbatim        | Rouge.ini | wpntarget_4=0.000000, 0.000000, 0.000000, -1, Not set
+2026-12-06 20:37:44.519 | dtc_save_verbatim        | Rouge.ini | wpntarget_5=0.000000, 0.000000, 0.000000, -1, Not set
+2026-12-06 20:37:44.519 | dtc_save_verbatim        | Rouge.ini | wpntarget_6=0.000000, 0.000000, 0.000000, -1, Not set
+2026-12-06 20:37:44.519 | dtc_save_verbatim        | Rouge.ini | wpntarget_7=0.000000, 0.000000, 0.000000, -1, Not set
+2026-12-06 20:37:44.519 | dtc_save_verbatim        | Rouge.ini | wpntarget_8=0.000000, 0.000000, 0.000000, -1, Not set
+2026-12-06 20:37:44.519 | dtc_save_verbatim        | Rouge.ini | wpntarget_9=0.000000, 0.000000, 0.000000, -1, Not set
+2026-12-06 20:37:44.519 | dtc_save_verbatim        | Rouge.ini | wpntarget_10=0.000000, 0.000000, 0.000000, -1, Not set
+2026-12-06 20:37:44.519 | dtc_save_verbatim        | Rouge.ini | wpntarget_11=0.000000, 0.000000, 0.000000, -1, Not set
+2026-12-06 20:37:44.519 | dtc_save_verbatim        | Rouge.ini | wpntarget_12=0.000000, 0.000000, 0.000000, -1, Not set
+2026-12-06 20:37:44.520 | dtc_save_verbatim        | Rouge.ini | wpntarget_13=0.000000, 0.000000, 0.000000, -1, Not set
+2026-12-06 20:37:44.520 | dtc_save_verbatim        | Rouge.ini | wpntarget_14=0.000000, 0.000000, 0.000000, -1, Not set
+2026-12-06 20:37:44.520 | dtc_save_verbatim        | Rouge.ini | wpntarget_15=0.000000, 0.000000, 0.000000, -1, Not set
+2026-12-06 20:37:44.520 | dtc_save_verbatim        | Rouge.ini | wpntarget_16=0.000000, 0.000000, 0.000000, -1, Not set
+2026-12-06 20:37:44.520 | dtc_save_verbatim        | Rouge.ini | wpntarget_17=0.000000, 0.000000, 0.000000, -1, Not set
+2026-12-06 20:37:44.520 | dtc_save_verbatim        | Rouge.ini | wpntarget_18=0.000000, 0.000000, 0.000000, -1, Not set
+2026-12-06 20:37:44.521 | dtc_save_verbatim        | Rouge.ini | wpntarget_19=0.000000, 0.000000, 0.000000, -1, Not set
+2026-12-06 20:37:44.521 | dtc_save_verbatim        | Rouge.ini | wpntarget_20=0.000000, 0.000000, 0.000000, -1, Not set
+2026-12-06 20:37:44.521 | dtc_save_verbatim        | Rouge.ini | wpntarget_21=0.000000, 0.000000, 0.000000, -1, Not set
+2026-12-06 20:37:44.521 | dtc_save_verbatim        | Rouge.ini | wpntarget_22=0.000000, 0.000000, 0.000000, -1, Not set
+2026-12-06 20:37:44.521 | dtc_save_verbatim        | Rouge.ini | wpntarget_23=0.000000, 0.000000, 0.000000, -1, Not set
+2026-12-06 20:37:44.521 | dtc_save_verbatim        | Rouge.ini | wpntarget_24=0.000000, 0.000000, 0.000000, -1, Not set
+2026-12-06 20:37:44.521 | dtc_save_verbatim        | Rouge.ini | wpntarget_25=0.000000, 0.000000, 0.000000, -1, Not set
+2026-12-06 20:37:44.521 | dtc_save_verbatim        | Rouge.ini | wpntarget_26=0.000000, 0.000000, 0.000000, -1, Not set
+2026-12-06 20:37:44.521 | dtc_save_verbatim        | Rouge.ini | wpntarget_27=0.000000, 0.000000, 0.000000, -1, Not set
+2026-12-06 20:37:44.521 | dtc_save_verbatim        | Rouge.ini | wpntarget_28=0.000000, 0.000000, 0.000000, -1, Not set
+2026-12-06 20:37:44.522 | dtc_save_verbatim        | Rouge.ini | wpntarget_29=0.000000, 0.000000, 0.000000, -1, Not set
+2026-12-06 20:37:44.522 | dtc_save_verbatim        | Rouge.ini | wpntarget_30=0.000000, 0.000000, 0.000000, -1, Not set
+2026-12-06 20:37:44.522 | dtc_save_verbatim        | Rouge.ini | wpntarget_31=0.000000, 0.000000, 0.000000, -1, Not set
+2026-12-06 20:37:44.522 | dtc_save_verbatim        | Rouge.ini | wpntarget_32=0.000000, 0.000000, 0.000000, -1, Not set
+2026-12-06 20:37:44.522 | dtc_save_verbatim        | Rouge.ini | wpntarget_33=0.000000, 0.000000, 0.000000, -1, Not set
+2026-12-06 20:37:44.522 | dtc_save_verbatim        | Rouge.ini | wpntarget_34=0.000000, 0.000000, 0.000000, -1, Not set
+2026-12-06 20:37:44.522 | dtc_save_verbatim        | Rouge.ini | wpntarget_35=0.000000, 0.000000, 0.000000, -1, Not set
+2026-12-06 20:37:44.522 | dtc_save_verbatim        | Rouge.ini | wpntarget_36=0.000000, 0.000000, 0.000000, -1, Not set
+2026-12-06 20:37:44.522 | dtc_save_verbatim        | Rouge.ini | wpntarget_37=0.000000, 0.000000, 0.000000, -1, Not set
+2026-12-06 20:37:44.523 | dtc_save_verbatim        | Rouge.ini | wpntarget_38=0.000000, 0.000000, 0.000000, -1, Not set
+2026-12-06 20:37:44.529 | dtc_save_verbatim        | Rouge.ini | wpntarget_39=0.000000, 0.000000, 0.000000, -1, Not set
+2026-12-06 20:37:44.530 | dtc_save_verbatim        | Rouge.ini | wpntarget_40=0.000000, 0.000000, 0.000000, -1, Not set
+2026-12-06 20:37:44.530 | dtc_save_verbatim        | Rouge.ini | wpntarget_41=0.000000, 0.000000, 0.000000, -1, Not set
+2026-12-06 20:37:44.530 | dtc_save_verbatim        | Rouge.ini | wpntarget_42=0.000000, 0.000000, 0.000000, -1, Not set
+2026-12-06 20:37:44.530 | dtc_save_verbatim        | Rouge.ini | wpntarget_43=0.000000, 0.000000, 0.000000, -1, Not set
+2026-12-06 20:37:44.530 | dtc_save_verbatim        | Rouge.ini | wpntarget_44=0.000000, 0.000000, 0.000000, -1, Not set
+2026-12-06 20:37:44.530 | dtc_save_verbatim        | Rouge.ini | wpntarget_45=0.000000, 0.000000, 0.000000, -1, Not set
+2026-12-06 20:37:44.530 | dtc_save_verbatim        | Rouge.ini | wpntarget_46=0.000000, 0.000000, 0.000000, -1, Not set
+2026-12-06 20:37:44.531 | dtc_save_verbatim        | Rouge.ini | wpntarget_47=0.000000, 0.000000, 0.000000, -1, Not set
+2026-12-06 20:37:44.531 | dtc_save_verbatim        | Rouge.ini | wpntarget_48=0.000000, 0.000000, 0.000000, -1, Not set
+2026-12-06 20:37:44.531 | dtc_save_verbatim        | Rouge.ini | wpntarget_49=0.000000, 0.000000, 0.000000, -1, Not set
+2026-12-06 20:37:44.531 | dtc_save_verbatim        | Rouge.ini | wpntarget_50=0.000000, 0.000000, 0.000000, -1, Not set
+2026-12-06 20:37:44.531 | dtc_save_verbatim        | Rouge.ini | wpntarget_51=0.000000, 0.000000, 0.000000, -1, Not set
+2026-12-06 20:37:44.531 | dtc_save_verbatim        | Rouge.ini | wpntarget_52=0.000000, 0.000000, 0.000000, -1, Not set
+2026-12-06 20:37:44.531 | dtc_save_verbatim        | Rouge.ini | wpntarget_53=0.000000, 0.000000, 0.000000, -1, Not set
+2026-12-06 20:37:44.531 | dtc_save_verbatim        | Rouge.ini | wpntarget_54=0.000000, 0.000000, 0.000000, -1, Not set
+2026-12-06 20:37:44.531 | dtc_save_verbatim        | Rouge.ini | wpntarget_55=0.000000, 0.000000, 0.000000, -1, Not set
+2026-12-06 20:37:44.531 | dtc_save_verbatim        | Rouge.ini | wpntarget_56=0.000000, 0.000000, 0.000000, -1, Not set
+2026-12-06 20:37:44.531 | dtc_save_verbatim        | Rouge.ini | wpntarget_57=0.000000, 0.000000, 0.000000, -1, Not set
+2026-12-06 20:37:44.531 | dtc_save_verbatim        | Rouge.ini | wpntarget_58=0.000000, 0.000000, 0.000000, -1, Not set
+2026-12-06 20:37:44.531 | dtc_save_verbatim        | Rouge.ini | wpntarget_59=0.000000, 0.000000, 0.000000, -1, Not set
+2026-12-06 20:37:44.531 | dtc_save_verbatim        | Rouge.ini | wpntarget_60=0.000000, 0.000000, 0.000000, -1, Not set
+2026-12-06 20:37:44.532 | dtc_save_verbatim        | Rouge.ini | wpntarget_61=0.000000, 0.000000, 0.000000, -1, Not set
+2026-12-06 20:37:44.532 | dtc_save_verbatim        | Rouge.ini | wpntarget_62=0.000000, 0.000000, 0.000000, -1, Not set
+2026-12-06 20:37:44.532 | dtc_save_verbatim        | Rouge.ini | wpntarget_63=0.000000, 0.000000, 0.000000, -1, Not set
+2026-12-06 20:37:44.532 | dtc_save_verbatim        | Rouge.ini | wpntarget_64=0.000000, 0.000000, 0.000000, -1, Not set
+2026-12-06 20:37:44.532 | dtc_save_verbatim        | Rouge.ini | wpntarget_65=0.000000, 0.000000, 0.000000, -1, Not set
+2026-12-06 20:37:44.532 | dtc_save_verbatim        | Rouge.ini | wpntarget_66=0.000000, 0.000000, 0.000000, -1, Not set
+2026-12-06 20:37:44.533 | dtc_save_verbatim        | Rouge.ini | wpntarget_67=0.000000, 0.000000, 0.000000, -1, Not set
+2026-12-06 20:37:44.533 | dtc_save_verbatim        | Rouge.ini | wpntarget_68=0.000000, 0.000000, 0.000000, -1, Not set
+2026-12-06 20:37:44.534 | dtc_save_verbatim        | Rouge.ini | wpntarget_69=0.000000, 0.000000, 0.000000, -1, Not set
+2026-12-06 20:37:44.534 | dtc_save_verbatim        | Rouge.ini | wpntarget_70=0.000000, 0.000000, 0.000000, -1, Not set
+2026-12-06 20:37:44.534 | dtc_save_verbatim        | Rouge.ini | wpntarget_71=0.000000, 0.000000, 0.000000, -1, Not set
+2026-12-06 20:37:44.534 | dtc_save_verbatim        | Rouge.ini | wpntarget_72=0.000000, 0.000000, 0.000000, -1, Not set
+2026-12-06 20:37:44.534 | dtc_save_verbatim        | Rouge.ini | wpntarget_73=0.000000, 0.000000, 0.000000, -1, Not set
+2026-12-06 20:37:44.535 | dtc_save_verbatim        | Rouge.ini | wpntarget_74=0.000000, 0.000000, 0.000000, -1, Not set
+2026-12-06 20:37:44.535 | dtc_save_verbatim        | Rouge.ini | wpntarget_75=0.000000, 0.000000, 0.000000, -1, Not set
+2026-12-06 20:37:44.535 | dtc_save_verbatim        | Rouge.ini | wpntarget_76=0.000000, 0.000000, 0.000000, -1, Not set
+2026-12-06 20:37:44.535 | dtc_save_verbatim        | Rouge.ini | wpntarget_77=0.000000, 0.000000, 0.000000, -1, Not set
+2026-12-06 20:37:44.535 | dtc_save_verbatim        | Rouge.ini | wpntarget_78=0.000000, 0.000000, 0.000000, -1, Not set
+2026-12-06 20:37:44.535 | dtc_save_verbatim        | Rouge.ini | wpntarget_79=0.000000, 0.000000, 0.000000, -1, Not set
+2026-12-06 20:37:44.535 | dtc_save_verbatim        | Rouge.ini | wpntarget_80=0.000000, 0.000000, 0.000000, -1, Not set
+2026-12-06 20:37:44.535 | dtc_save_verbatim        | Rouge.ini | wpntarget_81=0.000000, 0.000000, 0.000000, -1, Not set
+2026-12-06 20:37:44.535 | dtc_save_verbatim        | Rouge.ini | wpntarget_82=0.000000, 0.000000, 0.000000, -1, Not set
+2026-12-06 20:37:44.535 | dtc_save_verbatim        | Rouge.ini | wpntarget_83=0.000000, 0.000000, 0.000000, -1, Not set
+2026-12-06 20:37:44.535 | dtc_save_verbatim        | Rouge.ini | wpntarget_84=0.000000, 0.000000, 0.000000, -1, Not set
+2026-12-06 20:37:44.536 | dtc_save_verbatim        | Rouge.ini | wpntarget_85=0.000000, 0.000000, 0.000000, -1, Not set
+2026-12-06 20:37:44.536 | dtc_save_verbatim        | Rouge.ini | wpntarget_86=0.000000, 0.000000, 0.000000, -1, Not set
+2026-12-06 20:37:44.536 | dtc_save_verbatim        | Rouge.ini | wpntarget_87=0.000000, 0.000000, 0.000000, -1, Not set
+2026-12-06 20:37:44.536 | dtc_save_verbatim        | Rouge.ini | wpntarget_88=0.000000, 0.000000, 0.000000, -1, Not set
+2026-12-06 20:37:44.536 | dtc_save_verbatim        | Rouge.ini | wpntarget_89=0.000000, 0.000000, 0.000000, -1, Not set
+2026-12-06 20:37:44.536 | dtc_save_verbatim        | Rouge.ini | wpntarget_90=0.000000, 0.000000, 0.000000, -1, Not set
+2026-12-06 20:37:44.536 | dtc_save_verbatim        | Rouge.ini | wpntarget_91=0.000000, 0.000000, 0.000000, -1, Not set
+2026-12-06 20:37:44.536 | dtc_save_verbatim        | Rouge.ini | wpntarget_92=0.000000, 0.000000, 0.000000, -1, Not set
+2026-12-06 20:37:44.536 | dtc_save_verbatim        | Rouge.ini | wpntarget_93=0.000000, 0.000000, 0.000000, -1, Not set
+2026-12-06 20:37:44.536 | dtc_save_verbatim        | Rouge.ini | wpntarget_94=0.000000, 0.000000, 0.000000, -1, Not set
+2026-12-06 20:37:44.536 | dtc_save_verbatim        | Rouge.ini | wpntarget_95=0.000000, 0.000000, 0.000000, -1, Not set
+2026-12-06 20:37:44.536 | dtc_save_verbatim        | Rouge.ini | wpntarget_96=0.000000, 0.000000, 0.000000, -1, Not set
+2026-12-06 20:37:44.537 | dtc_save_verbatim        | Rouge.ini | wpntarget_97=0.000000, 0.000000, 0.000000, -1, Not set
+2026-12-06 20:37:44.537 | dtc_save_verbatim        | Rouge.ini | wpntarget_98=0.000000, 0.000000, 0.000000, -1, Not set
+2026-12-06 20:37:44.537 | dtc_save_verbatim        | Rouge.ini | wpntarget_99=0.000000, 0.000000, 0.000000, -1, Not set
+2026-12-06 20:37:44.537 | dtc_save_verbatim        | Rouge.ini | target_0=1307072.030000, 1375951.610000, -18.000000, 1, Not set
+2026-12-06 20:37:44.537 | dtc_save_verbatim        | Rouge.ini | lineSTPT_2=1298227.131007, 3009407.406246, 0.000000
+2026-12-06 20:37:44.537 | dtc_save_verbatim        | Rouge.ini | target_9=0.000000, 0.000000, 0.000000, 0, Not set
+2026-12-06 20:37:44.538 | dtc_save_verbatim        | Rouge.ini | [Radio]
+2026-12-06 20:37:44.538 | dtc_save_verbatim        | Rouge.ini | UHF_1=225775
+2026-12-06 20:37:44.538 | dtc_save_verbatim        | Rouge.ini | UHF_2=266925
+2026-12-06 20:37:44.538 | dtc_save_verbatim        | Rouge.ini | UHF_3=231800
+2026-12-06 20:37:44.538 | dtc_save_verbatim        | Rouge.ini | UHF_4=293225
+2026-12-06 20:37:44.538 | dtc_save_verbatim        | Rouge.ini | UHF_5=326375
+2026-12-06 20:37:44.538 | dtc_save_verbatim        | Rouge.ini | UHF_6=382900
+2026-12-06 20:37:44.539 | dtc_save_verbatim        | Rouge.ini | UHF_7=293225
+2026-12-06 20:37:44.539 | dtc_save_verbatim        | Rouge.ini | UHF_8=231800
+2026-12-06 20:37:44.539 | dtc_save_verbatim        | Rouge.ini | UHF_9=266925
+2026-12-06 20:37:44.539 | dtc_save_verbatim        | Rouge.ini | UHF_10=363800
+2026-12-06 20:37:44.539 | dtc_save_verbatim        | Rouge.ini | UHF_11=240900
+2026-12-06 20:37:44.539 | dtc_save_verbatim        | Rouge.ini | UHF_12=236700
+2026-12-06 20:37:44.540 | dtc_save_verbatim        | Rouge.ini | UHF_13=275175
+2026-12-06 20:37:44.540 | dtc_save_verbatim        | Rouge.ini | UHF_14=339750
+2026-12-06 20:37:44.540 | dtc_save_verbatim        | Rouge.ini | UHF_15=245575
+2026-12-06 20:37:44.540 | dtc_save_verbatim        | Rouge.ini | UHF_16=289950
+2026-12-06 20:37:44.540 | dtc_save_verbatim        | Rouge.ini | UHF_17=339075
+2026-12-06 20:37:44.540 | dtc_save_verbatim        | Rouge.ini | UHF_18=333375
+2026-12-06 20:37:44.540 | dtc_save_verbatim        | Rouge.ini | UHF_19=339675
+2026-12-06 20:37:44.540 | dtc_save_verbatim        | Rouge.ini | UHF_20=280500
+2026-12-06 20:37:44.540 | dtc_save_verbatim        | Rouge.ini | UHF_COMMENT_1=(open)
+2026-12-06 20:37:44.541 | dtc_save_verbatim        | Rouge.ini | UHF_COMMENT_2=DEP Ground
+2026-12-06 20:37:44.541 | dtc_save_verbatim        | Rouge.ini | UHF_COMMENT_3=DEP Tower
+2026-12-06 20:37:44.541 | dtc_save_verbatim        | Rouge.ini | UHF_COMMENT_4=DEP Approach
+2026-12-06 20:37:44.542 | dtc_save_verbatim        | Rouge.ini | UHF_COMMENT_5=(open)
+2026-12-06 20:37:44.542 | dtc_save_verbatim        | Rouge.ini | UHF_COMMENT_6=Tactical
+2026-12-06 20:37:44.542 | dtc_save_verbatim        | Rouge.ini | UHF_COMMENT_7=ARR Approach
+2026-12-06 20:37:44.542 | dtc_save_verbatim        | Rouge.ini | UHF_COMMENT_8=ARR Tower
+2026-12-06 20:37:44.542 | dtc_save_verbatim        | Rouge.ini | UHF_COMMENT_9=ARR Ground
+2026-12-06 20:37:44.542 | dtc_save_verbatim        | Rouge.ini | UHF_COMMENT_10=ALT Approach
+2026-12-06 20:37:44.542 | dtc_save_verbatim        | Rouge.ini | UHF_COMMENT_11=ALT Tower
+2026-12-06 20:37:44.542 | dtc_save_verbatim        | Rouge.ini | UHF_COMMENT_12=ALT Ground
+2026-12-06 20:37:44.543 | dtc_save_verbatim        | Rouge.ini | UHF_COMMENT_13=(open)
+2026-12-06 20:37:44.543 | dtc_save_verbatim        | Rouge.ini | UHF_COMMENT_14=Advisory
+2026-12-06 20:37:44.545 | dtc_save_verbatim        | Rouge.ini | UHF_COMMENT_15=Intra Flight 1
+2026-12-06 20:37:44.546 | dtc_save_verbatim        | Rouge.ini | UHF_COMMENT_16=(open)
+2026-12-06 20:37:44.546 | dtc_save_verbatim        | Rouge.ini | UHF_COMMENT_17=(open)
+2026-12-06 20:37:44.546 | dtc_save_verbatim        | Rouge.ini | UHF_COMMENT_18=(open)
+2026-12-06 20:37:44.546 | dtc_save_verbatim        | Rouge.ini | UHF_COMMENT_19=(open)
+2026-12-06 20:37:44.546 | dtc_save_verbatim        | Rouge.ini | UHF_COMMENT_20=(open)
+2026-12-06 20:37:44.547 | dtc_save_verbatim        | Rouge.ini | VHF_1=131050
+2026-12-06 20:37:44.547 | dtc_save_verbatim        | Rouge.ini | VHF_2=128450
+2026-12-06 20:37:44.547 | dtc_save_verbatim        | Rouge.ini | VHF_3=118200
+2026-12-06 20:37:44.547 | dtc_save_verbatim        | Rouge.ini | VHF_4=135300
+2026-12-06 20:37:44.547 | dtc_save_verbatim        | Rouge.ini | VHF_5=135400
+2026-12-06 20:37:44.547 | dtc_save_verbatim        | Rouge.ini | VHF_6=135500
+2026-12-06 20:37:44.547 | dtc_save_verbatim        | Rouge.ini | VHF_7=128450
+2026-12-06 20:37:44.547 | dtc_save_verbatim        | Rouge.ini | VHF_8=118200
+2026-12-06 20:37:44.547 | dtc_save_verbatim        | Rouge.ini | VHF_9=137200
+2026-12-06 20:37:44.547 | dtc_save_verbatim        | Rouge.ini | VHF_10=126350
+2026-12-06 20:37:44.547 | dtc_save_verbatim        | Rouge.ini | VHF_11=118050
+2026-12-06 20:37:44.547 | dtc_save_verbatim        | Rouge.ini | VHF_12=136100
+2026-12-06 20:37:44.547 | dtc_save_verbatim        | Rouge.ini | VHF_13=121500
+2026-12-06 20:37:44.548 | dtc_save_verbatim        | Rouge.ini | VHF_14=119500
+2026-12-06 20:37:44.548 | dtc_save_verbatim        | Rouge.ini | VHF_15=136950
+2026-12-06 20:37:44.548 | dtc_save_verbatim        | Rouge.ini | VHF_16=142650
+2026-12-06 20:37:44.548 | dtc_save_verbatim        | Rouge.ini | VHF_17=139775
+2026-12-06 20:37:44.548 | dtc_save_verbatim        | Rouge.ini | VHF_18=143525
+2026-12-06 20:37:44.549 | dtc_save_verbatim        | Rouge.ini | VHF_19=141775
+2026-12-06 20:37:44.549 | dtc_save_verbatim        | Rouge.ini | VHF_20=131100
+2026-12-06 20:37:44.549 | dtc_save_verbatim        | Rouge.ini | VHF_COMMENT_1=(open)
+2026-12-06 20:37:44.549 | dtc_save_verbatim        | Rouge.ini | VHF_COMMENT_2=DEP ATIS
+2026-12-06 20:37:44.549 | dtc_save_verbatim        | Rouge.ini | VHF_COMMENT_3=DEP Tower
+2026-12-06 20:37:44.549 | dtc_save_verbatim        | Rouge.ini | VHF_COMMENT_4=(open)
+2026-12-06 20:37:44.550 | dtc_save_verbatim        | Rouge.ini | VHF_COMMENT_5=(open)
+2026-12-06 20:37:44.550 | dtc_save_verbatim        | Rouge.ini | VHF_COMMENT_6=(open)
+2026-12-06 20:37:44.550 | dtc_save_verbatim        | Rouge.ini | VHF_COMMENT_7=ARR ATIS
+2026-12-06 20:37:44.550 | dtc_save_verbatim        | Rouge.ini | VHF_COMMENT_8=ARR Tower
+2026-12-06 20:37:44.550 | dtc_save_verbatim        | Rouge.ini | VHF_COMMENT_9=(open)
+2026-12-06 20:37:44.550 | dtc_save_verbatim        | Rouge.ini | VHF_COMMENT_10=ALT ATIS
+2026-12-06 20:37:44.550 | dtc_save_verbatim        | Rouge.ini | VHF_COMMENT_11=ALT Tower
+2026-12-06 20:37:44.550 | dtc_save_verbatim        | Rouge.ini | VHF_COMMENT_12=(open)
+2026-12-06 20:37:44.550 | dtc_save_verbatim        | Rouge.ini | VHF_COMMENT_13=(open)
+2026-12-06 20:37:44.551 | dtc_save_verbatim        | Rouge.ini | VHF_COMMENT_14=UNICOM
+2026-12-06 20:37:44.551 | dtc_save_verbatim        | Rouge.ini | VHF_COMMENT_15=Flight-1
+2026-12-06 20:37:44.551 | dtc_save_verbatim        | Rouge.ini | VHF_COMMENT_16=(open)
+2026-12-06 20:37:44.551 | dtc_save_verbatim        | Rouge.ini | VHF_COMMENT_17=(open)
+2026-12-06 20:37:44.551 | dtc_save_verbatim        | Rouge.ini | VHF_COMMENT_18=(open)
+2026-12-06 20:37:44.551 | dtc_save_verbatim        | Rouge.ini | VHF_COMMENT_19=(open)
+2026-12-06 20:37:44.551 | dtc_save_verbatim        | Rouge.ini | VHF_COMMENT_20=(open)
+2026-12-06 20:37:44.551 | dtc_save_verbatim        | Rouge.ini | ILS_1=11190
+2026-12-06 20:37:44.551 | dtc_save_verbatim        | Rouge.ini | ILS_COMMENT_1=ILS_1
+2026-12-06 20:37:44.552 | dtc_save_verbatim        | Rouge.ini | ILS_2=10890
+2026-12-06 20:37:44.552 | dtc_save_verbatim        | Rouge.ini | ILS_COMMENT_2=ILS_2
+2026-12-06 20:37:44.552 | dtc_save_verbatim        | Rouge.ini | ILS_3=10910
+2026-12-06 20:37:44.552 | dtc_save_verbatim        | Rouge.ini | ILS_COMMENT_3=ILS_3
+2026-12-06 20:37:44.552 | dtc_save_verbatim        | Rouge.ini | ILS_4=10930
+2026-12-06 20:37:44.554 | dtc_save_verbatim        | Rouge.ini | ILS_COMMENT_4=ILS_4
+2026-12-06 20:37:44.554 | dtc_save_verbatim        | Rouge.ini | [COMMS]
+2026-12-06 20:37:44.554 | dtc_save_verbatim        | Rouge.ini | Comm1=2
+2026-12-06 20:37:44.554 | dtc_save_verbatim        | Rouge.ini | Comm1_Comment=(open)
+2026-12-06 20:37:44.555 | dtc_save_verbatim        | Rouge.ini | Comm2=15
+2026-12-06 20:37:44.555 | dtc_save_verbatim        | Rouge.ini | Comm2_Comment=(open)
+2026-12-06 20:37:44.555 | dtc_save_verbatim        | Rouge.ini | TACAN Channel=12
+2026-12-06 20:37:44.555 | dtc_save_verbatim        | Rouge.ini | TACAN Band=1
+2026-12-06 20:37:44.555 | dtc_save_verbatim        | Rouge.ini | TACAN Domain=1
+2026-12-06 20:37:44.555 | dtc_save_verbatim        | Rouge.ini | ILS Frequency=10900
+2026-12-06 20:37:44.555 | dtc_save_verbatim        | Rouge.ini | ILS CRS=360
+2026-12-06 20:37:44.555 | dtc_save_verbatim        | Rouge.ini | [MAP_POP]
+2026-12-06 20:37:44.555 | dtc_save_verbatim        | Rouge.ini | MapOpt_0=1
+2026-12-06 20:37:44.556 | dtc_save_verbatim        | Rouge.ini | MapOpt_1=0
+2026-12-06 20:37:44.556 | dtc_save_verbatim        | Rouge.ini | MapOpt_2=1
+2026-12-06 20:37:44.556 | dtc_save_verbatim        | Rouge.ini | MapOpt_3=0
+2026-12-06 20:37:44.556 | dtc_save_verbatim        | Rouge.ini | MapOpt_4=0
+2026-12-06 20:37:44.556 | dtc_save_verbatim        | Rouge.ini | MapOpt_5=0
+2026-12-06 20:37:44.556 | dtc_save_verbatim        | Rouge.ini | MapOpt_6=0
+2026-12-06 20:37:44.557 | dtc_save_verbatim        | Rouge.ini | MapOpt_7=0
+2026-12-06 20:37:44.557 | dtc_save_verbatim        | Rouge.ini | MapOpt_8=0
+2026-12-06 20:37:44.557 | dtc_save_verbatim        | Rouge.ini | MapOpt_9=0
+2026-12-06 20:37:44.558 | dtc_save_verbatim        | Rouge.ini | MapOpt_10=0
+2026-12-06 20:37:44.558 | dtc_save_verbatim        | Rouge.ini | MapOpt_11=0
+2026-12-06 20:37:44.558 | dtc_save_verbatim        | Rouge.ini | MapOpt_12=0
+2026-12-06 20:37:44.558 | dtc_save_verbatim        | Rouge.ini | MapOpt_13=0
+2026-12-06 20:37:44.558 | dtc_save_verbatim        | Rouge.ini | MapOpt_14=0
+2026-12-06 20:37:44.558 | dtc_save_verbatim        | Rouge.ini | MapOpt_15=0
+2026-12-06 20:37:44.558 | dtc_save_verbatim        | Rouge.ini | MapOpt_16=1
+2026-12-06 20:37:44.559 | dtc_save_verbatim        | Rouge.ini | MapOpt_17=0
+2026-12-06 20:37:44.559 | dtc_save_verbatim        | Rouge.ini | MapOpt_18=1
+2026-12-06 20:37:44.559 | dtc_save_verbatim        | Rouge.ini | MapOpt_19=0
+2026-12-06 20:37:44.559 | dtc_save_verbatim        | Rouge.ini | MapOpt_20=1
+2026-12-06 20:37:44.559 | dtc_save_verbatim        | Rouge.ini | MapOpt_21=0
+2026-12-06 20:37:44.559 | dtc_save_verbatim        | Rouge.ini | MapOpt_22=1
+2026-12-06 20:37:44.559 | dtc_save_verbatim        | Rouge.ini | MapOpt_23=1
+2026-12-06 20:37:44.559 | dtc_save_verbatim        | Rouge.ini | MapOpt_24=1
+2026-12-06 20:37:44.560 | dtc_save_verbatim        | Rouge.ini | MapOpt_25=1
+2026-12-06 20:37:44.560 | dtc_save_verbatim        | Rouge.ini | MapOpt_26=1
+2026-12-06 20:37:44.560 | dtc_save_verbatim        | Rouge.ini | MapOpt_27=1
+2026-12-06 20:37:44.560 | dtc_save_verbatim        | Rouge.ini | MapOpt_28=1
+2026-12-06 20:37:44.560 | dtc_save_verbatim        | Rouge.ini | MapOpt_29=1
+2026-12-06 20:37:44.560 | dtc_save_verbatim        | Rouge.ini | MapOpt_30=0
+2026-12-06 20:37:44.560 | dtc_save_verbatim        | Rouge.ini | MapOpt_31=1
+2026-12-06 20:37:44.560 | dtc_save_verbatim        | Rouge.ini | MapOpt_32=0
+2026-12-06 20:37:44.560 | dtc_save_verbatim        | Rouge.ini | MapOpt_33=0
+2026-12-06 20:37:44.561 | dtc_save_verbatim        | Rouge.ini | [NAV OFFSETS]
+2026-12-06 20:37:44.561 | dtc_save_verbatim        | Rouge.ini | Modesel=vrp
+2026-12-06 20:37:44.561 | dtc_save_verbatim        | Rouge.ini | VIP=0,0,0,0
+2026-12-06 20:37:44.561 | dtc_save_verbatim        | Rouge.ini | VIPPUP=0,0,0,0
+2026-12-06 20:37:44.561 | dtc_save_verbatim        | Rouge.ini | VRP=0,0,0,0
+2026-12-06 20:37:44.561 | dtc_save_verbatim        | Rouge.ini | VRPPUP=0,0,0,0
+2026-12-06 20:37:44.561 | dtc_save_verbatim        | Rouge.ini | OA1-62=70.0,4,0
+2026-12-06 20:37:44.561 | dtc_save_verbatim        | Rouge.ini | OA2-62=19.3,11,0
+2026-12-06 20:37:44.562 | dtc_save_verbatim        | Rouge.ini | OA1-99=182.0,8,6563
+2026-12-06 20:37:44.562 | dtc_save_verbatim        | Rouge.ini | OA2-99=182.0,3,500
+2026-12-06 20:37:44.563 | dtc_save_verbatim        | Rouge.ini | OA1-3=0,0,0
+2026-12-06 20:37:44.563 | dtc_save_verbatim        | Rouge.ini | OA2-3=0,0,0
+2026-12-06 20:37:44.563 | dtc_save_verbatim        | Rouge.ini | OA1-4=0,0,0
+2026-12-06 20:37:44.563 | dtc_save_verbatim        | Rouge.ini | OA2-4=0,0,0
+2026-12-06 20:37:44.563 | dtc_save_verbatim        | Rouge.ini | [ICP]
+2026-12-06 20:37:44.563 | dtc_save_verbatim        | Rouge.ini | MasterMode=0
+2026-12-06 20:37:44.573 | dtc_save_verbatim        | Rouge.ini | Alow AGL=3000.000000
+2026-12-06 20:37:44.573 | dtc_save_verbatim        | Rouge.ini | Alow MSL=23000
+2026-12-06 20:37:44.574 | dtc_save_verbatim        | Rouge.ini | Alow TFAdv=400
+2026-12-06 20:37:44.574 | dtc_save_verbatim        | Rouge.ini | Manual Wingspan=35.000000
+2026-12-06 20:37:44.574 | dtc_save_verbatim        | Rouge.ini | Bingo_Fuel=6200.000000
+2026-12-06 20:37:44.574 | dtc_save_verbatim        | Rouge.ini | [Laser]
+2026-12-06 20:37:44.574 | dtc_save_verbatim        | Rouge.ini | LaserST=40
+2026-12-06 20:37:44.574 | dtc_save_verbatim        | Rouge.ini | LaserTGP=1688
+2026-12-06 20:37:44.574 | dtc_save_verbatim        | Rouge.ini | LaserLST=1688
+2026-12-06 20:37:44.574 | dtc_save_verbatim        | Rouge.ini | [FCC_AIM]
+2026-12-06 20:37:44.575 | dtc_save_verbatim        | Rouge.ini | AIM-9_Spot/Scan=0
+2026-12-06 20:37:44.575 | dtc_save_verbatim        | Rouge.ini | AIM-9_TD/BP=0
+2026-12-06 20:37:44.575 | dtc_save_verbatim        | Rouge.ini | AIM120_TargetSize=1
+2026-12-06 20:37:44.575 | dtc_save_verbatim        | Rouge.ini | [FCC_AGM]
+2026-12-06 20:37:44.575 | dtc_save_verbatim        | Rouge.ini | Maverick_AutoPwr=1
+2026-12-06 20:37:44.575 | dtc_save_verbatim        | Rouge.ini | Maverick_AutoPwrDir=1
+2026-12-06 20:37:44.575 | dtc_save_verbatim        | Rouge.ini | Maverick_AutoPwrWpt=5
+2026-12-06 20:37:44.575 | dtc_save_verbatim        | Rouge.ini | [FCC_AGB]
+2026-12-06 20:37:44.575 | dtc_save_verbatim        | Rouge.ini | Profile1_Submode=8
+2026-12-06 20:37:44.575 | dtc_save_verbatim        | Rouge.ini | Profile1_Fuze=1
+2026-12-06 20:37:44.576 | dtc_save_verbatim        | Rouge.ini | Profile1_SGL/PAIR=0
+2026-12-06 20:37:44.576 | dtc_save_verbatim        | Rouge.ini | Profile1_Release_Spacing=250
+2026-12-06 20:37:44.576 | dtc_save_verbatim        | Rouge.ini | Profile1_Release_Pulse=0
+2026-12-06 20:37:44.576 | dtc_save_verbatim        | Rouge.ini | Profile1_Release_Angle=45
+2026-12-06 20:37:44.576 | dtc_save_verbatim        | Rouge.ini | Profile1_C1_AD1=50.000000
+2026-12-06 20:37:44.576 | dtc_save_verbatim        | Rouge.ini | Profile1_C1_AD2=100.000000
+2026-12-06 20:37:44.576 | dtc_save_verbatim        | Rouge.ini | Profile1_C2_AD=100.000000
+2026-12-06 20:37:44.576 | dtc_save_verbatim        | Rouge.ini | Profile1_C2_BA=1500
+2026-12-06 20:37:44.576 | dtc_save_verbatim        | Rouge.ini | Profile2_Submode=7
+2026-12-06 20:37:44.576 | dtc_save_verbatim        | Rouge.ini | Profile2_Fuze=1
+2026-12-06 20:37:44.576 | dtc_save_verbatim        | Rouge.ini | Profile2_SGL/PAIR=0
+2026-12-06 20:37:44.576 | dtc_save_verbatim        | Rouge.ini | Profile2_Release_Spacing=175
+2026-12-06 20:37:44.577 | dtc_save_verbatim        | Rouge.ini | Profile2_Release_Pulse=-1
+2026-12-06 20:37:44.577 | dtc_save_verbatim        | Rouge.ini | Profile2_Release_Angle=45
+2026-12-06 20:37:44.577 | dtc_save_verbatim        | Rouge.ini | Profile2_C1_AD1=400.000000
+2026-12-06 20:37:44.577 | dtc_save_verbatim        | Rouge.ini | Profile2_C1_AD2=600.000000
+2026-12-06 20:37:44.577 | dtc_save_verbatim        | Rouge.ini | Profile2_C2_AD=150.000000
+2026-12-06 20:37:44.578 | dtc_save_verbatim        | Rouge.ini | Profile2_C2_BA=500
+2026-12-06 20:37:44.578 | dtc_save_verbatim        | Rouge.ini | [LINK16]
+2026-12-06 20:37:44.578 | dtc_save_verbatim        | Rouge.ini | FILE_A_VOICE_GROUP_A_CHANNEL=000
+2026-12-06 20:37:44.578 | dtc_save_verbatim        | Rouge.ini | FILE_A_VOICE_GROUP_B_CHANNEL=000
+2026-12-06 20:37:44.578 | dtc_save_verbatim        | Rouge.ini | FILE_A_MISSION_CHANNEL=002
+2026-12-06 20:37:44.578 | dtc_save_verbatim        | Rouge.ini | FILE_A_FIGHTER_CHANNEL=026
+2026-12-06 20:37:44.578 | dtc_save_verbatim        | Rouge.ini | FILE_A_SPECIAL_CHANNEL=-01
+2026-12-06 20:37:44.579 | dtc_save_verbatim        | Rouge.ini | FILE_A_CALLSIGN=SK
+2026-12-06 20:37:44.579 | dtc_save_verbatim        | Rouge.ini | FILE_A_CALLSIGN_NUMBER=41
+2026-12-06 20:37:44.579 | dtc_save_verbatim        | Rouge.ini | FILE_A_FLIGHT_LEAD=1
+2026-12-06 20:37:44.579 | dtc_save_verbatim        | Rouge.ini | FILE_A_EXT_TIME_REFERENCE=0
+2026-12-06 20:37:44.579 | dtc_save_verbatim        | Rouge.ini | FILE_A_TACAN_CHANNEL=00
+2026-12-06 20:37:44.579 | dtc_save_verbatim        | Rouge.ini | FILE_A_TACAN_BAND=X
+2026-12-06 20:37:44.579 | dtc_save_verbatim        | Rouge.ini | FILE_A_FLIGHT_1_STN=23021
+2026-12-06 20:37:44.579 | dtc_save_verbatim        | Rouge.ini | FILE_A_FLIGHT_2_STN=00000
+2026-12-06 20:37:44.579 | dtc_save_verbatim        | Rouge.ini | FILE_A_FLIGHT_3_STN=00000
+2026-12-06 20:37:44.580 | dtc_save_verbatim        | Rouge.ini | FILE_A_FLIGHT_4_STN=00000
+2026-12-06 20:37:44.580 | dtc_save_verbatim        | Rouge.ini | FILE_A_TEAM_1_STN=00000
+2026-12-06 20:37:44.580 | dtc_save_verbatim        | Rouge.ini | FILE_A_TEAM_2_STN=00000
+2026-12-06 20:37:44.580 | dtc_save_verbatim        | Rouge.ini | FILE_A_TEAM_3_STN=00000
+2026-12-06 20:37:44.580 | dtc_save_verbatim        | Rouge.ini | FILE_A_TEAM_4_STN=00000
+2026-12-06 20:37:44.580 | dtc_save_verbatim        | Rouge.ini | FILE_A_DONOR_1_STN=00000
+2026-12-06 20:37:44.580 | dtc_save_verbatim        | Rouge.ini | FILE_A_DONOR_2_STN=00000
+2026-12-06 20:37:44.581 | dtc_save_verbatim        | Rouge.ini | FILE_A_DONOR_3_STN=00000
+2026-12-06 20:37:44.581 | dtc_save_verbatim        | Rouge.ini | FILE_A_DONOR_4_STN=00000
+2026-12-06 20:37:44.581 | dtc_save_verbatim        | Rouge.ini | FILE_A_DONOR_5_STN=00000
+2026-12-06 20:37:44.581 | dtc_save_verbatim        | Rouge.ini | FILE_A_DONOR_6_STN=00000
+2026-12-06 20:37:44.581 | dtc_save_verbatim        | Rouge.ini | FILE_A_DONOR_7_STN=00000
+2026-12-06 20:37:44.581 | dtc_save_verbatim        | Rouge.ini | FILE_A_DONOR_8_STN=00000
+2026-12-06 20:37:44.581 | dtc_save_verbatim        | Rouge.ini | FILE_B_VOICE_GROUP_A_CHANNEL=000
+2026-12-06 20:37:44.581 | dtc_save_verbatim        | Rouge.ini | FILE_B_VOICE_GROUP_B_CHANNEL=000
+2026-12-06 20:37:44.581 | dtc_save_verbatim        | Rouge.ini | FILE_B_MISSION_CHANNEL=000
+2026-12-06 20:37:44.581 | dtc_save_verbatim        | Rouge.ini | FILE_B_FIGHTER_CHANNEL=000
+2026-12-06 20:37:44.581 | dtc_save_verbatim        | Rouge.ini | FILE_B_SPECIAL_CHANNEL=000
+2026-12-06 20:37:44.582 | dtc_save_verbatim        | Rouge.ini | FILE_B_CALLSIGN=
+2026-12-06 20:37:44.582 | dtc_save_verbatim        | Rouge.ini | FILE_B_CALLSIGN_NUMBER=00
+2026-12-06 20:37:44.582 | dtc_save_verbatim        | Rouge.ini | FILE_B_FLIGHT_LEAD=0
+2026-12-06 20:37:44.582 | dtc_save_verbatim        | Rouge.ini | FILE_B_EXT_TIME_REFERENCE=0
+2026-12-06 20:37:44.582 | dtc_save_verbatim        | Rouge.ini | FILE_B_TACAN_CHANNEL=00
+2026-12-06 20:37:44.582 | dtc_save_verbatim        | Rouge.ini | FILE_B_TACAN_BAND=X
+2026-12-06 20:37:44.582 | dtc_save_verbatim        | Rouge.ini | FILE_B_FLIGHT_1_STN=00000
+2026-12-06 20:37:44.582 | dtc_save_verbatim        | Rouge.ini | FILE_B_FLIGHT_2_STN=00000
+2026-12-06 20:37:44.582 | dtc_save_verbatim        | Rouge.ini | FILE_B_FLIGHT_3_STN=00000
+2026-12-06 20:37:44.582 | dtc_save_verbatim        | Rouge.ini | FILE_B_FLIGHT_4_STN=00000
+2026-12-06 20:37:44.582 | dtc_save_verbatim        | Rouge.ini | FILE_B_TEAM_1_STN=00000
+2026-12-06 20:37:44.582 | dtc_save_verbatim        | Rouge.ini | FILE_B_TEAM_2_STN=00000
+2026-12-06 20:37:44.582 | dtc_save_verbatim        | Rouge.ini | FILE_B_TEAM_3_STN=00000
+2026-12-06 20:37:44.583 | dtc_save_verbatim        | Rouge.ini | FILE_B_TEAM_4_STN=00000
+2026-12-06 20:37:44.583 | dtc_save_verbatim        | Rouge.ini | FILE_B_DONOR_1_STN=00000
+2026-12-06 20:37:44.585 | dtc_save_verbatim        | Rouge.ini | FILE_B_DONOR_2_STN=00000
+2026-12-06 20:37:44.585 | dtc_save_verbatim        | Rouge.ini | FILE_B_DONOR_3_STN=00000
+2026-12-06 20:37:44.585 | dtc_save_verbatim        | Rouge.ini | FILE_B_DONOR_4_STN=00000
+2026-12-06 20:37:44.586 | dtc_save_verbatim        | Rouge.ini | FILE_B_DONOR_5_STN=00000
+2026-12-06 20:37:44.586 | dtc_save_verbatim        | Rouge.ini | FILE_B_DONOR_6_STN=00000
+2026-12-06 20:37:44.586 | dtc_save_verbatim        | Rouge.ini | FILE_B_DONOR_7_STN=00000
+2026-12-06 20:37:44.586 | dtc_save_verbatim        | Rouge.ini | FILE_B_DONOR_8_STN=00000
+2026-12-06 20:37:44.587 | dtc_save_verbatim        | Rouge.ini | [Hud]
+2026-12-06 20:37:44.587 | dtc_save_verbatim        | Rouge.ini | Scales=1
+2026-12-06 20:37:44.587 | dtc_save_verbatim        | Rouge.ini | Brightness=1
+2026-12-06 20:37:44.587 | dtc_save_verbatim        | Rouge.ini | FPM=0
+2026-12-06 20:37:44.587 | dtc_save_verbatim        | Rouge.ini | Velocity=0
+2026-12-06 20:37:44.587 | dtc_save_verbatim        | Rouge.ini | Alt=1
+2026-12-06 20:37:44.587 | dtc_save_verbatim        | Rouge.ini | SymWheelPos=1000
+2026-12-06 20:37:44.587 | dtc_save_verbatim        | Rouge.ini | fin
+2026-12-06 20:37:44.588 | dtc_mfd                  | event=save path=Rouge.ini mtime=2026-12-06 20:37:44 mfd_avant=45/96 mfd_apres=45/96
+2026-12-06 20:37:44.777 | dtc_save_verbatim        | temps_monté_F15.ini | debut 185 lignes
+2026-12-06 20:37:44.778 | dtc_save_verbatim        | temps_monté_F15.ini | [MISSION]
+2026-12-06 20:37:44.778 | dtc_save_verbatim        | temps_monté_F15.ini | title=temps_mont�_F15
+2026-12-06 20:37:44.778 | dtc_save_verbatim        | temps_monté_F15.ini | [STPT]
+2026-12-06 20:37:44.778 | dtc_save_verbatim        | temps_monté_F15.ini | target_0=1307072.030000, 1375951.610000, -18.000000, 1, Not set
+2026-12-06 20:37:44.778 | dtc_save_verbatim        | temps_monté_F15.ini | target_1=1464511.070000, 1284112.170000, -157.549727, 0, Not set
+2026-12-06 20:37:44.778 | dtc_save_verbatim        | temps_monté_F15.ini | target_2=1963068.030000, 979074.030000, -0.000000, 0, Not set
+2026-12-06 20:37:44.778 | dtc_save_verbatim        | temps_monté_F15.ini | target_3=2045067.530000, 979074.030000, -0.000000, 0, Not set
+2026-12-06 20:37:44.778 | dtc_save_verbatim        | temps_monté_F15.ini | target_4=1467791.050000, 1290672.130000, -369.636126, 0, Not set
+2026-12-06 20:37:44.779 | dtc_save_verbatim        | temps_monté_F15.ini | target_5=1307072.030000, 1375951.610000, -18.000000, 7, Not set
+2026-12-06 20:37:44.779 | dtc_save_verbatim        | temps_monté_F15.ini | target_6=1336591.850000, 1474351.010000, -48.000000, 7, Not set
+2026-12-06 20:37:44.779 | dtc_save_verbatim        | temps_monté_F15.ini | target_7=0.000000, 0.000000, 0.000000, 0, Not set
+2026-12-06 20:37:44.779 | dtc_save_verbatim        | temps_monté_F15.ini | target_8=0.000000, 0.000000, 0.000000, 0, Not set
+2026-12-06 20:37:44.779 | dtc_save_verbatim        | temps_monté_F15.ini | target_9=0.000000, 0.000000, 0.000000, 0, Not set
+2026-12-06 20:37:44.779 | dtc_save_verbatim        | temps_monté_F15.ini | target_10=0.000000, 0.000000, 0.000000, 0, Not set
+2026-12-06 20:37:44.779 | dtc_save_verbatim        | temps_monté_F15.ini | target_11=0.000000, 0.000000, 0.000000, 0, Not set
+2026-12-06 20:37:44.779 | dtc_save_verbatim        | temps_monté_F15.ini | target_12=0.000000, 0.000000, 0.000000, 0, Not set
+2026-12-06 20:37:44.780 | dtc_save_verbatim        | temps_monté_F15.ini | target_13=0.000000, 0.000000, 0.000000, 0, Not set
+2026-12-06 20:37:44.780 | dtc_save_verbatim        | temps_monté_F15.ini | target_14=0.000000, 0.000000, 0.000000, 0, Not set
+2026-12-06 20:37:44.780 | dtc_save_verbatim        | temps_monté_F15.ini | target_15=0.000000, 0.000000, 0.000000, 0, Not set
+2026-12-06 20:37:44.780 | dtc_save_verbatim        | temps_monté_F15.ini | target_16=0.000000, 0.000000, 0.000000, 0, Not set
+2026-12-06 20:37:44.780 | dtc_save_verbatim        | temps_monté_F15.ini | target_17=0.000000, 0.000000, 0.000000, 0, Not set
+2026-12-06 20:37:44.780 | dtc_save_verbatim        | temps_monté_F15.ini | target_18=0.000000, 0.000000, 0.000000, 0, Not set
+2026-12-06 20:37:44.780 | dtc_save_verbatim        | temps_monté_F15.ini | target_19=0.000000, 0.000000, 0.000000, 0, Not set
+2026-12-06 20:37:44.780 | dtc_save_verbatim        | temps_monté_F15.ini | target_20=0.000000, 0.000000, 0.000000, 0, Not set
+2026-12-06 20:37:44.780 | dtc_save_verbatim        | temps_monté_F15.ini | target_21=0.000000, 0.000000, 0.000000, 0, Not set
+2026-12-06 20:37:44.781 | dtc_save_verbatim        | temps_monté_F15.ini | target_22=0.000000, 0.000000, 0.000000, 0, Not set
+2026-12-06 20:37:44.781 | dtc_save_verbatim        | temps_monté_F15.ini | target_23=0.000000, 0.000000, 0.000000, 0, Not set
+2026-12-06 20:37:44.781 | dtc_save_verbatim        | temps_monté_F15.ini | target_80=0.000000, 0.000000, 0.000000, -1, Not set
+2026-12-06 20:37:44.781 | dtc_save_verbatim        | temps_monté_F15.ini | target_81=0.000000, 0.000000, 0.000000, -1, Not set
+2026-12-06 20:37:44.781 | dtc_save_verbatim        | temps_monté_F15.ini | target_82=0.000000, 0.000000, 0.000000, -1, Not set
+2026-12-06 20:37:44.781 | dtc_save_verbatim        | temps_monté_F15.ini | target_83=0.000000, 0.000000, 0.000000, -1, Not set
+2026-12-06 20:37:44.781 | dtc_save_verbatim        | temps_monté_F15.ini | target_84=0.000000, 0.000000, 0.000000, -1, Not set
+2026-12-06 20:37:44.781 | dtc_save_verbatim        | temps_monté_F15.ini | target_85=0.000000, 0.000000, 0.000000, -1, Not set
+2026-12-06 20:37:44.781 | dtc_save_verbatim        | temps_monté_F15.ini | target_86=0.000000, 0.000000, 0.000000, -1, Not set
+2026-12-06 20:37:44.781 | dtc_save_verbatim        | temps_monté_F15.ini | target_87=0.000000, 0.000000, 0.000000, -1, Not set
+2026-12-06 20:37:44.781 | dtc_save_verbatim        | temps_monté_F15.ini | target_88=0.000000, 0.000000, 0.000000, -1, Not set
+2026-12-06 20:37:44.781 | dtc_save_verbatim        | temps_monté_F15.ini | target_89=0.000000, 0.000000, 0.000000, -1, Not set
+2026-12-06 20:37:44.781 | dtc_save_verbatim        | temps_monté_F15.ini | target_90=0.000000, 0.000000, 0.000000, -1, Not set
+2026-12-06 20:37:44.782 | dtc_save_verbatim        | temps_monté_F15.ini | target_91=0.000000, 0.000000, 0.000000, -1, Not set
+2026-12-06 20:37:44.782 | dtc_save_verbatim        | temps_monté_F15.ini | target_92=0.000000, 0.000000, 0.000000, -1, Not set
+2026-12-06 20:37:44.782 | dtc_save_verbatim        | temps_monté_F15.ini | target_93=0.000000, 0.000000, 0.000000, -1, Not set
+2026-12-06 20:37:44.782 | dtc_save_verbatim        | temps_monté_F15.ini | target_94=0.000000, 0.000000, 0.000000, -1, Not set
+2026-12-06 20:37:44.782 | dtc_save_verbatim        | temps_monté_F15.ini | target_95=0.000000, 0.000000, 0.000000, -1, Not set
+2026-12-06 20:37:44.782 | dtc_save_verbatim        | temps_monté_F15.ini | target_96=0.000000, 0.000000, 0.000000, -1, Not set
+2026-12-06 20:37:44.782 | dtc_save_verbatim        | temps_monté_F15.ini | target_97=0.000000, 0.000000, 0.000000, -1, Not set
+2026-12-06 20:37:44.782 | dtc_save_verbatim        | temps_monté_F15.ini | target_98=0.000000, 0.000000, 0.000000, -1, Not set
+2026-12-06 20:37:44.782 | dtc_save_verbatim        | temps_monté_F15.ini | ppt_0=0.000000, 0.000000, 0.000000, 0.000000, 
+2026-12-06 20:37:44.783 | dtc_save_verbatim        | temps_monté_F15.ini | ppt_1=0.000000, 0.000000, 0.000000, 0.000000, 
+2026-12-06 20:37:44.783 | dtc_save_verbatim        | temps_monté_F15.ini | ppt_2=0.000000, 0.000000, 0.000000, 0.000000, 
+2026-12-06 20:37:44.783 | dtc_save_verbatim        | temps_monté_F15.ini | ppt_3=0.000000, 0.000000, 0.000000, 0.000000, 
+2026-12-06 20:37:44.783 | dtc_save_verbatim        | temps_monté_F15.ini | ppt_4=0.000000, 0.000000, 0.000000, 0.000000, 
+2026-12-06 20:37:44.783 | dtc_save_verbatim        | temps_monté_F15.ini | ppt_5=0.000000, 0.000000, 0.000000, 0.000000, 
+2026-12-06 20:37:44.783 | dtc_save_verbatim        | temps_monté_F15.ini | ppt_6=0.000000, 0.000000, 0.000000, 0.000000, 
+2026-12-06 20:37:44.783 | dtc_save_verbatim        | temps_monté_F15.ini | ppt_7=0.000000, 0.000000, 0.000000, 0.000000, 
+2026-12-06 20:37:44.783 | dtc_save_verbatim        | temps_monté_F15.ini | ppt_8=0.000000, 0.000000, 0.000000, 0.000000, 
+2026-12-06 20:37:44.784 | dtc_save_verbatim        | temps_monté_F15.ini | ppt_9=0.000000, 0.000000, 0.000000, 0.000000, 
+2026-12-06 20:37:44.784 | dtc_save_verbatim        | temps_monté_F15.ini | ppt_10=0.000000, 0.000000, 0.000000, 0.000000, 
+2026-12-06 20:37:44.784 | dtc_save_verbatim        | temps_monté_F15.ini | ppt_11=0.000000, 0.000000, 0.000000, 0.000000, 
+2026-12-06 20:37:44.784 | dtc_save_verbatim        | temps_monté_F15.ini | ppt_12=0.000000, 0.000000, 0.000000, 0.000000, 
+2026-12-06 20:37:44.784 | dtc_save_verbatim        | temps_monté_F15.ini | ppt_13=0.000000, 0.000000, 0.000000, 0.000000, 
+2026-12-06 20:37:44.784 | dtc_save_verbatim        | temps_monté_F15.ini | ppt_14=0.000000, 0.000000, 0.000000, 0.000000, 
+2026-12-06 20:37:44.784 | dtc_save_verbatim        | temps_monté_F15.ini | lineSTPT_0=0.000000, 0.000000, 0.000000
+2026-12-06 20:37:44.785 | dtc_save_verbatim        | temps_monté_F15.ini | lineSTPT_1=0.000000, 0.000000, 0.000000
+2026-12-06 20:37:44.785 | dtc_save_verbatim        | temps_monté_F15.ini | lineSTPT_2=1298227.131007, 3009407.406246, 0.000000
+2026-12-06 20:37:44.785 | dtc_save_verbatim        | temps_monté_F15.ini | lineSTPT_3=0.000000, 0.000000, 0.000000
+2026-12-06 20:37:44.785 | dtc_save_verbatim        | temps_monté_F15.ini | lineSTPT_4=0.000000, 0.000000, 0.000000
+2026-12-06 20:37:44.785 | dtc_save_verbatim        | temps_monté_F15.ini | lineSTPT_5=0.000000, 0.000000, 0.000000
+2026-12-06 20:37:44.785 | dtc_save_verbatim        | temps_monté_F15.ini | lineSTPT_6=0.000000, 0.000000, 0.000000
+2026-12-06 20:37:44.785 | dtc_save_verbatim        | temps_monté_F15.ini | lineSTPT_7=0.000000, 0.000000, 0.000000
+2026-12-06 20:37:44.785 | dtc_save_verbatim        | temps_monté_F15.ini | lineSTPT_8=0.000000, 0.000000, 0.000000
+2026-12-06 20:37:44.785 | dtc_save_verbatim        | temps_monté_F15.ini | lineSTPT_9=0.000000, 0.000000, 0.000000
+2026-12-06 20:37:44.786 | dtc_save_verbatim        | temps_monté_F15.ini | lineSTPT_10=0.000000, 0.000000, 0.000000
+2026-12-06 20:37:44.786 | dtc_save_verbatim        | temps_monté_F15.ini | lineSTPT_11=0.000000, 0.000000, 0.000000
+2026-12-06 20:37:44.786 | dtc_save_verbatim        | temps_monté_F15.ini | lineSTPT_12=0.000000, 0.000000, 0.000000
+2026-12-06 20:37:44.786 | dtc_save_verbatim        | temps_monté_F15.ini | lineSTPT_13=0.000000, 0.000000, 0.000000
+2026-12-06 20:37:44.786 | dtc_save_verbatim        | temps_monté_F15.ini | lineSTPT_14=0.000000, 0.000000, 0.000000
+2026-12-06 20:37:44.786 | dtc_save_verbatim        | temps_monté_F15.ini | lineSTPT_15=0.000000, 0.000000, 0.000000
+2026-12-06 20:37:44.786 | dtc_save_verbatim        | temps_monté_F15.ini | lineSTPT_16=0.000000, 0.000000, 0.000000
+2026-12-06 20:37:44.786 | dtc_save_verbatim        | temps_monté_F15.ini | lineSTPT_17=0.000000, 0.000000, 0.000000
+2026-12-06 20:37:44.786 | dtc_save_verbatim        | temps_monté_F15.ini | lineSTPT_18=0.000000, 0.000000, 0.000000
+2026-12-06 20:37:44.787 | dtc_save_verbatim        | temps_monté_F15.ini | lineSTPT_19=0.000000, 0.000000, 0.000000
+2026-12-06 20:37:44.787 | dtc_save_verbatim        | temps_monté_F15.ini | lineSTPT_20=0.000000, 0.000000, 0.000000
+2026-12-06 20:37:44.787 | dtc_save_verbatim        | temps_monté_F15.ini | lineSTPT_21=0.000000, 0.000000, 0.000000
+2026-12-06 20:37:44.787 | dtc_save_verbatim        | temps_monté_F15.ini | lineSTPT_22=0.000000, 0.000000, 0.000000
+2026-12-06 20:37:44.787 | dtc_save_verbatim        | temps_monté_F15.ini | lineSTPT_23=0.000000, 0.000000, 0.000000
+2026-12-06 20:37:44.787 | dtc_save_verbatim        | temps_monté_F15.ini | wpntarget_0=0.000000, 0.000000, 0.000000, -1, Not set
+2026-12-06 20:37:44.787 | dtc_save_verbatim        | temps_monté_F15.ini | wpntarget_1=0.000000, 0.000000, 0.000000, -1, Not set
+2026-12-06 20:37:44.787 | dtc_save_verbatim        | temps_monté_F15.ini | wpntarget_2=0.000000, 0.000000, 0.000000, -1, Not set
+2026-12-06 20:37:44.787 | dtc_save_verbatim        | temps_monté_F15.ini | wpntarget_3=0.000000, 0.000000, 0.000000, -1, Not set
+2026-12-06 20:37:44.787 | dtc_save_verbatim        | temps_monté_F15.ini | wpntarget_4=0.000000, 0.000000, 0.000000, -1, Not set
+2026-12-06 20:37:44.789 | dtc_save_verbatim        | temps_monté_F15.ini | wpntarget_5=0.000000, 0.000000, 0.000000, -1, Not set
+2026-12-06 20:37:44.789 | dtc_save_verbatim        | temps_monté_F15.ini | wpntarget_6=0.000000, 0.000000, 0.000000, -1, Not set
+2026-12-06 20:37:44.789 | dtc_save_verbatim        | temps_monté_F15.ini | wpntarget_7=0.000000, 0.000000, 0.000000, -1, Not set
+2026-12-06 20:37:44.789 | dtc_save_verbatim        | temps_monté_F15.ini | wpntarget_8=0.000000, 0.000000, 0.000000, -1, Not set
+2026-12-06 20:37:44.789 | dtc_save_verbatim        | temps_monté_F15.ini | wpntarget_9=0.000000, 0.000000, 0.000000, -1, Not set
+2026-12-06 20:37:44.789 | dtc_save_verbatim        | temps_monté_F15.ini | wpntarget_10=0.000000, 0.000000, 0.000000, -1, Not set
+2026-12-06 20:37:44.790 | dtc_save_verbatim        | temps_monté_F15.ini | wpntarget_11=0.000000, 0.000000, 0.000000, -1, Not set
+2026-12-06 20:37:44.790 | dtc_save_verbatim        | temps_monté_F15.ini | wpntarget_12=0.000000, 0.000000, 0.000000, -1, Not set
+2026-12-06 20:37:44.790 | dtc_save_verbatim        | temps_monté_F15.ini | wpntarget_13=0.000000, 0.000000, 0.000000, -1, Not set
+2026-12-06 20:37:44.790 | dtc_save_verbatim        | temps_monté_F15.ini | wpntarget_14=0.000000, 0.000000, 0.000000, -1, Not set
+2026-12-06 20:37:44.790 | dtc_save_verbatim        | temps_monté_F15.ini | wpntarget_15=0.000000, 0.000000, 0.000000, -1, Not set
+2026-12-06 20:37:44.790 | dtc_save_verbatim        | temps_monté_F15.ini | wpntarget_16=0.000000, 0.000000, 0.000000, -1, Not set
+2026-12-06 20:37:44.790 | dtc_save_verbatim        | temps_monté_F15.ini | wpntarget_17=0.000000, 0.000000, 0.000000, -1, Not set
+2026-12-06 20:37:44.790 | dtc_save_verbatim        | temps_monté_F15.ini | wpntarget_18=0.000000, 0.000000, 0.000000, -1, Not set
+2026-12-06 20:37:44.790 | dtc_save_verbatim        | temps_monté_F15.ini | wpntarget_19=0.000000, 0.000000, 0.000000, -1, Not set
+2026-12-06 20:37:44.790 | dtc_save_verbatim        | temps_monté_F15.ini | wpntarget_20=0.000000, 0.000000, 0.000000, -1, Not set
+2026-12-06 20:37:44.791 | dtc_save_verbatim        | temps_monté_F15.ini | wpntarget_21=0.000000, 0.000000, 0.000000, -1, Not set
+2026-12-06 20:37:44.791 | dtc_save_verbatim        | temps_monté_F15.ini | wpntarget_22=0.000000, 0.000000, 0.000000, -1, Not set
+2026-12-06 20:37:44.791 | dtc_save_verbatim        | temps_monté_F15.ini | wpntarget_23=0.000000, 0.000000, 0.000000, -1, Not set
+2026-12-06 20:37:44.791 | dtc_save_verbatim        | temps_monté_F15.ini | wpntarget_24=0.000000, 0.000000, 0.000000, -1, Not set
+2026-12-06 20:37:44.791 | dtc_save_verbatim        | temps_monté_F15.ini | wpntarget_25=0.000000, 0.000000, 0.000000, -1, Not set
+2026-12-06 20:37:44.791 | dtc_save_verbatim        | temps_monté_F15.ini | wpntarget_26=0.000000, 0.000000, 0.000000, -1, Not set
+2026-12-06 20:37:44.791 | dtc_save_verbatim        | temps_monté_F15.ini | wpntarget_27=0.000000, 0.000000, 0.000000, -1, Not set
+2026-12-06 20:37:44.791 | dtc_save_verbatim        | temps_monté_F15.ini | wpntarget_28=0.000000, 0.000000, 0.000000, -1, Not set
+2026-12-06 20:37:44.793 | dtc_save_verbatim        | temps_monté_F15.ini | wpntarget_29=0.000000, 0.000000, 0.000000, -1, Not set
+2026-12-06 20:37:44.793 | dtc_save_verbatim        | temps_monté_F15.ini | wpntarget_30=0.000000, 0.000000, 0.000000, -1, Not set
+2026-12-06 20:37:44.793 | dtc_save_verbatim        | temps_monté_F15.ini | wpntarget_31=0.000000, 0.000000, 0.000000, -1, Not set
+2026-12-06 20:37:44.793 | dtc_save_verbatim        | temps_monté_F15.ini | wpntarget_32=0.000000, 0.000000, 0.000000, -1, Not set
+2026-12-06 20:37:44.793 | dtc_save_verbatim        | temps_monté_F15.ini | wpntarget_33=0.000000, 0.000000, 0.000000, -1, Not set
+2026-12-06 20:37:44.793 | dtc_save_verbatim        | temps_monté_F15.ini | wpntarget_34=0.000000, 0.000000, 0.000000, -1, Not set
+2026-12-06 20:37:44.794 | dtc_save_verbatim        | temps_monté_F15.ini | wpntarget_35=0.000000, 0.000000, 0.000000, -1, Not set
+2026-12-06 20:37:44.794 | dtc_save_verbatim        | temps_monté_F15.ini | wpntarget_36=0.000000, 0.000000, 0.000000, -1, Not set
+2026-12-06 20:37:44.794 | dtc_save_verbatim        | temps_monté_F15.ini | wpntarget_37=0.000000, 0.000000, 0.000000, -1, Not set
+2026-12-06 20:37:44.794 | dtc_save_verbatim        | temps_monté_F15.ini | wpntarget_38=0.000000, 0.000000, 0.000000, -1, Not set
+2026-12-06 20:37:44.794 | dtc_save_verbatim        | temps_monté_F15.ini | wpntarget_39=0.000000, 0.000000, 0.000000, -1, Not set
+2026-12-06 20:37:44.795 | dtc_save_verbatim        | temps_monté_F15.ini | wpntarget_40=0.000000, 0.000000, 0.000000, -1, Not set
+2026-12-06 20:37:44.795 | dtc_save_verbatim        | temps_monté_F15.ini | wpntarget_41=0.000000, 0.000000, 0.000000, -1, Not set
+2026-12-06 20:37:44.795 | dtc_save_verbatim        | temps_monté_F15.ini | wpntarget_42=0.000000, 0.000000, 0.000000, -1, Not set
+2026-12-06 20:37:44.795 | dtc_save_verbatim        | temps_monté_F15.ini | wpntarget_43=0.000000, 0.000000, 0.000000, -1, Not set
+2026-12-06 20:37:44.795 | dtc_save_verbatim        | temps_monté_F15.ini | wpntarget_44=0.000000, 0.000000, 0.000000, -1, Not set
+2026-12-06 20:37:44.795 | dtc_save_verbatim        | temps_monté_F15.ini | wpntarget_45=0.000000, 0.000000, 0.000000, -1, Not set
+2026-12-06 20:37:44.795 | dtc_save_verbatim        | temps_monté_F15.ini | wpntarget_46=0.000000, 0.000000, 0.000000, -1, Not set
+2026-12-06 20:37:44.795 | dtc_save_verbatim        | temps_monté_F15.ini | wpntarget_47=0.000000, 0.000000, 0.000000, -1, Not set
+2026-12-06 20:37:44.795 | dtc_save_verbatim        | temps_monté_F15.ini | wpntarget_48=0.000000, 0.000000, 0.000000, -1, Not set
+2026-12-06 20:37:44.796 | dtc_save_verbatim        | temps_monté_F15.ini | wpntarget_49=0.000000, 0.000000, 0.000000, -1, Not set
+2026-12-06 20:37:44.796 | dtc_save_verbatim        | temps_monté_F15.ini | wpntarget_50=0.000000, 0.000000, 0.000000, -1, Not set
+2026-12-06 20:37:44.796 | dtc_save_verbatim        | temps_monté_F15.ini | wpntarget_51=0.000000, 0.000000, 0.000000, -1, Not set
+2026-12-06 20:37:44.796 | dtc_save_verbatim        | temps_monté_F15.ini | wpntarget_52=0.000000, 0.000000, 0.000000, -1, Not set
+2026-12-06 20:37:44.796 | dtc_save_verbatim        | temps_monté_F15.ini | wpntarget_53=0.000000, 0.000000, 0.000000, -1, Not set
+2026-12-06 20:37:44.796 | dtc_save_verbatim        | temps_monté_F15.ini | wpntarget_54=0.000000, 0.000000, 0.000000, -1, Not set
+2026-12-06 20:37:44.796 | dtc_save_verbatim        | temps_monté_F15.ini | wpntarget_55=0.000000, 0.000000, 0.000000, -1, Not set
+2026-12-06 20:37:44.796 | dtc_save_verbatim        | temps_monté_F15.ini | wpntarget_56=0.000000, 0.000000, 0.000000, -1, Not set
+2026-12-06 20:37:44.796 | dtc_save_verbatim        | temps_monté_F15.ini | wpntarget_57=0.000000, 0.000000, 0.000000, -1, Not set
+2026-12-06 20:37:44.797 | dtc_save_verbatim        | temps_monté_F15.ini | wpntarget_58=0.000000, 0.000000, 0.000000, -1, Not set
+2026-12-06 20:37:44.797 | dtc_save_verbatim        | temps_monté_F15.ini | wpntarget_59=0.000000, 0.000000, 0.000000, -1, Not set
+2026-12-06 20:37:44.797 | dtc_save_verbatim        | temps_monté_F15.ini | wpntarget_60=0.000000, 0.000000, 0.000000, -1, Not set
+2026-12-06 20:37:44.797 | dtc_save_verbatim        | temps_monté_F15.ini | wpntarget_61=0.000000, 0.000000, 0.000000, -1, Not set
+2026-12-06 20:37:44.797 | dtc_save_verbatim        | temps_monté_F15.ini | wpntarget_62=0.000000, 0.000000, 0.000000, -1, Not set
+2026-12-06 20:37:44.798 | dtc_save_verbatim        | temps_monté_F15.ini | wpntarget_63=0.000000, 0.000000, 0.000000, -1, Not set
+2026-12-06 20:37:44.798 | dtc_save_verbatim        | temps_monté_F15.ini | wpntarget_64=0.000000, 0.000000, 0.000000, -1, Not set
+2026-12-06 20:37:44.798 | dtc_save_verbatim        | temps_monté_F15.ini | wpntarget_65=0.000000, 0.000000, 0.000000, -1, Not set
+2026-12-06 20:37:44.798 | dtc_save_verbatim        | temps_monté_F15.ini | wpntarget_66=0.000000, 0.000000, 0.000000, -1, Not set
+2026-12-06 20:37:44.798 | dtc_save_verbatim        | temps_monté_F15.ini | wpntarget_67=0.000000, 0.000000, 0.000000, -1, Not set
+2026-12-06 20:37:44.798 | dtc_save_verbatim        | temps_monté_F15.ini | wpntarget_68=0.000000, 0.000000, 0.000000, -1, Not set
+2026-12-06 20:37:44.798 | dtc_save_verbatim        | temps_monté_F15.ini | wpntarget_69=0.000000, 0.000000, 0.000000, -1, Not set
+2026-12-06 20:37:44.798 | dtc_save_verbatim        | temps_monté_F15.ini | wpntarget_70=0.000000, 0.000000, 0.000000, -1, Not set
+2026-12-06 20:37:44.798 | dtc_save_verbatim        | temps_monté_F15.ini | wpntarget_71=0.000000, 0.000000, 0.000000, -1, Not set
+2026-12-06 20:37:44.799 | dtc_save_verbatim        | temps_monté_F15.ini | wpntarget_72=0.000000, 0.000000, 0.000000, -1, Not set
+2026-12-06 20:37:44.799 | dtc_save_verbatim        | temps_monté_F15.ini | wpntarget_73=0.000000, 0.000000, 0.000000, -1, Not set
+2026-12-06 20:37:44.799 | dtc_save_verbatim        | temps_monté_F15.ini | wpntarget_74=0.000000, 0.000000, 0.000000, -1, Not set
+2026-12-06 20:37:44.799 | dtc_save_verbatim        | temps_monté_F15.ini | wpntarget_75=0.000000, 0.000000, 0.000000, -1, Not set
+2026-12-06 20:37:44.799 | dtc_save_verbatim        | temps_monté_F15.ini | wpntarget_76=0.000000, 0.000000, 0.000000, -1, Not set
+2026-12-06 20:37:44.799 | dtc_save_verbatim        | temps_monté_F15.ini | wpntarget_77=0.000000, 0.000000, 0.000000, -1, Not set
+2026-12-06 20:37:44.799 | dtc_save_verbatim        | temps_monté_F15.ini | wpntarget_78=0.000000, 0.000000, 0.000000, -1, Not set
+2026-12-06 20:37:44.799 | dtc_save_verbatim        | temps_monté_F15.ini | wpntarget_79=0.000000, 0.000000, 0.000000, -1, Not set
+2026-12-06 20:37:44.799 | dtc_save_verbatim        | temps_monté_F15.ini | wpntarget_80=0.000000, 0.000000, 0.000000, -1, Not set
+2026-12-06 20:37:44.799 | dtc_save_verbatim        | temps_monté_F15.ini | wpntarget_81=0.000000, 0.000000, 0.000000, -1, Not set
+2026-12-06 20:37:44.799 | dtc_save_verbatim        | temps_monté_F15.ini | wpntarget_82=0.000000, 0.000000, 0.000000, -1, Not set
+2026-12-06 20:37:44.800 | dtc_save_verbatim        | temps_monté_F15.ini | wpntarget_83=0.000000, 0.000000, 0.000000, -1, Not set
+2026-12-06 20:37:44.800 | dtc_save_verbatim        | temps_monté_F15.ini | wpntarget_84=0.000000, 0.000000, 0.000000, -1, Not set
+2026-12-06 20:37:44.800 | dtc_save_verbatim        | temps_monté_F15.ini | wpntarget_85=0.000000, 0.000000, 0.000000, -1, Not set
+2026-12-06 20:37:44.800 | dtc_save_verbatim        | temps_monté_F15.ini | wpntarget_86=0.000000, 0.000000, 0.000000, -1, Not set
+2026-12-06 20:37:44.800 | dtc_save_verbatim        | temps_monté_F15.ini | wpntarget_87=0.000000, 0.000000, 0.000000, -1, Not set
+2026-12-06 20:37:44.800 | dtc_save_verbatim        | temps_monté_F15.ini | wpntarget_88=0.000000, 0.000000, 0.000000, -1, Not set
+2026-12-06 20:37:44.800 | dtc_save_verbatim        | temps_monté_F15.ini | wpntarget_89=0.000000, 0.000000, 0.000000, -1, Not set
+2026-12-06 20:37:44.801 | dtc_save_verbatim        | temps_monté_F15.ini | wpntarget_90=0.000000, 0.000000, 0.000000, -1, Not set
+2026-12-06 20:37:44.801 | dtc_save_verbatim        | temps_monté_F15.ini | wpntarget_91=0.000000, 0.000000, 0.000000, -1, Not set
+2026-12-06 20:37:44.801 | dtc_save_verbatim        | temps_monté_F15.ini | wpntarget_92=0.000000, 0.000000, 0.000000, -1, Not set
+2026-12-06 20:37:44.802 | dtc_save_verbatim        | temps_monté_F15.ini | wpntarget_93=0.000000, 0.000000, 0.000000, -1, Not set
+2026-12-06 20:37:44.802 | dtc_save_verbatim        | temps_monté_F15.ini | wpntarget_94=0.000000, 0.000000, 0.000000, -1, Not set
+2026-12-06 20:37:44.802 | dtc_save_verbatim        | temps_monté_F15.ini | wpntarget_95=0.000000, 0.000000, 0.000000, -1, Not set
+2026-12-06 20:37:44.803 | dtc_save_verbatim        | temps_monté_F15.ini | wpntarget_96=0.000000, 0.000000, 0.000000, -1, Not set
+2026-12-06 20:37:44.803 | dtc_save_verbatim        | temps_monté_F15.ini | wpntarget_97=0.000000, 0.000000, 0.000000, -1, Not set
+2026-12-06 20:37:44.803 | dtc_save_verbatim        | temps_monté_F15.ini | wpntarget_98=0.000000, 0.000000, 0.000000, -1, Not set
+2026-12-06 20:37:44.803 | dtc_save_verbatim        | temps_monté_F15.ini | wpntarget_99=0.000000, 0.000000, 0.000000, -1, Not set
+2026-12-06 20:37:44.803 | dtc_save_verbatim        | temps_monté_F15.ini | fin
+2026-12-06 20:37:44.803 | dtc_save_sibling         | path=temps_monté_F15.ini n_stpt=24 n_ppt=15 n_lines=25 n_dpi=0 n_divert=0
+2026-12-06 20:37:44.803 | dtc_autosave_ini         | skipped=skipped_bms source=temps_monté_F15.ini
+2026-12-06 20:37:44.803 | dtc_save_ok              | path=Rouge.ini n_stpt=24 n_lines=0 n_ppt=0 n_dpi=0 n_divert=0 n_sections=5 n_seeded=0 seeded=[] n_keys=673 n_differ=29 sink=ok backup=_FBB_Backups/Rouge_bkup_fbb_061226_203744.ini migrated=0 pruned=0
+2026-12-06 20:37:44.806 | dtc_save_radio           | vu=20006 flight=Sawbuck 4 written=0 dep=UHF_2=266925(commentaire:DEP Ground),UHF_3=231800(commentaire:DEP Tower),UHF_4=293225(commentaire:DEP Approach),VHF_2=128450(commentaire:DEP ATIS),VHF_3=118200(commentaire:DEP Tower)
+2026-12-06 20:37:44.830 | ato_departure            | resolved=1/1
+2026-12-06 20:37:45.426 | package_relevance        | package_routes pkg=943 flights=1 routes=1 points=6
+2026-12-06 20:37:45.436 | friendly_ad_zone         | wps=2 buffer_nm=20.0 hull=26
+2026-12-06 20:37:45.488 | link16_fill              | package=0 (-0) buddies=0 (-0)
+2026-12-06 20:37:45.503 | friendly_air_defense     | pkg=943 ref=aoo sites=0 combat_wp=0 aoo_wp=2 covering=0 nearby=0 shown=0 blocked_cov=None sans_type=0 sans_portee=0 ppt_types=242 alt_ft=31000
+2026-12-06 20:37:45.521 | radiomap_service         | radiomap path=C:\Falcon BMS 4.38\Data\Campaign\RadioMap.dat entries=1530 (campaigndir)
+2026-12-06 20:37:45.526 | radiomap_service         | radiomap path=C:\Falcon BMS 4.38\Data\Campaign\RadioMap.dat entries=1530 (campaigndir)
+2026-12-06 20:37:45.526 | package_comms            | tactical ch=6 primary=Sawbuck 4 uhf=382.900
+2026-12-06 20:37:45.546 | dtc_render               | path=Rouge.ini n_stpt=24 n_lines=0 n_ppt=0 n_dpi=0 n_divert=0 n_sections=0 hash=2f5ad909
+2026-12-06 20:37:45.596 | link16_fill              | package=0 (-0) buddies=0 (-0)
+2026-12-06 20:37:45.607 | radiomap_service         | radiomap path=C:\Falcon BMS 4.38\Data\Campaign\RadioMap.dat entries=1530 (campaigndir)
+2026-12-06 20:37:45.620 | radiomap_service         | radiomap path=C:\Falcon BMS 4.38\Data\Campaign\RadioMap.dat entries=1530 (campaigndir)
+2026-12-06 20:37:45.620 | package_comms            | tactical ch=6 primary=Sawbuck 4 uhf=382.900
+2026-12-06 20:37:45.631 | dtc_render               | path=Rouge.ini n_stpt=24 n_lines=0 n_ppt=0 n_dpi=0 n_divert=0 n_sections=0 hash=2f5ad909
+2026-12-06 20:37:45.950 | package_relevance        | package_routes pkg=943 flights=1 routes=1 points=6
+2026-12-06 20:37:45.974 | friendly_ad_zone         | wps=2 buffer_nm=20.0 hull=26
+2026-12-06 20:37:46.053 | friendly_air_defense     | pkg=943 ref=aoo sites=0 combat_wp=0 aoo_wp=2 covering=0 nearby=0 shown=0 blocked_cov=None sans_type=0 sans_portee=0 ppt_types=242 alt_ft=31000
+2026-12-06 20:37:47.309 | airport_diagrams         | taxi surfaces=66 terrains en raster | repli K-NN : 21 sans mesh CT30, 0 sous-couvrants
+2026-12-06 20:37:47.310 | airport_diagrams         |   sans CT30 : Gumi Highway Strip, Haeju Airstrip, Hyangsan Airstrip, Kangdong Airstrip, Kilchu Airstrip, Kuktong Airbase, Kwaksan Airbase, Manpo Airbase, Mirim Airport, Okpyongni Highwaystrip, Panghyon Highwaystrip South, Pyongyang Elite Airstrip, Sangwon Highwaystrip, Singal Highway Strip, Songwhan Highway Strip, Sugamni Airbase, Tanchon Airstrip, Yeongju Highway Strip, Yonghung Highwaystrip, Yonpo Airbase, ZYSQ
+2026-12-06 20:37:50.134 | charts_ondemand          | AGC rendu a la demande : RKSI (2006609 o) -> C:\Users\thcab\AppData\Roaming\FBB\FBB Charts\Korea KTO\RKSI - Incheon Intl Airport\AGC_RKSI.png
+2026-12-06 20:37:50.423 | radiomap_service         | radiomap path=C:\Falcon BMS 4.38\Data\Campaign\RadioMap.dat entries=1530 (campaigndir)
+2026-12-06 20:37:52.514 | radiomap_service         | radiomap path=C:\Falcon BMS 4.38\Data\Campaign\RadioMap.dat entries=1530 (campaigndir)
+2026-12-06 20:37:52.514 | package_comms            | tactical ch=6 primary=Sawbuck 4 uhf=382.900
+2026-12-06 20:37:52.577 | campaign_overview        | built team=2 conditions=0 force_rows=7
+2026-12-06 20:37:52.581 | package_relevance        | package_routes pkg=943 flights=1 routes=1 points=6
+2026-12-06 20:37:52.586 | package_relevance        | package_routes pkg=943 flights=1 routes=1 points=6
+2026-12-06 20:37:52.643 | radiomap_service         | radiomap path=C:\Falcon BMS 4.38\Data\Campaign\RadioMap.dat entries=1530 (campaigndir)
+2026-12-06 20:37:52.680 | charts_ondemand          | AGC rendu a la demande : RKSS (1080022 o) -> C:\Users\thcab\AppData\Roaming\FBB\FBB Charts\Korea KTO\RKSS - Gimpo Intl Airport\AGC_RKSS.png
+2026-12-06 20:37:54.781 | radiomap_service         | radiomap path=C:\Falcon BMS 4.38\Data\Campaign\RadioMap.dat entries=1530 (campaigndir)
+2026-12-06 20:37:54.781 | package_comms            | tactical ch=6 primary=Sawbuck 4 uhf=382.900
+2026-12-06 20:37:54.843 | campaign_overview        | built team=2 conditions=0 force_rows=7
+2026-12-06 20:37:54.847 | package_relevance        | package_routes pkg=943 flights=1 routes=1 points=6
+2026-12-06 20:37:54.851 | package_relevance        | package_routes pkg=943 flights=1 routes=1 points=6
+2026-12-06 20:37:55.215 | datacard_pil             | truncate page=ROE - BVR block='ROE - BVR' avail=582 need=731.0 full='DR / DOR / TR / FR : M0.90 FL250 · notch 15 s · recommit 20 s · 5 G · threat M0.90 FL250'
+2026-12-06 20:37:55.530 | datacard_pil             | truncate page=FLIGHTPLAN block='AIRBASE' avail=174 need=223.5 full='33L/15R/33R/15L'
+2026-12-06 20:37:55.530 | datacard_pil             | truncate page=FLIGHTPLAN block='AIRBASE' avail=174 need=223.5 full='33L/15R/33R/15L'
+2026-12-06 20:37:55.530 | datacard_pil             | truncate page=FLIGHTPLAN block='AIRBASE' avail=174 need=223.5 full='14R/32L/14L/32R'
+2026-12-06 20:37:55.532 | datacard_pil             | truncate page=FLIGHTPLAN block='PKG' avail=146 need=149.5 full='* Sawbuck 4'
+2026-12-06 20:37:55.895 | radiomap_service         | radiomap path=C:\Falcon BMS 4.38\Data\Campaign\RadioMap.dat entries=1530 (campaigndir)
+2026-12-06 20:37:56.408 | datacard_pil             | truncate page=DIVERT — TERRAINS DE DÉROUTEMENT block='DIVERT — TERRAINS DE DÉROUTEMENT' avail=88 need=90.0 full='RKSM'
+2026-12-06 20:37:56.408 | datacard_pil             | truncate page=DIVERT — TERRAINS DE DÉROUTEMENT block='DIVERT — TERRAINS DE DÉROUTEMENT' avail=88 need=95.0 full='RKSW'
+2026-12-06 20:37:57.030 | charts_ondemand          | AGC rendu a la demande : RKSM (1776059 o) -> C:\Users\thcab\AppData\Roaming\FBB\FBB Charts\Korea KTO\RKSM - Seoul AB\AGC_RKSM.png
+2026-12-06 20:37:58.090 | radiomap_service         | radiomap path=C:\Falcon BMS 4.38\Data\Campaign\RadioMap.dat entries=1530 (campaigndir)
+2026-12-06 20:37:58.090 | package_comms            | tactical ch=6 primary=Sawbuck 4 uhf=382.900
+2026-12-06 20:37:58.176 | campaign_overview        | built team=2 conditions=0 force_rows=7
+2026-12-06 20:37:58.181 | package_relevance        | package_routes pkg=943 flights=1 routes=1 points=6
+2026-12-06 20:37:58.187 | package_relevance        | package_routes pkg=943 flights=1 routes=1 points=6
+2026-12-06 20:37:59.381 | charts_ondemand          | AGC rendu a la demande : RKSW (1713123 o) -> C:\Users\thcab\AppData\Roaming\FBB\FBB Charts\Korea KTO\RKSW - Suwon AB\AGC_RKSW.png
+2026-12-06 20:38:01.391 | charts_ondemand          | AGC rendu a la demande : RKSO (1398786 o) -> C:\Users\thcab\AppData\Roaming\FBB\FBB Charts\Korea KTO\RKSO - Osan AB\AGC_RKSO.png
+2026-12-06 20:38:01.418 | radiomap_service         | radiomap path=C:\Falcon BMS 4.38\Data\Campaign\RadioMap.dat entries=1530 (campaigndir)
+2026-12-06 20:38:03.334 | radiomap_service         | radiomap path=C:\Falcon BMS 4.38\Data\Campaign\RadioMap.dat entries=1530 (campaigndir)
+2026-12-06 20:38:03.334 | package_comms            | tactical ch=6 primary=Sawbuck 4 uhf=382.900
+2026-12-06 20:38:03.405 | campaign_overview        | built team=2 conditions=0 force_rows=7
+2026-12-06 20:38:03.409 | package_relevance        | package_routes pkg=943 flights=1 routes=1 points=6
+2026-12-06 20:38:03.413 | package_relevance        | package_routes pkg=943 flights=1 routes=1 points=6
+2026-12-06 20:38:03.945 | campaign_mods            | {'fpln': 0, 'loadout': 0, 'laser': 0, 'bullseye': 0, 'deletes': 0, 'packages': 0} sig=-
+2026-12-06 20:38:03.964 | link16_fill              | package=0 (-0) buddies=0 (-0)
+2026-12-06 20:38:03.970 | radiomap_service         | radiomap path=C:\Falcon BMS 4.38\Data\Campaign\RadioMap.dat entries=1530 (campaigndir)
+2026-12-06 20:38:03.973 | radiomap_service         | radiomap path=C:\Falcon BMS 4.38\Data\Campaign\RadioMap.dat entries=1530 (campaigndir)
+2026-12-06 20:38:03.974 | package_comms            | tactical ch=6 primary=Sawbuck 4 uhf=382.900
+2026-12-06 20:38:03.983 | dtc_render               | path=Rouge.ini n_stpt=24 n_lines=0 n_ppt=0 n_dpi=0 n_divert=0 n_sections=0 hash=2f5ad909
+2026-12-06 20:38:04.056 | ato_departure            | resolved=1/1
+2026-12-06 20:38:04.279 | datacard_pil             | truncate page=ROE - BVR block='ROE - BVR' avail=582 need=731.0 full='DR / DOR / TR / FR : M0.90 FL250 · notch 15 s · recommit 20 s · 5 G · threat M0.90 FL250'
+2026-12-06 20:38:04.526 | datacard_pil             | truncate page=FLIGHTPLAN block='AIRBASE' avail=174 need=223.5 full='33L/15R/33R/15L'
+2026-12-06 20:38:04.526 | datacard_pil             | truncate page=FLIGHTPLAN block='AIRBASE' avail=174 need=223.5 full='33L/15R/33R/15L'
+2026-12-06 20:38:04.526 | datacard_pil             | truncate page=FLIGHTPLAN block='AIRBASE' avail=174 need=223.5 full='14R/32L/14L/32R'
+2026-12-06 20:38:04.526 | datacard_pil             | truncate page=FLIGHTPLAN block='PKG' avail=146 need=149.5 full='* Sawbuck 4'
+2026-12-06 20:38:10.947 | knb_print_state          | print grave cam=c:\falcon bms 4.38\data\campaign\temps_monté_f15.tac dirs=1
+2026-12-06 20:38:42.492 | campaign_mods            | {'fpln': 0, 'loadout': 0, 'laser': 0, 'bullseye': 0, 'deletes': 0, 'packages': 0} sig=-
+2026-12-06 20:38:42.508 | link16_fill              | package=0 (-0) buddies=0 (-0)
+2026-12-06 20:38:42.514 | radiomap_service         | radiomap path=C:\Falcon BMS 4.38\Data\Campaign\RadioMap.dat entries=1530 (campaigndir)
+2026-12-06 20:38:42.518 | radiomap_service         | radiomap path=C:\Falcon BMS 4.38\Data\Campaign\RadioMap.dat entries=1530 (campaigndir)
+2026-12-06 20:38:42.519 | package_comms            | tactical ch=6 primary=Sawbuck 4 uhf=382.900
+2026-12-06 20:38:42.528 | dtc_render               | path=Rouge.ini n_stpt=24 n_lines=1 n_ppt=0 n_dpi=0 n_divert=0 n_sections=0 hash=94b67885
+2026-12-06 20:38:42.615 | ato_departure            | resolved=1/1
+2026-12-06 20:51:38.218 | campaign_mods            | {'fpln': 0, 'loadout': 0, 'laser': 0, 'bullseye': 0, 'deletes': 0, 'packages': 0} sig=-
+2026-12-06 20:51:38.240 | link16_fill              | package=0 (-0) buddies=0 (-0)
+2026-12-06 20:51:38.250 | radiomap_service         | radiomap path=C:\Falcon BMS 4.38\Data\Campaign\RadioMap.dat entries=1530 (campaigndir)
+2026-12-06 20:51:38.350 | ato_departure            | resolved=1/1
+2026-12-06 20:51:39.344 | radiomap_service         | radiomap path=C:\Falcon BMS 4.38\Data\Campaign\RadioMap.dat entries=1530 (campaigndir)
+2026-12-06 20:51:39.345 | package_comms            | tactical ch=6 primary=Sawbuck 4 uhf=382.900
+2026-12-06 20:51:39.357 | dtc_render               | path=Rouge.ini n_stpt=24 n_lines=1 n_ppt=0 n_dpi=0 n_divert=0 n_sections=0 hash=94b67885
+2026-12-06 20:51:58.353 | campaign_mods            | {'fpln': 0, 'loadout': 0, 'laser': 0, 'bullseye': 0, 'deletes': 0, 'packages': 0} sig=-
+2026-12-06 20:51:58.367 | link16_fill              | package=0 (-0) buddies=0 (-0)
+2026-12-06 20:51:58.373 | radiomap_service         | radiomap path=C:\Falcon BMS 4.38\Data\Campaign\RadioMap.dat entries=1530 (campaigndir)
+2026-12-06 20:51:58.375 | radiomap_service         | radiomap path=C:\Falcon BMS 4.38\Data\Campaign\RadioMap.dat entries=1530 (campaigndir)
+2026-12-06 20:51:58.376 | package_comms            | tactical ch=6 primary=Sawbuck 4 uhf=382.900
+2026-12-06 20:51:58.384 | dtc_render               | path=Rouge.ini n_stpt=24 n_lines=1 n_ppt=0 n_dpi=0 n_divert=0 n_sections=0 hash=94b67885
+2026-12-06 20:51:58.472 | ato_departure            | resolved=1/1
+2026-12-06 20:52:01.533 | briefing_context         | package_overview flights=1 route_points=5 focus_points=2 unique_points=5
+2026-12-06 20:52:01.627 | briefing_context         | package_overview flights=1 route_points=5 focus_points=2 unique_points=5
+2026-12-06 20:52:01.653 | briefing_context         | package_overview flights=1 route_points=5 focus_points=2 unique_points=5
+2026-12-06 20:52:04.884 | campaign_mods            | {'fpln': 0, 'loadout': 0, 'laser': 0, 'bullseye': 0, 'deletes': 0, 'packages': 0} sig=-
+2026-12-06 20:52:04.908 | link16_fill              | package=0 (-0) buddies=0 (-0)
+2026-12-06 20:52:04.913 | radiomap_service         | radiomap path=C:\Falcon BMS 4.38\Data\Campaign\RadioMap.dat entries=1530 (campaigndir)
+2026-12-06 20:52:04.916 | radiomap_service         | radiomap path=C:\Falcon BMS 4.38\Data\Campaign\RadioMap.dat entries=1530 (campaigndir)
+2026-12-06 20:52:04.917 | package_comms            | tactical ch=6 primary=Sawbuck 4 uhf=382.900
+2026-12-06 20:52:04.926 | dtc_render               | path=Rouge.ini n_stpt=24 n_lines=1 n_ppt=0 n_dpi=0 n_divert=0 n_sections=0 hash=94b67885
+2026-12-06 20:52:05.011 | ato_departure            | resolved=1/1
+2026-12-06 20:52:07.496 | campaign_overview        | built team=2 conditions=0 force_rows=7
+2026-12-06 20:52:07.499 | campaign_overview        | system_marks=0
+2026-12-06 20:52:07.519 | package_relevance        | package_routes pkg=943 flights=1 routes=1 points=6
+2026-12-06 20:52:07.523 | friendly_ad_zone         | wps=2 buffer_nm=20.0 hull=26
+2026-12-06 20:52:07.544 | friendly_air_defense     | pkg=943 ref=aoo sites=0 combat_wp=0 aoo_wp=2 covering=0 nearby=0 shown=0 blocked_cov=None sans_type=0 sans_portee=0 ppt_types=242 alt_ft=31000
+2026-12-06 20:52:07.652 | briefing_context         | package_overview flights=1 route_points=5 focus_points=2 unique_points=5
+2026-12-06 20:52:10.430 | briefing_context         | package_overview flights=1 route_points=5 focus_points=2 unique_points=5
+2026-12-06 20:54:31.921 | campaign_mods            | {'fpln': 0, 'loadout': 0, 'laser': 0, 'bullseye': 0, 'deletes': 0, 'packages': 0} sig=-
+2026-12-06 20:54:31.925 | link16_fill              | package=0 (-0) buddies=0 (-0)
+2026-12-06 20:54:31.933 | radiomap_service         | radiomap path=C:\Falcon BMS 4.38\Data\Campaign\RadioMap.dat entries=1530 (campaigndir)
+2026-12-06 20:54:32.303 | ato_departure            | resolved=1/1
+2026-12-06 20:54:32.946 | radiomap_service         | radiomap path=C:\Falcon BMS 4.38\Data\Campaign\RadioMap.dat entries=1530 (campaigndir)
+2026-12-06 20:54:32.946 | package_comms            | tactical ch=6 primary=Sawbuck 4 uhf=382.900
+2026-12-06 20:54:32.954 | dtc_render               | path=Rouge.ini n_stpt=24 n_lines=1 n_ppt=0 n_dpi=0 n_divert=0 n_sections=0 hash=94b67885
+2026-12-06 20:55:30.094 | campaign_mods            | {'fpln': 0, 'loadout': 0, 'laser': 0, 'bullseye': 0, 'deletes': 0, 'packages': 0} sig=-
+2026-12-06 20:55:30.096 | link16_fill              | package=0 (-0) buddies=0 (-0)
+2026-12-06 20:55:30.102 | radiomap_service         | radiomap path=C:\Falcon BMS 4.38\Data\Campaign\RadioMap.dat entries=1530 (campaigndir)
+2026-12-06 20:55:30.104 | radiomap_service         | radiomap path=C:\Falcon BMS 4.38\Data\Campaign\RadioMap.dat entries=1530 (campaigndir)
+2026-12-06 20:55:30.105 | package_comms            | tactical ch=6 primary=Sawbuck 4 uhf=382.900
+2026-12-06 20:55:30.118 | dtc_render               | path=Rouge.ini n_stpt=24 n_lines=1 n_ppt=0 n_dpi=0 n_divert=0 n_sections=0 hash=94b67885
+2026-12-06 20:55:30.208 | ato_departure            | resolved=1/1
+2026-12-06 21:14:53.314 | campaign_mods            | {'fpln': 0, 'loadout': 0, 'laser': 0, 'bullseye': 0, 'deletes': 0, 'packages': 0} sig=-
+2026-12-06 21:14:53.328 | link16_fill              | package=0 (-0) buddies=0 (-0)
+2026-12-06 21:14:53.333 | radiomap_service         | radiomap path=C:\Falcon BMS 4.38\Data\Campaign\RadioMap.dat entries=1530 (campaigndir)
+2026-12-06 21:14:53.605 | ato_departure            | resolved=1/1
+2026-12-06 21:14:54.298 | radiomap_service         | radiomap path=C:\Falcon BMS 4.38\Data\Campaign\RadioMap.dat entries=1530 (campaigndir)
+2026-12-06 21:14:54.298 | package_comms            | tactical ch=6 primary=Sawbuck 4 uhf=382.900
+2026-12-06 21:14:54.307 | dtc_render               | path=Rouge.ini n_stpt=24 n_lines=1 n_ppt=0 n_dpi=0 n_divert=0 n_sections=0 hash=94b67885
+2026-12-06 21:15:16.206 | parse_health             | temps_monté.tac: records 3/3, bytes 2371/2371, rejects=0, exc=0, constr_err=0, first_desync=None
+2026-12-06 21:15:16.335 | dtc_mfd                  | event=read path=Rouge.ini mtime=2026-12-06 20:50:03 mfd=45/96
+2026-12-06 21:15:16.558 | swap_context             | origin=load_cam cam='temps_monté.tac' loaded=True err=''
+2026-12-06 21:15:16.696 | ato_departure            | resolved=1/1
+2026-12-06 21:15:16.758 | ato_departure            | resolved=1/1
+2026-12-06 21:15:16.967 | campaign_mods            | {'fpln': 0, 'loadout': 0, 'laser': 0, 'bullseye': 0, 'deletes': 0, 'packages': 0} sig=-
+2026-12-06 21:15:16.985 | link16_fill              | package=0 (-0) buddies=0 (-0)
+2026-12-06 21:15:16.990 | radiomap_service         | radiomap path=C:\Falcon BMS 4.38\Data\Campaign\RadioMap.dat entries=1530 (campaigndir)
+2026-12-06 21:15:18.445 | radiomap_service         | radiomap path=C:\Falcon BMS 4.38\Data\Campaign\RadioMap.dat entries=1530 (campaigndir)
+2026-12-06 21:15:18.445 | package_comms            | tactical ch=6 primary=Mudhen 2 uhf=291.825
+2026-12-06 21:15:18.454 | dtc_render               | path=Rouge.ini n_stpt=24 n_lines=2 n_ppt=0 n_dpi=0 n_divert=0 n_sections=42 hash=94b67885
+2026-12-06 21:16:57.845 | fuel_plan                | avail=14234 atTurn=10404 bingo=3500 joker=4000 rtb=1424 margin=6904 GO
+2026-12-06 21:17:19.407 | campaign_mods            | {'fpln': 0, 'loadout': 0, 'laser': 0, 'bullseye': 0, 'deletes': 0, 'packages': 0} sig=-
+2026-12-06 21:17:19.424 | link16_fill              | package=0 (-0) buddies=0 (-0)
+2026-12-06 21:17:19.428 | radiomap_service         | radiomap path=C:\Falcon BMS 4.38\Data\Campaign\RadioMap.dat entries=1530 (campaigndir)
+2026-12-06 21:17:19.431 | radiomap_service         | radiomap path=C:\Falcon BMS 4.38\Data\Campaign\RadioMap.dat entries=1530 (campaigndir)
+2026-12-06 21:17:19.431 | package_comms            | tactical ch=6 primary=Mudhen 2 uhf=291.825
+2026-12-06 21:17:19.439 | dtc_render               | path=Rouge.ini n_stpt=24 n_lines=2 n_ppt=0 n_dpi=0 n_divert=0 n_sections=42 hash=94b67885
+2026-12-06 21:17:19.552 | ato_departure            | resolved=1/1
+2026-12-06 21:17:19.645 | dtc_mfd                  | event=read path=Rouge.ini mtime=2026-12-06 20:50:03 mfd=45/96
+2026-12-06 21:17:19.745 | swap_context             | origin=select_cam:browse cam='temps_monté.tac' loaded=True err=''
+2026-12-06 21:17:19.780 | ato_departure            | resolved=1/1
+2026-12-06 21:17:20.283 | ato_departure            | resolved=1/1
+2026-12-06 21:17:20.312 | link16_fill              | package=0 (-0) buddies=0 (-0)
+2026-12-06 21:17:20.876 | radiomap_service         | radiomap path=C:\Falcon BMS 4.38\Data\Campaign\RadioMap.dat entries=1530 (campaigndir)
+2026-12-06 21:17:20.906 | radiomap_service         | radiomap path=C:\Falcon BMS 4.38\Data\Campaign\RadioMap.dat entries=1530 (campaigndir)
+2026-12-06 21:17:20.906 | package_comms            | tactical ch=6 primary=Mudhen 2 uhf=291.825
+2026-12-06 21:17:20.920 | dtc_render               | path=Rouge.ini n_stpt=24 n_lines=2 n_ppt=0 n_dpi=0 n_divert=0 n_sections=42 hash=94b67885
+2026-12-06 21:17:21.281 | campaign_mods            | {'fpln': 0, 'loadout': 0, 'laser': 0, 'bullseye': 0, 'deletes': 0, 'packages': 0} sig=-
+2026-12-06 21:17:21.837 | ato_departure            | resolved=1/1
+2026-12-06 21:17:21.846 | fuel_plan                | avail=14234 atTurn=10404 bingo=3500 joker=4000 rtb=1424 margin=6904 GO
+2026-12-06 21:17:21.902 | ato_departure            | resolved=1/1
+2026-12-06 21:17:22.195 | campaign_mods            | {'fpln': 0, 'loadout': 0, 'laser': 0, 'bullseye': 0, 'deletes': 0, 'packages': 0} sig=-
+2026-12-06 21:17:22.266 | link16_fill              | package=0 (-0) buddies=0 (-0)
+2026-12-06 21:17:22.274 | radiomap_service         | radiomap path=C:\Falcon BMS 4.38\Data\Campaign\RadioMap.dat entries=1530 (campaigndir)
+2026-12-06 21:17:22.294 | radiomap_service         | radiomap path=C:\Falcon BMS 4.38\Data\Campaign\RadioMap.dat entries=1530 (campaigndir)
+2026-12-06 21:17:22.294 | package_comms            | tactical ch=6 primary=Mudhen 2 uhf=291.825
+2026-12-06 21:17:22.307 | dtc_render               | path=Rouge.ini n_stpt=24 n_lines=2 n_ppt=0 n_dpi=0 n_divert=0 n_sections=42 hash=94b67885
+2026-12-06 21:17:25.811 | campaign_mods            | {'fpln': 0, 'loadout': 0, 'laser': 0, 'bullseye': 0, 'deletes': 0, 'packages': 0} sig=-
+2026-12-06 21:17:25.828 | link16_fill              | package=0 (-0) buddies=0 (-0)
+2026-12-06 21:17:25.832 | radiomap_service         | radiomap path=C:\Falcon BMS 4.38\Data\Campaign\RadioMap.dat entries=1530 (campaigndir)
+2026-12-06 21:17:25.834 | radiomap_service         | radiomap path=C:\Falcon BMS 4.38\Data\Campaign\RadioMap.dat entries=1530 (campaigndir)
+2026-12-06 21:17:25.834 | package_comms            | tactical ch=6 primary=Mudhen 2 uhf=291.825
+2026-12-06 21:17:25.843 | dtc_render               | path=Rouge.ini n_stpt=24 n_lines=2 n_ppt=0 n_dpi=0 n_divert=0 n_sections=42 hash=94b67885
+2026-12-06 21:17:25.941 | ato_departure            | resolved=1/1
+2026-12-06 21:17:34.116 | radiomap_service         | radiomap path=C:\Falcon BMS 4.38\Data\Campaign\RadioMap.dat entries=1530 (campaigndir)
+2026-12-06 21:17:34.119 | radiomap_service         | radiomap path=C:\Falcon BMS 4.38\Data\Campaign\RadioMap.dat entries=1530 (campaigndir)
+2026-12-06 21:17:34.119 | package_comms            | tactical ch=6 primary=Mudhen 2 uhf=291.825
+2026-12-06 21:17:34.490 | link16_fill              | package=0 (-0) buddies=0 (-0)
+2026-12-06 21:17:34.495 | link16_fill              | package=0 (-0) buddies=0 (-0)
+2026-12-06 21:17:34.496 | takeoff                  | dep='RKSI' rwy='33L' stpt=1 ok=True
+2026-12-06 21:17:34.525 | vrp_app                  | arr='RKSI' rwy='33L' side='right' ok=True
+2026-12-06 21:17:34.577 | radiomap_service         | radiomap path=C:\Falcon BMS 4.38\Data\Campaign\RadioMap.dat entries=1530 (campaigndir)
+2026-12-06 21:17:34.626 | radiomap_service         | radiomap path=C:\Falcon BMS 4.38\Data\Campaign\RadioMap.dat entries=1530 (campaigndir)
+2026-12-06 21:17:34.626 | package_comms            | tactical ch=6 primary=Mudhen 2 uhf=291.825
+2026-12-06 21:17:34.643 | dtc_render               | path=Rouge.ini n_stpt=24 n_lines=2 n_ppt=0 n_dpi=0 n_divert=0 n_sections=46 hash=94b67885
+2026-12-06 21:17:35.086 | link16_fill              | package=0 (-0) buddies=0 (-0)
+2026-12-06 21:17:35.100 | radiomap_service         | radiomap path=C:\Falcon BMS 4.38\Data\Campaign\RadioMap.dat entries=1530 (campaigndir)
+2026-12-06 21:17:35.309 | radiomap_service         | radiomap path=C:\Falcon BMS 4.38\Data\Campaign\RadioMap.dat entries=1530 (campaigndir)
+2026-12-06 21:17:35.320 | package_comms            | tactical ch=6 primary=Mudhen 2 uhf=291.825
+2026-12-06 21:17:35.403 | dtc_render               | path=Rouge.ini n_stpt=24 n_lines=2 n_ppt=0 n_dpi=0 n_divert=0 n_sections=46 hash=94b67885
+2026-12-06 21:17:35.656 | fuel_plan                | avail=14234 atTurn=10404 bingo=3500 joker=4000 rtb=1424 margin=6904 GO
+2026-12-06 21:17:39.705 | campaign_mods            | {'fpln': 0, 'loadout': 0, 'laser': 0, 'bullseye': 0, 'deletes': 0, 'packages': 0} sig=-
+2026-12-06 21:17:39.723 | link16_fill              | package=0 (-0) buddies=0 (-0)
+2026-12-06 21:17:39.728 | radiomap_service         | radiomap path=C:\Falcon BMS 4.38\Data\Campaign\RadioMap.dat entries=1530 (campaigndir)
+2026-12-06 21:17:39.731 | radiomap_service         | radiomap path=C:\Falcon BMS 4.38\Data\Campaign\RadioMap.dat entries=1530 (campaigndir)
+2026-12-06 21:17:39.731 | package_comms            | tactical ch=6 primary=Mudhen 2 uhf=291.825
+2026-12-06 21:17:39.740 | dtc_render               | path=Rouge.ini n_stpt=24 n_lines=2 n_ppt=0 n_dpi=0 n_divert=0 n_sections=46 hash=94b67885
+2026-12-06 21:17:39.834 | ato_departure            | resolved=1/1
+2026-12-06 21:18:00.400 | link16_fill              | package=0 (-0) buddies=0 (-0)
+2026-12-06 21:18:00.403 | campaign_mods            | {'fpln': 0, 'loadout': 0, 'laser': 0, 'bullseye': 0, 'deletes': 0, 'packages': 0} sig=-
+2026-12-06 21:18:00.407 | radiomap_service         | radiomap path=C:\Falcon BMS 4.38\Data\Campaign\RadioMap.dat entries=1530 (campaigndir)
+2026-12-06 21:18:00.410 | radiomap_service         | radiomap path=C:\Falcon BMS 4.38\Data\Campaign\RadioMap.dat entries=1530 (campaigndir)
+2026-12-06 21:18:00.410 | package_comms            | tactical ch=6 primary=Mudhen 2 uhf=291.825
+2026-12-06 21:18:00.419 | dtc_render               | path=Rouge.ini n_stpt=24 n_lines=2 n_ppt=0 n_dpi=0 n_divert=0 n_sections=46 hash=94b67885
+2026-12-06 21:18:00.529 | ato_departure            | resolved=1/1
+2026-12-06 21:18:00.610 | dtc_mfd                  | event=read path=Rouge.ini mtime=2026-12-06 20:50:03 mfd=45/96
+2026-12-06 21:18:00.725 | swap_context             | origin=select_cam:browse cam='temps_monté.tac' loaded=True err=''
+2026-12-06 21:18:00.744 | ato_departure            | resolved=1/1
+2026-12-06 21:18:01.118 | ato_departure            | resolved=1/1
+2026-12-06 21:18:01.841 | campaign_mods            | {'fpln': 0, 'loadout': 0, 'laser': 0, 'bullseye': 0, 'deletes': 0, 'packages': 0} sig=-
+2026-12-06 21:18:01.870 | link16_fill              | package=0 (-0) buddies=0 (-0)
+2026-12-06 21:18:01.901 | radiomap_service         | radiomap path=C:\Falcon BMS 4.38\Data\Campaign\RadioMap.dat entries=1530 (campaigndir)
+2026-12-06 21:18:01.910 | radiomap_service         | radiomap path=C:\Falcon BMS 4.38\Data\Campaign\RadioMap.dat entries=1530 (campaigndir)
+2026-12-06 21:18:01.910 | package_comms            | tactical ch=6 primary=Mudhen 2 uhf=291.825
+2026-12-06 21:18:01.921 | dtc_render               | path=Rouge.ini n_stpt=24 n_lines=2 n_ppt=0 n_dpi=0 n_divert=0 n_sections=46 hash=94b67885
+2026-12-06 22:56:51.382 | campaign_mods            | {'fpln': 0, 'loadout': 0, 'laser': 0, 'bullseye': 0, 'deletes': 0, 'packages': 0} sig=-
+2026-12-06 22:56:51.397 | link16_fill              | package=0 (-0) buddies=0 (-0)
+2026-12-06 22:56:51.401 | radiomap_service         | radiomap path=C:\Falcon BMS 4.38\Data\Campaign\RadioMap.dat entries=1530 (campaigndir)
+2026-12-06 22:56:51.705 | ato_departure            | resolved=1/1
+2026-12-06 22:56:52.855 | radiomap_service         | radiomap path=C:\Falcon BMS 4.38\Data\Campaign\RadioMap.dat entries=1530 (campaigndir)
+2026-12-06 22:56:52.855 | package_comms            | tactical ch=6 primary=Mudhen 2 uhf=291.825
+2026-12-06 22:56:52.866 | dtc_render               | path=Rouge.ini n_stpt=24 n_lines=2 n_ppt=0 n_dpi=0 n_divert=0 n_sections=46 hash=94b67885
+2026-12-06 22:57:01.158 | loadout3d                | scene unit_ct=294 veh_ct=2464 ac_model=1909 (F-16CM-52) slots=11 stores=11 seat=0
+2026-12-06 22:57:01.158 | loadout3d                |   HP 0 wid=492 model=None slot=None : 20mm M61
+2026-12-06 22:57:01.159 | loadout3d                |   HP 1 wid=159 model=2016 slot=[-15.5211611, -2.89403009, 0.210897997] : AIM-120C AMRAAM
+2026-12-06 22:57:01.159 | loadout3d                |   HP 2 wid=159 model=2016 slot=[-13.25, -3.70681906, 0.164210007] : AIM-120C AMRAAM
+2026-12-06 22:57:01.159 | loadout3d                |   HP 3 wid=305 model=705 slot=[-10.0, -1.72720599, 0.127838001] : GBU-39/B SDB /HE
+2026-12-06 22:57:01.159 | loadout3d                |   HP 4 wid=93 model=1380 slot=[-6.0, 1.10453105, 0.0865229964] : Tank 370gal
+2026-12-06 22:57:01.159 | loadout3d                |   HP 5 wid=85 model=918 slot=[0.0, 1.08500099, -2.62065101] : Tank 300gal
+2026-12-06 22:57:01.159 | loadout3d                |   HP 6 wid=93 model=1380 slot=[6.0, 1.10453105, 0.0865229964] : Tank 370gal
+2026-12-06 22:57:01.159 | loadout3d                |   HP 7 wid=305 model=705 slot=[10.0, -1.72720599, 0.127838001] : GBU-39/B SDB /HE
+2026-12-06 22:57:01.159 | loadout3d                |   HP 8 wid=159 model=2016 slot=[13.25, -3.70681906, 0.164210007] : AIM-120C AMRAAM
+2026-12-06 22:57:01.159 | loadout3d                |   HP 9 wid=159 model=2016 slot=[15.5211611, -2.89403009, 0.210897997] : AIM-120C AMRAAM
+2026-12-06 22:57:01.159 | loadout3d                |   HP11 wid=182 model=719 slot=[1.53898299, 10.133934, -2.44163299] : AN/AAQ-33 SNIPER
+2026-12-06 22:57:01.371 | loadout_limits           | classe indeterminee pour wid=492 ('20mm M61') : aucune limite rendue
+2026-12-06 22:57:02.541 | loadout3d                | crew_art vu=20006 seat=0 pilot=None patch=70001
+2026-12-06 22:57:04.629 | loadout3d                | _str_compat: aircraft=F-16 C:\Falcon BMS 4.38\Data\Campaign → 24 WIDs, 24/26 fichiers .str
+2026-12-06 22:57:04.643 | loadout3d                | _bmsrack_stations: C:\Falcon BMS 4.38\Data\Terrdata\objects\BmsRack.dat → 300 WIDs
+2026-12-06 22:57:04.680 | loadout3d                | _ssd_stores: C:\Falcon BMS 4.38\Data\Terrdata\objects\Falcon4_SSD.xml → 111 SSD
+2026-12-06 22:57:05.405 | loadout3d                | weapons endpoint: sq_vu=8005 → squadron=trouvé aircraft=F-16 sq_stores_len=1000 stock=1000 ssd_idx=63 stock_max=51 rack_wids=300 seats=[0] hp=11 weapons=53 (50 dispo)
+2026-12-06 22:57:05.407 | loadout_limits           | classe indeterminee pour wid=492 ('20mm M61') : aucune limite rendue
+2026-12-06 22:57:06.551 | loadout_laser            | package=943 laser_flights=1 my_code=1688
+2026-12-06 22:57:06.552 | loadout_laser_dtc        | LaserTGP=1688 staged=1
+2026-12-06 22:57:06.552 | loadout_laser_dtc        | LaserST=40 staged=1
+2026-12-06 22:57:25.670 | loadout3d                | set_weapon: vu=20006 seats=[0] hp=7 wid=159 count=1 (PENDING, non écrit sur disque)
+2026-12-06 22:57:25.736 | loadout_laser            | package=943 laser_flights=1 my_code=1688
+2026-12-06 22:57:25.737 | loadout_laser_dtc        | LaserTGP=1688 staged=1
+2026-12-06 22:57:25.737 | loadout_laser_dtc        | LaserST=40 staged=1
+2026-12-06 22:57:35.595 | loadout3d                | set_weapon: vu=20006 seats=[0] hp=3 wid=159 count=1 (PENDING, non écrit sur disque)
+2026-12-06 22:57:35.605 | loadout_laser            | package=943 laser_flights=1 my_code=1688
+2026-12-06 22:57:35.605 | loadout_laser_dtc        | LaserTGP=1688 staged=1
+2026-12-06 22:57:35.605 | loadout_laser_dtc        | LaserST=40 staged=1
+2026-12-06 22:57:46.613 | loadout3d                | set_weapon: vu=20006 seats=[0] hp=4 wid=103 count=1 (PENDING, non écrit sur disque)
+2026-12-06 22:57:47.111 | loadout_laser            | package=943 laser_flights=1 my_code=1688
+2026-12-06 22:57:47.111 | loadout_laser_dtc        | LaserTGP=1688 staged=1
+2026-12-06 22:57:47.111 | loadout_laser_dtc        | LaserST=40 staged=1
+2026-12-06 22:57:55.710 | loadout3d                | set_weapon: vu=20006 seats=[0] hp=6 wid=103 count=1 (PENDING, non écrit sur disque)
+2026-12-06 22:57:55.718 | loadout_laser            | package=943 laser_flights=1 my_code=1688
+2026-12-06 22:57:55.719 | loadout_laser_dtc        | LaserTGP=1688 staged=1
+2026-12-06 22:57:55.719 | loadout_laser_dtc        | LaserST=40 staged=1
+2026-12-06 22:58:17.757 | loadout3d                | set_weapon: vu=20006 seats=[0] hp=5 wid=189 count=1 (PENDING, non écrit sur disque)
+2026-12-06 22:58:17.903 | loadout_laser            | package=943 laser_flights=1 my_code=1688
+2026-12-06 22:58:17.904 | loadout_laser_dtc        | LaserTGP=1688 staged=1
+2026-12-06 22:58:17.904 | loadout_laser_dtc        | LaserST=40 staged=1
+2026-12-06 22:58:19.664 | loadout3d                | set_weapon: vu=20006 seats=[0] hp=5 wid=197 count=1 (PENDING, non écrit sur disque)
+2026-12-06 22:58:19.686 | loadout_laser            | package=943 laser_flights=1 my_code=1688
+2026-12-06 22:58:19.687 | loadout_laser_dtc        | LaserTGP=1688 staged=1
+2026-12-06 22:58:19.687 | loadout_laser_dtc        | LaserST=40 staged=1
+2026-12-06 22:58:21.320 | loadout3d                | set_weapon: vu=20006 seats=[0] hp=5 wid=329 count=1 (PENDING, non écrit sur disque)
+2026-12-06 22:58:21.447 | loadout_laser            | package=943 laser_flights=1 my_code=1688
+2026-12-06 22:58:21.448 | loadout_laser_dtc        | LaserTGP=1688 staged=1
+2026-12-06 22:58:21.448 | loadout_laser_dtc        | LaserST=40 staged=1
+2026-12-06 22:58:22.735 | loadout3d                | set_weapon: vu=20006 seats=[0] hp=5 wid=85 count=1 (PENDING, non écrit sur disque)
+2026-12-06 22:58:22.742 | loadout_laser            | package=943 laser_flights=1 my_code=1688
+2026-12-06 22:58:22.743 | loadout_laser_dtc        | LaserTGP=1688 staged=1
+2026-12-06 22:58:22.743 | loadout_laser_dtc        | LaserST=40 staged=1
+2026-12-06 22:59:00.000 | loadout3d                | set_weapon: vu=20006 seats=[0] hp=5 wid=0 count=0 (PENDING, non écrit sur disque)
+2026-12-06 22:59:00.007 | loadout_laser            | package=943 laser_flights=1 my_code=1688
+2026-12-06 22:59:00.008 | loadout_laser_dtc        | LaserTGP=1688 staged=1
+2026-12-06 22:59:00.009 | loadout_laser_dtc        | LaserST=40 staged=1
+2026-12-06 22:59:02.653 | loadout3d                | set_weapon: vu=20006 seats=[0] hp=5 wid=85 count=1 (PENDING, non écrit sur disque)
+2026-12-06 22:59:02.660 | loadout_laser            | package=943 laser_flights=1 my_code=1688
+2026-12-06 22:59:02.660 | loadout_laser_dtc        | LaserTGP=1688 staged=1
+2026-12-06 22:59:02.660 | loadout_laser_dtc        | LaserST=40 staged=1
+2026-12-06 22:59:03.171 | loadout3d                | set_weapon: vu=20006 seats=[0] hp=5 wid=0 count=0 (PENDING, non écrit sur disque)
+2026-12-06 22:59:03.177 | loadout_laser            | package=943 laser_flights=1 my_code=1688
+2026-12-06 22:59:03.178 | loadout_laser_dtc        | LaserTGP=1688 staged=1
+2026-12-06 22:59:03.178 | loadout_laser_dtc        | LaserST=40 staged=1
+2026-12-06 22:59:05.499 | loadout_laser            | package=943 laser_flights=1 my_code=1688
+2026-12-06 22:59:05.499 | loadout_laser_dtc        | LaserTGP=1688 staged=1
+2026-12-06 22:59:05.499 | loadout_laser_dtc        | LaserST=40 staged=1
+2026-12-06 22:59:05.500 | loadout_weapon_dtc       | validated_fields=0 stage_sections=4
+2026-12-06 22:59:05.500 | loadout3d                | validate wpn_f: vu=None seats=None → 1 avion(s)
+2026-12-06 22:59:05.514 | loadout_laser            | package=943 laser_flights=1 my_code=1688
+2026-12-06 22:59:05.515 | loadout_laser_dtc        | LaserTGP=1688 staged=1
+2026-12-06 22:59:05.515 | loadout_laser_dtc        | LaserST=40 staged=1
+2026-12-06 22:59:05.517 | loadout_laser            | package=943 laser_flights=1 my_code=1688
+2026-12-06 22:59:05.535 | loadout3d                | scene unit_ct=294 veh_ct=2464 ac_model=1909 (F-16CM-52) slots=11 stores=10 seat=0
+2026-12-06 22:59:05.536 | loadout3d                |   HP 0 wid=492 model=None slot=None : 20mm M61
+2026-12-06 22:59:05.536 | loadout3d                |   HP 1 wid=159 model=2016 slot=[-15.5211611, -2.89403009, 0.210897997] : AIM-120C AMRAAM
+2026-12-06 22:59:05.536 | loadout3d                |   HP 2 wid=159 model=2016 slot=[-13.25, -3.70681906, 0.164210007] : AIM-120C AMRAAM
+2026-12-06 22:59:05.536 | loadout3d                |   HP 3 wid=159 model=2016 slot=[-10.0, -1.72720599, 0.127838001] : AIM-120C AMRAAM
+2026-12-06 22:59:05.536 | loadout3d                |   HP 4 wid=103 model=1988 slot=[-6.0, 1.10453105, 0.0865229964] : Tank 600gal
+2026-12-06 22:59:05.536 | loadout3d                |   HP 6 wid=103 model=1988 slot=[6.0, 1.10453105, 0.0865229964] : Tank 600gal
+2026-12-06 22:59:05.536 | loadout3d                |   HP 7 wid=159 model=2016 slot=[10.0, -1.72720599, 0.127838001] : AIM-120C AMRAAM
+2026-12-06 22:59:05.536 | loadout3d                |   HP 8 wid=159 model=2016 slot=[13.25, -3.70681906, 0.164210007] : AIM-120C AMRAAM
+2026-12-06 22:59:05.536 | loadout3d                |   HP 9 wid=159 model=2016 slot=[15.5211611, -2.89403009, 0.210897997] : AIM-120C AMRAAM
+2026-12-06 22:59:05.536 | loadout3d                |   HP11 wid=182 model=719 slot=[1.53898299, 10.133934, -2.44163299] : AN/AAQ-33 SNIPER
+2026-12-06 22:59:05.539 | loadout_limits           | classe indeterminee pour wid=492 ('20mm M61') : aucune limite rendue
+2026-12-06 22:59:06.026 | campaign_mods            | {'fpln': 0, 'loadout': 5, 'laser': 0, 'bullseye': 0, 'deletes': 0, 'packages': 0, 'squadron': 1} sig=<empreinte masquée>
+2026-12-06 22:59:06.054 | link16_fill              | package=0 (-0) buddies=0 (-0)
+2026-12-06 22:59:06.058 | radiomap_service         | radiomap path=C:\Falcon BMS 4.38\Data\Campaign\RadioMap.dat entries=1530 (campaigndir)
+2026-12-06 22:59:07.869 | loadout3d                | crew_art vu=20006 seat=0 pilot=None patch=70001
+2026-12-06 22:59:08.071 | radiomap_service         | radiomap path=C:\Falcon BMS 4.38\Data\Campaign\RadioMap.dat entries=1530 (campaigndir)
+2026-12-06 22:59:08.072 | package_comms            | tactical ch=6 primary=Mudhen 2 uhf=291.825
+2026-12-06 22:59:08.081 | dtc_render               | path=Rouge.ini n_stpt=24 n_lines=2 n_ppt=0 n_dpi=0 n_divert=0 n_sections=46 hash=94b67885
+2026-12-06 22:59:08.090 | loadout3d                | scene unit_ct=294 veh_ct=2464 ac_model=1909 (F-16CM-52) slots=11 stores=10 seat=0
+2026-12-06 22:59:08.090 | loadout3d                |   HP 0 wid=492 model=None slot=None : 20mm M61
+2026-12-06 22:59:08.090 | loadout3d                |   HP 1 wid=159 model=2016 slot=[-15.5211611, -2.89403009, 0.210897997] : AIM-120C AMRAAM
+2026-12-06 22:59:08.091 | loadout3d                |   HP 2 wid=159 model=2016 slot=[-13.25, -3.70681906, 0.164210007] : AIM-120C AMRAAM
+2026-12-06 22:59:08.091 | loadout3d                |   HP 3 wid=159 model=2016 slot=[-10.0, -1.72720599, 0.127838001] : AIM-120C AMRAAM
+2026-12-06 22:59:08.091 | loadout3d                |   HP 4 wid=103 model=1988 slot=[-6.0, 1.10453105, 0.0865229964] : Tank 600gal
+2026-12-06 22:59:08.091 | loadout3d                |   HP 6 wid=103 model=1988 slot=[6.0, 1.10453105, 0.0865229964] : Tank 600gal
+2026-12-06 22:59:08.091 | loadout3d                |   HP 7 wid=159 model=2016 slot=[10.0, -1.72720599, 0.127838001] : AIM-120C AMRAAM
+2026-12-06 22:59:08.091 | loadout3d                |   HP 8 wid=159 model=2016 slot=[13.25, -3.70681906, 0.164210007] : AIM-120C AMRAAM
+2026-12-06 22:59:08.091 | loadout3d                |   HP 9 wid=159 model=2016 slot=[15.5211611, -2.89403009, 0.210897997] : AIM-120C AMRAAM
+2026-12-06 22:59:08.091 | loadout3d                |   HP11 wid=182 model=719 slot=[1.53898299, 10.133934, -2.44163299] : AN/AAQ-33 SNIPER
+2026-12-06 22:59:08.095 | loadout_limits           | classe indeterminee pour wid=492 ('20mm M61') : aucune limite rendue
+2026-12-06 22:59:08.234 | loadout3d                | weapons endpoint: sq_vu=8005 → squadron=trouvé aircraft=F-16 sq_stores_len=1000 stock=1000 ssd_idx=63 stock_max=51 rack_wids=300 seats=[0] hp=11 weapons=53 (50 dispo)
+2026-12-06 22:59:08.647 | loadout_limits           | classe indeterminee pour wid=492 ('20mm M61') : aucune limite rendue
+2026-12-06 22:59:09.361 | loadout3d                | crew_art vu=20006 seat=0 pilot=None patch=70001
+2026-12-06 22:59:10.463 | loadout3d                | weapons endpoint: sq_vu=8005 → squadron=trouvé aircraft=F-16 sq_stores_len=1000 stock=1000 ssd_idx=63 stock_max=51 rack_wids=300 seats=[0] hp=11 weapons=53 (50 dispo)
+2026-12-06 22:59:10.465 | loadout_limits           | classe indeterminee pour wid=492 ('20mm M61') : aucune limite rendue
+2026-12-06 22:59:11.446 | campaign_mods            | {'fpln': 0, 'loadout': 5, 'laser': 0, 'bullseye': 0, 'deletes': 0, 'packages': 0, 'squadron': 1} sig=<empreinte masquée>
+2026-12-06 22:59:11.462 | link16_fill              | package=0 (-0) buddies=0 (-0)
+2026-12-06 22:59:11.466 | radiomap_service         | radiomap path=C:\Falcon BMS 4.38\Data\Campaign\RadioMap.dat entries=1530 (campaigndir)
+2026-12-06 22:59:11.469 | radiomap_service         | radiomap path=C:\Falcon BMS 4.38\Data\Campaign\RadioMap.dat entries=1530 (campaigndir)
+2026-12-06 22:59:11.469 | package_comms            | tactical ch=6 primary=Mudhen 2 uhf=291.825
+2026-12-06 22:59:11.478 | dtc_render               | path=Rouge.ini n_stpt=24 n_lines=2 n_ppt=0 n_dpi=0 n_divert=0 n_sections=46 hash=94b67885
+2026-12-06 22:59:11.507 | ato_departure            | resolved=1/1
+2026-12-06 23:02:30.894 | campaign_mods            | {'fpln': 0, 'loadout': 5, 'laser': 0, 'bullseye': 0, 'deletes': 0, 'packages': 0, 'squadron': 1} sig=<empreinte masquée>
+2026-12-06 23:02:30.908 | link16_fill              | package=0 (-0) buddies=0 (-0)
+2026-12-06 23:02:30.912 | radiomap_service         | radiomap path=C:\Falcon BMS 4.38\Data\Campaign\RadioMap.dat entries=1530 (campaigndir)
+2026-12-06 23:02:30.914 | radiomap_service         | radiomap path=C:\Falcon BMS 4.38\Data\Campaign\RadioMap.dat entries=1530 (campaigndir)
+2026-12-06 23:02:30.914 | package_comms            | tactical ch=6 primary=Mudhen 2 uhf=291.825
+2026-12-06 23:02:30.923 | dtc_render               | path=Rouge.ini n_stpt=24 n_lines=2 n_ppt=0 n_dpi=0 n_divert=0 n_sections=46 hash=94b67885
+2026-12-06 23:02:31.011 | ato_departure            | resolved=1/1
+2026-12-06 23:20:59.804 | campaign_mods            | {'fpln': 0, 'loadout': 5, 'laser': 0, 'bullseye': 0, 'deletes': 0, 'packages': 0, 'squadron': 1} sig=<empreinte masquée>
+2026-12-06 23:20:59.820 | link16_fill              | package=0 (-0) buddies=0 (-0)
+2026-12-06 23:20:59.824 | radiomap_service         | radiomap path=C:\Falcon BMS 4.38\Data\Campaign\RadioMap.dat entries=1530 (campaigndir)
+2026-12-06 23:21:00.231 | ato_departure            | resolved=1/1
+2026-12-06 23:21:00.870 | radiomap_service         | radiomap path=C:\Falcon BMS 4.38\Data\Campaign\RadioMap.dat entries=1530 (campaigndir)
+2026-12-06 23:21:00.871 | package_comms            | tactical ch=6 primary=Mudhen 2 uhf=291.825
+2026-12-06 23:21:00.881 | dtc_render               | path=Rouge.ini n_stpt=24 n_lines=2 n_ppt=0 n_dpi=0 n_divert=0 n_sections=46 hash=94b67885
+2026-12-06 23:21:35.529 | campaign_mods            | {'fpln': 0, 'loadout': 5, 'laser': 0, 'bullseye': 0, 'deletes': 0, 'packages': 0, 'squadron': 1} sig=<empreinte masquée>
+2026-12-06 23:21:35.541 | link16_fill              | package=0 (-0) buddies=0 (-0)
+2026-12-06 23:21:35.545 | radiomap_service         | radiomap path=C:\Falcon BMS 4.38\Data\Campaign\RadioMap.dat entries=1530 (campaigndir)
+2026-12-06 23:21:35.548 | radiomap_service         | radiomap path=C:\Falcon BMS 4.38\Data\Campaign\RadioMap.dat entries=1530 (campaigndir)
+2026-12-06 23:21:35.548 | package_comms            | tactical ch=6 primary=Mudhen 2 uhf=291.825
+2026-12-06 23:21:35.556 | dtc_render               | path=Rouge.ini n_stpt=24 n_lines=2 n_ppt=0 n_dpi=0 n_divert=0 n_sections=46 hash=94b67885
+2026-12-06 23:21:35.662 | ato_departure            | resolved=1/1
