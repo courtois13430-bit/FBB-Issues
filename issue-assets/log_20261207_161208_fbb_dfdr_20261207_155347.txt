@@ -1,0 +1,1470 @@
+2026-12-07 15:53:47.708 | ========================================================================
+2026-12-07 15:53:47.708 | startup                  | FBB 1.107.0 — session 2026-12-07 15:53:47
+2026-12-07 15:53:47.709 | startup                  | Répertoire : C:\Users\thcab\AppData\Local\Programs\FBB\_internal
+2026-12-07 15:53:47.709 | startup                  | Python 3.14.5
+2026-12-07 15:53:47.709 | ========================================================================
+2026-12-07 15:53:47.710 | system                   | OS : Windows 11 10.0.26300, AMD64, 12 CPU, RAM 32 GB
+2026-12-07 15:53:47.723 | system                   | Machine : <masqué> / Intel64 Family 6 Model 165 Stepping 5, GenuineIntel
+2026-12-07 15:53:47.723 | registry                 | BMS baseDir : C:\Falcon BMS 4.38
+2026-12-07 15:53:47.723 | registry                 | BMS theater : Korea KTO  pilot : Rouge
+2026-12-07 15:53:48.033 | mc_state                 | module chargé — prédicat MC unique (#222)
+2026-12-07 15:53:51.339 | telemetry                | ping OK v1.107.0 Windows 11 canal=prod → HTTP 200
+2026-12-07 15:53:51.480 | parse_health             | Construction_TE.tac: records 8/8, bytes 6169/6169, rejects=0, exc=0, constr_err=0, first_desync=None
+2026-12-07 15:53:52.710 | dtc_mfd                  | event=read path=Rouge.ini mtime=2026-12-06 20:50:03 mfd=45/96
+2026-12-07 15:53:52.896 | bms_atc                  | 21 aérodromes avec marquage ATC dans C:\Falcon BMS 4.38\Data\Terrdata\ATC
+2026-12-07 15:53:57.101 | dtc_render               | path=Rouge.ini n_stpt=0 n_lines=2 n_ppt=0 n_dpi=0 n_divert=0 n_sections=0 hash=94b67885
+2026-12-07 15:53:57.142 | campaign_mods            | {'fpln': 0, 'loadout': 0, 'laser': 0, 'bullseye': 0, 'deletes': 0, 'packages': 0} sig=-
+2026-12-07 15:53:59.260 | dtc_mfd                  | event=read path=Rouge.ini mtime=2026-12-06 20:50:03 mfd=45/96
+2026-12-07 15:53:59.303 | swap_context             | origin=select_cam:latest cam='construction_te.tac' loaded=True err=''
+2026-12-07 15:53:59.713 | campaign_mods            | {'fpln': 0, 'loadout': 0, 'laser': 0, 'bullseye': 0, 'deletes': 0, 'packages': 0} sig=-
+2026-12-07 15:53:59.720 | dtc_render               | path=Rouge.ini n_stpt=0 n_lines=2 n_ppt=0 n_dpi=0 n_divert=0 n_sections=0 hash=94b67885
+2026-12-07 15:54:02.143 | campaign_mods            | {'fpln': 0, 'loadout': 0, 'laser': 0, 'bullseye': 0, 'deletes': 0, 'packages': 0} sig=-
+2026-12-07 15:54:02.149 | dtc_render               | path=Rouge.ini n_stpt=0 n_lines=2 n_ppt=0 n_dpi=0 n_divert=0 n_sections=0 hash=94b67885
+2026-12-07 15:54:38.660 | campaign_mods            | {'fpln': 0, 'loadout': 0, 'laser': 0, 'bullseye': 0, 'deletes': 0, 'packages': 0} sig=-
+2026-12-07 15:54:38.668 | dtc_render               | path=Rouge.ini n_stpt=0 n_lines=2 n_ppt=0 n_dpi=0 n_divert=0 n_sections=0 hash=94b67885
+2026-12-07 15:54:47.650 | ato_departure            | resolved=4/4
+2026-12-07 15:54:48.271 | ato_target               | index_built names=6006 memo=True
+2026-12-07 15:54:48.520 | radiomap_service         | radiomap path=C:\Falcon BMS 4.38\Data\Campaign\RadioMap.dat entries=1530 (campaigndir)
+2026-12-07 15:54:48.964 | ato_aircraft_details     | vu=20008 aircraft=4 details=4
+2026-12-07 15:54:48.969 | ato_aircraft_details     | vu=20007 aircraft=4 details=4
+2026-12-07 15:54:48.971 | ato_target               | resolved id=1109 target=Samedung Thermal Power Pant
+2026-12-07 15:54:49.000 | ato_aircraft_details     | vu=20006 aircraft=4 details=4
+2026-12-07 15:54:49.002 | ato_target               | resolved id=1109 target=Samedung Thermal Power Pant
+2026-12-07 15:54:49.003 | ato_aircraft_details     | vu=20009 aircraft=4 details=4
+2026-12-07 15:55:27.159 | campaign_mods            | {'fpln': 0, 'loadout': 0, 'laser': 0, 'bullseye': 0, 'deletes': 0, 'packages': 0} sig=-
+2026-12-07 15:55:27.167 | dtc_render               | path=Rouge.ini n_stpt=0 n_lines=2 n_ppt=0 n_dpi=0 n_divert=0 n_sections=0 hash=94b67885
+2026-12-07 15:55:30.459 | ato_departure            | resolved=4/4
+2026-12-07 15:55:30.461 | radiomap_service         | radiomap path=C:\Falcon BMS 4.38\Data\Campaign\RadioMap.dat entries=1530 (campaigndir)
+2026-12-07 15:55:30.463 | ato_aircraft_details     | vu=20008 aircraft=4 details=4
+2026-12-07 15:55:30.465 | ato_aircraft_details     | vu=20007 aircraft=4 details=4
+2026-12-07 15:55:30.466 | ato_target               | resolved id=1109 target=Samedung Thermal Power Pant
+2026-12-07 15:55:30.467 | ato_aircraft_details     | vu=20006 aircraft=4 details=4
+2026-12-07 15:55:30.468 | ato_target               | resolved id=1109 target=Samedung Thermal Power Pant
+2026-12-07 15:55:30.469 | ato_aircraft_details     | vu=20009 aircraft=4 details=4
+2026-12-07 15:55:49.006 | ato_departure            | resolved=4/4
+2026-12-07 15:55:49.402 | campaign_mods            | {'fpln': 0, 'loadout': 0, 'laser': 0, 'bullseye': 0, 'deletes': 0, 'packages': 0} sig=-
+2026-12-07 15:55:49.422 | link16_fill              | package=8 (-0) buddies=0 (-0)
+2026-12-07 15:55:50.286 | radiomap_service         | radiomap path=C:\Falcon BMS 4.38\Data\Campaign\RadioMap.dat entries=1530 (campaigndir)
+2026-12-07 15:55:52.155 | radiomap_service         | radiomap path=C:\Falcon BMS 4.38\Data\Campaign\RadioMap.dat entries=1530 (campaigndir)
+2026-12-07 15:55:52.155 | package_comms            | tactical ch=6 primary=Plasma 4 uhf=366.375
+2026-12-07 15:55:52.169 | dtc_render               | path=Rouge.ini n_stpt=24 n_lines=2 n_ppt=0 n_dpi=0 n_divert=0 n_sections=47 hash=94b67885
+2026-12-07 15:55:52.212 | campaign_mods            | {'fpln': 0, 'loadout': 0, 'laser': 0, 'bullseye': 0, 'deletes': 0, 'packages': 0} sig=-
+2026-12-07 15:55:52.230 | link16_fill              | package=8 (-0) buddies=0 (-0)
+2026-12-07 15:55:52.234 | radiomap_service         | radiomap path=C:\Falcon BMS 4.38\Data\Campaign\RadioMap.dat entries=1530 (campaigndir)
+2026-12-07 15:55:52.237 | radiomap_service         | radiomap path=C:\Falcon BMS 4.38\Data\Campaign\RadioMap.dat entries=1530 (campaigndir)
+2026-12-07 15:55:52.237 | package_comms            | tactical ch=6 primary=Plasma 4 uhf=366.375
+2026-12-07 15:55:52.246 | dtc_render               | path=Rouge.ini n_stpt=24 n_lines=2 n_ppt=0 n_dpi=0 n_divert=0 n_sections=47 hash=94b67885
+2026-12-07 15:55:52.322 | ato_departure            | resolved=4/4
+2026-12-07 15:55:54.846 | ato_departure            | resolved=4/4
+2026-12-07 15:55:54.861 | ato_departure            | resolved=4/4
+2026-12-07 15:55:55.251 | campaign_mods            | {'fpln': 0, 'loadout': 0, 'laser': 0, 'bullseye': 0, 'deletes': 0, 'packages': 0} sig=-
+2026-12-07 15:55:55.269 | link16_fill              | package=8 (-0) buddies=0 (-0)
+2026-12-07 15:55:55.273 | radiomap_service         | radiomap path=C:\Falcon BMS 4.38\Data\Campaign\RadioMap.dat entries=1530 (campaigndir)
+2026-12-07 15:55:55.276 | radiomap_service         | radiomap path=C:\Falcon BMS 4.38\Data\Campaign\RadioMap.dat entries=1530 (campaigndir)
+2026-12-07 15:55:55.276 | package_comms            | tactical ch=6 primary=Plasma 4 uhf=366.375
+2026-12-07 15:55:55.285 | dtc_render               | path=Rouge.ini n_stpt=24 n_lines=2 n_ppt=0 n_dpi=0 n_divert=0 n_sections=47 hash=94b67885
+2026-12-07 15:56:14.874 | campaign_mods            | {'fpln': 0, 'loadout': 0, 'laser': 0, 'bullseye': 0, 'deletes': 0, 'packages': 0} sig=-
+2026-12-07 15:56:14.892 | link16_fill              | package=8 (-0) buddies=0 (-0)
+2026-12-07 15:56:15.379 | radiomap_service         | radiomap path=C:\Falcon BMS 4.38\Data\Campaign\RadioMap.dat entries=1530 (campaigndir)
+2026-12-07 15:56:15.382 | radiomap_service         | radiomap path=C:\Falcon BMS 4.38\Data\Campaign\RadioMap.dat entries=1530 (campaigndir)
+2026-12-07 15:56:15.386 | radiomap_service         | radiomap path=C:\Falcon BMS 4.38\Data\Campaign\RadioMap.dat entries=1530 (campaigndir)
+2026-12-07 15:56:15.387 | package_comms            | tactical ch=6 primary=Plasma 4 uhf=366.375
+2026-12-07 15:56:15.397 | dtc_render               | path=Rouge.ini n_stpt=24 n_lines=2 n_ppt=0 n_dpi=0 n_divert=0 n_sections=47 hash=94b67885
+2026-12-07 15:56:15.404 | radiomap_service         | radiomap path=C:\Falcon BMS 4.38\Data\Campaign\RadioMap.dat entries=1530 (campaigndir)
+2026-12-07 15:56:15.404 | package_comms            | tactical ch=6 primary=Plasma 4 uhf=366.375
+2026-12-07 15:56:16.432 | campaign_overview        | objective_index loaded=5992
+2026-12-07 15:56:17.247 | campaign_overview        | built team=2 conditions=0 force_rows=7
+2026-12-07 15:56:17.264 | campaign_overview        | system_marks=0
+2026-12-07 15:56:18.520 | package_relevance        | package_routes pkg=1169 flights=4 routes=4 points=36
+2026-12-07 15:56:18.538 | friendly_ad_zone         | wps=1 buffer_nm=20.0 hull=24
+2026-12-07 15:56:18.693 | friendly_air_defense     | pkg=1169 ref=aoo sites=0 combat_wp=0 aoo_wp=1 covering=0 nearby=0 shown=0 blocked_cov=None sans_type=0 sans_portee=0 ppt_types=242 alt_ft=32000
+2026-12-07 15:56:19.250 | briefing_context         | package_overview flights=4 route_points=15 focus_points=5 unique_points=15
+2026-12-07 15:56:19.483 | campaign_mods            | {'fpln': 0, 'loadout': 0, 'laser': 0, 'bullseye': 0, 'deletes': 0, 'packages': 0} sig=-
+2026-12-07 15:56:19.508 | link16_fill              | package=8 (-0) buddies=0 (-0)
+2026-12-07 15:56:19.509 | link16_fill_apply        | 8 STN posés au stage LINK16
+2026-12-07 15:56:20.099 | link16_fill              | package=8 (-0) buddies=0 (-0)
+2026-12-07 15:56:20.114 | radiomap_service         | radiomap path=C:\Falcon BMS 4.38\Data\Campaign\RadioMap.dat entries=1530 (campaigndir)
+2026-12-07 15:56:20.124 | radiomap_service         | radiomap path=C:\Falcon BMS 4.38\Data\Campaign\RadioMap.dat entries=1530 (campaigndir)
+2026-12-07 15:56:20.124 | package_comms            | tactical ch=6 primary=Plasma 4 uhf=366.375
+2026-12-07 15:56:20.142 | dtc_render               | path=Rouge.ini n_stpt=24 n_lines=2 n_ppt=0 n_dpi=0 n_divert=0 n_sections=47 hash=94b67885
+2026-12-07 15:56:20.183 | link16_fill              | package=8 (-0) buddies=0 (-0)
+2026-12-07 15:56:20.203 | radiomap_service         | radiomap path=C:\Falcon BMS 4.38\Data\Campaign\RadioMap.dat entries=1530 (campaigndir)
+2026-12-07 15:56:20.211 | radiomap_service         | radiomap path=C:\Falcon BMS 4.38\Data\Campaign\RadioMap.dat entries=1530 (campaigndir)
+2026-12-07 15:56:20.212 | package_comms            | tactical ch=6 primary=Plasma 4 uhf=366.375
+2026-12-07 15:56:20.227 | dtc_render               | path=Rouge.ini n_stpt=24 n_lines=2 n_ppt=0 n_dpi=0 n_divert=0 n_sections=47 hash=94b67885
+2026-12-07 15:56:20.721 | package_relevance        | package_routes pkg=1169 flights=4 routes=4 points=36
+2026-12-07 15:56:20.732 | friendly_ad_zone         | wps=1 buffer_nm=20.0 hull=24
+2026-12-07 15:56:20.748 | friendly_air_defense     | pkg=1169 ref=aoo sites=0 combat_wp=0 aoo_wp=1 covering=0 nearby=0 shown=0 blocked_cov=None sans_type=0 sans_portee=0 ppt_types=242 alt_ft=32000
+2026-12-07 15:56:21.065 | airport_diagrams         | taxi surfaces=66 terrains en raster | repli K-NN : 21 sans mesh CT30, 0 sous-couvrants
+2026-12-07 15:56:21.065 | airport_diagrams         |   sans CT30 : Gumi Highway Strip, Haeju Airstrip, Hyangsan Airstrip, Kangdong Airstrip, Kilchu Airstrip, Kuktong Airbase, Kwaksan Airbase, Manpo Airbase, Mirim Airport, Okpyongni Highwaystrip, Panghyon Highwaystrip South, Pyongyang Elite Airstrip, Sangwon Highwaystrip, Singal Highway Strip, Songwhan Highway Strip, Sugamni Airbase, Tanchon Airstrip, Yeongju Highway Strip, Yonghung Highwaystrip, Yonpo Airbase, ZYSQ
+2026-12-07 15:56:21.814 | package_relevance        | package_routes pkg=1169 flights=4 routes=4 points=36
+2026-12-07 15:56:21.816 | friendly_ad_zone         | wps=1 buffer_nm=20.0 hull=24
+2026-12-07 15:56:21.826 | friendly_air_defense     | pkg=1169 ref=aoo sites=0 combat_wp=0 aoo_wp=1 covering=0 nearby=0 shown=0 blocked_cov=None sans_type=0 sans_portee=0 ppt_types=242 alt_ft=32000
+2026-12-07 15:56:30.925 | campaign_mods            | {'fpln': 0, 'loadout': 0, 'laser': 0, 'bullseye': 0, 'deletes': 0, 'packages': 0} sig=-
+2026-12-07 15:56:30.950 | link16_fill              | package=8 (-0) buddies=0 (-0)
+2026-12-07 15:56:30.955 | radiomap_service         | radiomap path=C:\Falcon BMS 4.38\Data\Campaign\RadioMap.dat entries=1530 (campaigndir)
+2026-12-07 15:56:30.958 | radiomap_service         | radiomap path=C:\Falcon BMS 4.38\Data\Campaign\RadioMap.dat entries=1530 (campaigndir)
+2026-12-07 15:56:30.959 | package_comms            | tactical ch=6 primary=Plasma 4 uhf=366.375
+2026-12-07 15:56:30.967 | dtc_render               | path=Rouge.ini n_stpt=24 n_lines=2 n_ppt=0 n_dpi=0 n_divert=0 n_sections=47 hash=94b67885
+2026-12-07 15:56:31.022 | ato_departure            | resolved=4/4
+2026-12-07 15:57:34.372 | campaign_mods            | {'fpln': 0, 'loadout': 0, 'laser': 0, 'bullseye': 0, 'deletes': 0, 'packages': 0} sig=-
+2026-12-07 15:57:34.386 | link16_fill              | package=8 (-0) buddies=0 (-0)
+2026-12-07 15:57:34.390 | radiomap_service         | radiomap path=C:\Falcon BMS 4.38\Data\Campaign\RadioMap.dat entries=1530 (campaigndir)
+2026-12-07 15:57:35.138 | ato_departure            | resolved=4/4
+2026-12-07 15:57:35.384 | radiomap_service         | radiomap path=C:\Falcon BMS 4.38\Data\Campaign\RadioMap.dat entries=1530 (campaigndir)
+2026-12-07 15:57:35.384 | package_comms            | tactical ch=6 primary=Plasma 4 uhf=366.375
+2026-12-07 15:57:35.394 | dtc_render               | path=Rouge.ini n_stpt=24 n_lines=2 n_ppt=0 n_dpi=0 n_divert=0 n_sections=47 hash=94b67885
+2026-12-07 15:57:36.156 | parse_health             | Construction_TE.tac: records 11/11, bytes 8580/8580, rejects=0, exc=0, constr_err=0, first_desync=None
+2026-12-07 15:57:36.266 | dtc_mfd                  | event=read path=Rouge.ini mtime=2026-12-06 20:50:03 mfd=45/96
+2026-12-07 15:57:36.313 | swap_context             | origin=select_cam:latest cam='construction_te.tac' loaded=True err=''
+2026-12-07 15:57:36.327 | ato_departure            | resolved=4/4
+2026-12-07 15:57:36.366 | ato_departure            | resolved=4/4
+2026-12-07 15:57:36.723 | campaign_mods            | {'fpln': 0, 'loadout': 0, 'laser': 0, 'bullseye': 0, 'deletes': 0, 'packages': 0} sig=-
+2026-12-07 15:57:36.926 | link16_fill              | package=8 (-0) buddies=0 (-0)
+2026-12-07 15:57:36.931 | radiomap_service         | radiomap path=C:\Falcon BMS 4.38\Data\Campaign\RadioMap.dat entries=1530 (campaigndir)
+2026-12-07 15:57:36.931 | mission_support          | awacs: bms nearest vu=20010
+2026-12-07 15:57:36.937 | radiomap_service         | radiomap path=C:\Falcon BMS 4.38\Data\Campaign\RadioMap.dat entries=1530 (campaigndir)
+2026-12-07 15:57:36.938 | package_comms            | tactical ch=6 primary=Plasma 4 uhf=366.375
+2026-12-07 15:57:36.947 | dtc_render               | path=Rouge.ini n_stpt=24 n_lines=2 n_ppt=0 n_dpi=0 n_divert=0 n_sections=48 hash=94b67885
+2026-12-07 15:57:38.109 | dtc_mfd                  | event=read path=Rouge.ini mtime=2026-12-06 20:50:03 mfd=45/96
+2026-12-07 15:57:38.161 | swap_context             | origin=select_cam:latest cam='construction_te.tac' loaded=True err=''
+2026-12-07 15:57:38.171 | ato_departure            | resolved=4/4
+2026-12-07 15:57:38.203 | ato_departure            | resolved=4/4
+2026-12-07 15:57:38.569 | campaign_mods            | {'fpln': 0, 'loadout': 0, 'laser': 0, 'bullseye': 0, 'deletes': 0, 'packages': 0} sig=-
+2026-12-07 15:57:38.587 | link16_fill              | package=8 (-0) buddies=0 (-0)
+2026-12-07 15:57:38.595 | radiomap_service         | radiomap path=C:\Falcon BMS 4.38\Data\Campaign\RadioMap.dat entries=1530 (campaigndir)
+2026-12-07 15:57:38.595 | mission_support          | awacs: bms nearest vu=20010
+2026-12-07 15:57:38.598 | radiomap_service         | radiomap path=C:\Falcon BMS 4.38\Data\Campaign\RadioMap.dat entries=1530 (campaigndir)
+2026-12-07 15:57:38.598 | package_comms            | tactical ch=6 primary=Plasma 4 uhf=366.375
+2026-12-07 15:57:38.615 | dtc_render               | path=Rouge.ini n_stpt=24 n_lines=2 n_ppt=0 n_dpi=0 n_divert=0 n_sections=48 hash=94b67885
+2026-12-07 15:57:41.931 | campaign_mods            | {'fpln': 0, 'loadout': 0, 'laser': 0, 'bullseye': 0, 'deletes': 0, 'packages': 0} sig=-
+2026-12-07 15:57:41.947 | link16_fill              | package=8 (-0) buddies=0 (-0)
+2026-12-07 15:57:41.951 | radiomap_service         | radiomap path=C:\Falcon BMS 4.38\Data\Campaign\RadioMap.dat entries=1530 (campaigndir)
+2026-12-07 15:57:41.952 | mission_support          | awacs: bms nearest vu=20010
+2026-12-07 15:57:41.954 | radiomap_service         | radiomap path=C:\Falcon BMS 4.38\Data\Campaign\RadioMap.dat entries=1530 (campaigndir)
+2026-12-07 15:57:41.954 | package_comms            | tactical ch=6 primary=Plasma 4 uhf=366.375
+2026-12-07 15:57:41.968 | dtc_render               | path=Rouge.ini n_stpt=24 n_lines=2 n_ppt=0 n_dpi=0 n_divert=0 n_sections=48 hash=94b67885
+2026-12-07 15:57:42.218 | radiomap_service         | radiomap path=C:\Falcon BMS 4.38\Data\Campaign\RadioMap.dat entries=1530 (campaigndir)
+2026-12-07 15:57:42.219 | mission_support          | awacs: bms nearest vu=20010
+2026-12-07 15:57:42.224 | radiomap_service         | radiomap path=C:\Falcon BMS 4.38\Data\Campaign\RadioMap.dat entries=1530 (campaigndir)
+2026-12-07 15:57:42.225 | package_comms            | tactical ch=6 primary=Plasma 4 uhf=366.375
+2026-12-07 15:57:42.867 | campaign_overview        | objective_index loaded=5992
+2026-12-07 15:57:42.977 | airport_diagrams         | taxi surfaces=66 terrains en raster | repli K-NN : 21 sans mesh CT30, 0 sous-couvrants
+2026-12-07 15:57:42.979 | airport_diagrams         |   sans CT30 : Gumi Highway Strip, Haeju Airstrip, Hyangsan Airstrip, Kangdong Airstrip, Kilchu Airstrip, Kuktong Airbase, Kwaksan Airbase, Manpo Airbase, Mirim Airport, Okpyongni Highwaystrip, Panghyon Highwaystrip South, Pyongyang Elite Airstrip, Sangwon Highwaystrip, Singal Highway Strip, Songwhan Highway Strip, Sugamni Airbase, Tanchon Airstrip, Yeongju Highway Strip, Yonghung Highwaystrip, Yonpo Airbase, ZYSQ
+2026-12-07 15:57:43.269 | campaign_overview        | built team=2 conditions=0 force_rows=7
+2026-12-07 15:57:43.273 | campaign_overview        | system_marks=0
+2026-12-07 15:57:43.314 | package_relevance        | package_routes pkg=1169 flights=4 routes=4 points=36
+2026-12-07 15:57:43.385 | friendly_ad_zone         | wps=1 buffer_nm=20.0 hull=24
+2026-12-07 15:57:43.425 | friendly_air_defense     | pkg=1169 ref=aoo sites=0 combat_wp=0 aoo_wp=1 covering=0 nearby=0 shown=0 blocked_cov=None sans_type=0 sans_portee=0 ppt_types=242 alt_ft=32000
+2026-12-07 15:57:43.444 | mission_support          | awacs: bms nearest vu=20010
+2026-12-07 15:57:43.619 | briefing_context         | package_overview flights=4 route_points=15 focus_points=5 unique_points=15
+2026-12-07 15:57:44.048 | campaign_mods            | {'fpln': 0, 'loadout': 0, 'laser': 0, 'bullseye': 0, 'deletes': 0, 'packages': 0} sig=-
+2026-12-07 15:58:16.980 | loadout3d                | scene unit_ct=294 veh_ct=2464 ac_model=1909 (F-16CM-52) slots=11 stores=12 seat=0
+2026-12-07 15:58:16.980 | loadout3d                |   HP 0 wid=492 model=None slot=None : 20mm M61
+2026-12-07 15:58:16.980 | loadout3d                |   HP 1 wid=158 model=1690 slot=[-15.5211611, -2.89403009, 0.210897997] : AIM-120B AMRAAM
+2026-12-07 15:58:16.980 | loadout3d                |   HP 2 wid=159 model=2016 slot=[-13.25, -3.70681906, 0.164210007] : AIM-120C AMRAAM
+2026-12-07 15:58:16.980 | loadout3d                |   HP 3 wid=296 model=1448 slot=[-10.0, -1.72720599, 0.127838001] : GBU-31(v)1/B /HE
+2026-12-07 15:58:16.981 | loadout3d                |   HP 4 wid=93 model=1380 slot=[-6.0, 1.10453105, 0.0865229964] : Tank 370gal
+2026-12-07 15:58:16.981 | loadout3d                |   HP 5 wid=189 model=1546 slot=[0.0, 1.08500099, -2.62065101] : AN/ALQ-184
+2026-12-07 15:58:16.981 | loadout3d                |   HP 6 wid=93 model=1380 slot=[6.0, 1.10453105, 0.0865229964] : Tank 370gal
+2026-12-07 15:58:16.981 | loadout3d                |   HP 7 wid=296 model=1448 slot=[10.0, -1.72720599, 0.127838001] : GBU-31(v)1/B /HE
+2026-12-07 15:58:16.981 | loadout3d                |   HP 8 wid=159 model=2016 slot=[13.25, -3.70681906, 0.164210007] : AIM-120C AMRAAM
+2026-12-07 15:58:16.981 | loadout3d                |   HP 9 wid=158 model=1690 slot=[15.5211611, -2.89403009, 0.210897997] : AIM-120B AMRAAM
+2026-12-07 15:58:16.981 | loadout3d                |   HP10 wid=179 model=971 slot=[-1.53898299, 10.133934, -2.44163299] : AN/AAQ-13 NAVPOD
+2026-12-07 15:58:16.981 | loadout3d                |   HP11 wid=182 model=719 slot=[1.53898299, 10.133934, -2.44163299] : AN/AAQ-33 SNIPER
+2026-12-07 15:58:17.159 | campaign_mods            | {'fpln': 0, 'loadout': 0, 'laser': 0, 'bullseye': 0, 'deletes': 0, 'packages': 0} sig=-
+2026-12-07 15:58:17.259 | loadout_limits           | classe indeterminee pour wid=492 ('20mm M61') : aucune limite rendue
+2026-12-07 15:58:17.271 | link16_fill              | package=8 (-0) buddies=0 (-0)
+2026-12-07 15:58:17.282 | radiomap_service         | radiomap path=C:\Falcon BMS 4.38\Data\Campaign\RadioMap.dat entries=1530 (campaigndir)
+2026-12-07 15:58:17.283 | mission_support          | awacs: bms nearest vu=20010
+2026-12-07 15:58:17.395 | radiomap_service         | radiomap path=C:\Falcon BMS 4.38\Data\Campaign\RadioMap.dat entries=1530 (campaigndir)
+2026-12-07 15:58:17.398 | package_comms            | tactical ch=6 primary=Plasma 4 uhf=366.375
+2026-12-07 15:58:17.468 | dtc_render               | path=Rouge.ini n_stpt=24 n_lines=2 n_ppt=0 n_dpi=0 n_divert=0 n_sections=48 hash=94b67885
+2026-12-07 15:58:18.003 | loadout3d                | crew_art vu=20006 seat=0 pilot=None patch=70001
+2026-12-07 15:58:19.922 | loadout3d                | _str_compat: aircraft=F-16 C:\Falcon BMS 4.38\Data\Campaign → 24 WIDs, 24/26 fichiers .str
+2026-12-07 15:58:19.936 | loadout3d                | _bmsrack_stations: C:\Falcon BMS 4.38\Data\Terrdata\objects\BmsRack.dat → 300 WIDs
+2026-12-07 15:58:19.977 | loadout3d                | _ssd_stores: C:\Falcon BMS 4.38\Data\Terrdata\objects\Falcon4_SSD.xml → 111 SSD
+2026-12-07 15:58:20.624 | loadout3d                | weapons endpoint: sq_vu=8005 → squadron=trouvé aircraft=F-16 sq_stores_len=1000 stock=1000 ssd_idx=63 stock_max=51 rack_wids=300 seats=[0] hp=11 weapons=54 (51 dispo)
+2026-12-07 15:58:20.626 | loadout_limits           | classe indeterminee pour wid=492 ('20mm M61') : aucune limite rendue
+2026-12-07 15:58:20.830 | loadout_laser            | package=1169 laser_flights=1 my_code=1688
+2026-12-07 15:58:20.831 | loadout_laser_dtc        | LaserTGP=1688 staged=1
+2026-12-07 15:58:20.832 | loadout_laser_dtc        | LaserST=40 staged=1
+2026-12-07 15:58:42.213 | loadout3d                | scene unit_ct=294 veh_ct=2464 ac_model=1909 (F-16CM-52) slots=11 stores=12 seat=0
+2026-12-07 15:58:42.213 | loadout3d                |   HP 0 wid=492 model=None slot=None : 20mm M61
+2026-12-07 15:58:42.213 | loadout3d                |   HP 1 wid=158 model=1690 slot=[-15.5211611, -2.89403009, 0.210897997] : AIM-120B AMRAAM
+2026-12-07 15:58:42.213 | loadout3d                |   HP 2 wid=159 model=2016 slot=[-13.25, -3.70681906, 0.164210007] : AIM-120C AMRAAM
+2026-12-07 15:58:42.214 | loadout3d                |   HP 3 wid=296 model=1448 slot=[-10.0, -1.72720599, 0.127838001] : GBU-31(v)1/B /HE
+2026-12-07 15:58:42.214 | loadout3d                |   HP 4 wid=93 model=1380 slot=[-6.0, 1.10453105, 0.0865229964] : Tank 370gal
+2026-12-07 15:58:42.214 | loadout3d                |   HP 5 wid=189 model=1546 slot=[0.0, 1.08500099, -2.62065101] : AN/ALQ-184
+2026-12-07 15:58:42.214 | loadout3d                |   HP 6 wid=93 model=1380 slot=[6.0, 1.10453105, 0.0865229964] : Tank 370gal
+2026-12-07 15:58:42.214 | loadout3d                |   HP 7 wid=296 model=1448 slot=[10.0, -1.72720599, 0.127838001] : GBU-31(v)1/B /HE
+2026-12-07 15:58:42.214 | loadout3d                |   HP 8 wid=159 model=2016 slot=[13.25, -3.70681906, 0.164210007] : AIM-120C AMRAAM
+2026-12-07 15:58:42.214 | loadout3d                |   HP 9 wid=158 model=1690 slot=[15.5211611, -2.89403009, 0.210897997] : AIM-120B AMRAAM
+2026-12-07 15:58:42.214 | loadout3d                |   HP10 wid=179 model=971 slot=[-1.53898299, 10.133934, -2.44163299] : AN/AAQ-13 NAVPOD
+2026-12-07 15:58:42.214 | loadout3d                |   HP11 wid=182 model=719 slot=[1.53898299, 10.133934, -2.44163299] : AN/AAQ-33 SNIPER
+2026-12-07 15:58:42.220 | loadout_limits           | classe indeterminee pour wid=492 ('20mm M61') : aucune limite rendue
+2026-12-07 15:58:42.429 | loadout3d                | crew_art vu=20006 seat=0 pilot=None patch=70001
+2026-12-07 15:58:43.459 | loadout3d                | weapons endpoint: sq_vu=8005 → squadron=trouvé aircraft=F-16 sq_stores_len=1000 stock=1000 ssd_idx=63 stock_max=51 rack_wids=300 seats=[0] hp=11 weapons=54 (51 dispo)
+2026-12-07 15:58:43.461 | loadout_limits           | classe indeterminee pour wid=492 ('20mm M61') : aucune limite rendue
+2026-12-07 15:58:43.715 | loadout_laser            | package=1169 laser_flights=1 my_code=1688
+2026-12-07 15:58:43.716 | loadout_laser_dtc        | LaserTGP=1688 staged=1
+2026-12-07 15:58:43.716 | loadout_laser_dtc        | LaserST=40 staged=1
+2026-12-07 15:59:06.959 | loadout3d                | set_weapon: vu=20006 seats=[0] hp=1 wid=0 count=0 (PENDING, non écrit sur disque)
+2026-12-07 15:59:06.971 | loadout_laser            | package=1169 laser_flights=1 my_code=1688
+2026-12-07 15:59:06.972 | loadout_laser_dtc        | LaserTGP=1688 staged=1
+2026-12-07 15:59:06.972 | loadout_laser_dtc        | LaserST=40 staged=1
+2026-12-07 15:59:10.529 | loadout3d                | set_weapon: vu=20006 seats=[0] hp=1 wid=158 count=1 (PENDING, non écrit sur disque)
+2026-12-07 15:59:10.539 | loadout_laser            | package=1169 laser_flights=1 my_code=1688
+2026-12-07 15:59:10.540 | loadout_laser_dtc        | LaserTGP=1688 staged=1
+2026-12-07 15:59:10.540 | loadout_laser_dtc        | LaserST=40 staged=1
+2026-12-07 15:59:13.260 | loadout3d                | set_weapon: vu=20006 seats=[0] hp=1 wid=0 count=0 (PENDING, non écrit sur disque)
+2026-12-07 15:59:13.269 | loadout_laser            | package=1169 laser_flights=1 my_code=1688
+2026-12-07 15:59:13.269 | loadout_laser_dtc        | LaserTGP=1688 staged=1
+2026-12-07 15:59:13.269 | loadout_laser_dtc        | LaserST=40 staged=1
+2026-12-07 15:59:15.802 | loadout3d                | set_weapon: vu=20006 seats=[0] hp=1 wid=158 count=1 (PENDING, non écrit sur disque)
+2026-12-07 15:59:15.810 | loadout_laser            | package=1169 laser_flights=1 my_code=1688
+2026-12-07 15:59:15.811 | loadout_laser_dtc        | LaserTGP=1688 staged=1
+2026-12-07 15:59:15.811 | loadout_laser_dtc        | LaserST=40 staged=1
+2026-12-07 15:59:20.451 | loadout_laser            | package=1169 laser_flights=1 my_code=1688
+2026-12-07 15:59:20.452 | loadout_laser_dtc        | LaserTGP=1688 staged=1
+2026-12-07 15:59:20.452 | loadout_laser_dtc        | LaserST=40 staged=1
+2026-12-07 15:59:20.453 | loadout_weapon_dtc       | validated_fields=0 stage_sections=8
+2026-12-07 15:59:20.453 | loadout3d                | validate wpn_f: vu=None seats=None → 1 avion(s)
+2026-12-07 15:59:20.472 | loadout_laser            | package=1169 laser_flights=1 my_code=1688
+2026-12-07 15:59:20.473 | loadout_laser_dtc        | LaserTGP=1688 staged=1
+2026-12-07 15:59:20.474 | loadout_laser_dtc        | LaserST=40 staged=1
+2026-12-07 15:59:20.480 | loadout_laser            | package=1169 laser_flights=1 my_code=1688
+2026-12-07 15:59:20.512 | loadout3d                | scene unit_ct=294 veh_ct=2464 ac_model=1909 (F-16CM-52) slots=11 stores=12 seat=0
+2026-12-07 15:59:20.512 | loadout3d                |   HP 0 wid=492 model=None slot=None : 20mm M61
+2026-12-07 15:59:20.513 | loadout3d                |   HP 1 wid=158 model=1690 slot=[-15.5211611, -2.89403009, 0.210897997] : AIM-120B AMRAAM
+2026-12-07 15:59:20.513 | loadout3d                |   HP 2 wid=159 model=2016 slot=[-13.25, -3.70681906, 0.164210007] : AIM-120C AMRAAM
+2026-12-07 15:59:20.513 | loadout3d                |   HP 3 wid=296 model=1448 slot=[-10.0, -1.72720599, 0.127838001] : GBU-31(v)1/B /HE
+2026-12-07 15:59:20.513 | loadout3d                |   HP 4 wid=93 model=1380 slot=[-6.0, 1.10453105, 0.0865229964] : Tank 370gal
+2026-12-07 15:59:20.513 | loadout3d                |   HP 5 wid=189 model=1546 slot=[0.0, 1.08500099, -2.62065101] : AN/ALQ-184
+2026-12-07 15:59:20.513 | loadout3d                |   HP 6 wid=93 model=1380 slot=[6.0, 1.10453105, 0.0865229964] : Tank 370gal
+2026-12-07 15:59:20.513 | loadout3d                |   HP 7 wid=296 model=1448 slot=[10.0, -1.72720599, 0.127838001] : GBU-31(v)1/B /HE
+2026-12-07 15:59:20.513 | loadout3d                |   HP 8 wid=159 model=2016 slot=[13.25, -3.70681906, 0.164210007] : AIM-120C AMRAAM
+2026-12-07 15:59:20.513 | loadout3d                |   HP 9 wid=158 model=1690 slot=[15.5211611, -2.89403009, 0.210897997] : AIM-120B AMRAAM
+2026-12-07 15:59:20.513 | loadout3d                |   HP10 wid=179 model=971 slot=[-1.53898299, 10.133934, -2.44163299] : AN/AAQ-13 NAVPOD
+2026-12-07 15:59:20.513 | loadout3d                |   HP11 wid=182 model=719 slot=[1.53898299, 10.133934, -2.44163299] : AN/AAQ-33 SNIPER
+2026-12-07 15:59:20.517 | loadout_limits           | classe indeterminee pour wid=492 ('20mm M61') : aucune limite rendue
+2026-12-07 15:59:20.723 | loadout3d                | crew_art vu=20006 seat=0 pilot=None patch=70001
+2026-12-07 15:59:20.739 | loadout3d                | scene unit_ct=294 veh_ct=2464 ac_model=1909 (F-16CM-52) slots=11 stores=12 seat=0
+2026-12-07 15:59:20.739 | loadout3d                |   HP 0 wid=492 model=None slot=None : 20mm M61
+2026-12-07 15:59:20.739 | loadout3d                |   HP 1 wid=158 model=1690 slot=[-15.5211611, -2.89403009, 0.210897997] : AIM-120B AMRAAM
+2026-12-07 15:59:20.740 | loadout3d                |   HP 2 wid=159 model=2016 slot=[-13.25, -3.70681906, 0.164210007] : AIM-120C AMRAAM
+2026-12-07 15:59:20.740 | loadout3d                |   HP 3 wid=296 model=1448 slot=[-10.0, -1.72720599, 0.127838001] : GBU-31(v)1/B /HE
+2026-12-07 15:59:20.740 | loadout3d                |   HP 4 wid=93 model=1380 slot=[-6.0, 1.10453105, 0.0865229964] : Tank 370gal
+2026-12-07 15:59:20.740 | loadout3d                |   HP 5 wid=189 model=1546 slot=[0.0, 1.08500099, -2.62065101] : AN/ALQ-184
+2026-12-07 15:59:20.740 | loadout3d                |   HP 6 wid=93 model=1380 slot=[6.0, 1.10453105, 0.0865229964] : Tank 370gal
+2026-12-07 15:59:20.740 | loadout3d                |   HP 7 wid=296 model=1448 slot=[10.0, -1.72720599, 0.127838001] : GBU-31(v)1/B /HE
+2026-12-07 15:59:20.740 | loadout3d                |   HP 8 wid=159 model=2016 slot=[13.25, -3.70681906, 0.164210007] : AIM-120C AMRAAM
+2026-12-07 15:59:20.740 | loadout3d                |   HP 9 wid=158 model=1690 slot=[15.5211611, -2.89403009, 0.210897997] : AIM-120B AMRAAM
+2026-12-07 15:59:20.740 | loadout3d                |   HP10 wid=179 model=971 slot=[-1.53898299, 10.133934, -2.44163299] : AN/AAQ-13 NAVPOD
+2026-12-07 15:59:20.740 | loadout3d                |   HP11 wid=182 model=719 slot=[1.53898299, 10.133934, -2.44163299] : AN/AAQ-33 SNIPER
+2026-12-07 15:59:20.744 | loadout_limits           | classe indeterminee pour wid=492 ('20mm M61') : aucune limite rendue
+2026-12-07 15:59:20.948 | campaign_mods            | {'fpln': 0, 'loadout': 0, 'laser': 0, 'bullseye': 0, 'deletes': 0, 'packages': 0} sig=-
+2026-12-07 15:59:20.960 | loadout3d                | crew_art vu=20006 seat=0 pilot=None patch=70001
+2026-12-07 15:59:20.961 | campaign_mods            | {'fpln': 0, 'loadout': 0, 'laser': 0, 'bullseye': 0, 'deletes': 0, 'packages': 0} sig=-
+2026-12-07 15:59:21.184 | link16_fill              | package=8 (-0) buddies=0 (-0)
+2026-12-07 15:59:21.192 | radiomap_service         | radiomap path=C:\Falcon BMS 4.38\Data\Campaign\RadioMap.dat entries=1530 (campaigndir)
+2026-12-07 15:59:21.193 | mission_support          | awacs: bms nearest vu=20010
+2026-12-07 15:59:21.197 | radiomap_service         | radiomap path=C:\Falcon BMS 4.38\Data\Campaign\RadioMap.dat entries=1530 (campaigndir)
+2026-12-07 15:59:21.197 | package_comms            | tactical ch=6 primary=Plasma 4 uhf=366.375
+2026-12-07 15:59:21.209 | dtc_render               | path=Rouge.ini n_stpt=24 n_lines=2 n_ppt=0 n_dpi=0 n_divert=0 n_sections=48 hash=94b67885
+2026-12-07 15:59:21.240 | link16_fill              | package=8 (-0) buddies=0 (-0)
+2026-12-07 15:59:21.248 | radiomap_service         | radiomap path=C:\Falcon BMS 4.38\Data\Campaign\RadioMap.dat entries=1530 (campaigndir)
+2026-12-07 15:59:21.249 | mission_support          | awacs: bms nearest vu=20010
+2026-12-07 15:59:21.252 | radiomap_service         | radiomap path=C:\Falcon BMS 4.38\Data\Campaign\RadioMap.dat entries=1530 (campaigndir)
+2026-12-07 15:59:21.252 | package_comms            | tactical ch=6 primary=Plasma 4 uhf=366.375
+2026-12-07 15:59:21.264 | dtc_render               | path=Rouge.ini n_stpt=24 n_lines=2 n_ppt=0 n_dpi=0 n_divert=0 n_sections=48 hash=94b67885
+2026-12-07 15:59:21.294 | loadout3d                | weapons endpoint: sq_vu=8005 → squadron=trouvé aircraft=F-16 sq_stores_len=1000 stock=1000 ssd_idx=63 stock_max=51 rack_wids=300 seats=[0] hp=11 weapons=54 (51 dispo)
+2026-12-07 15:59:21.297 | loadout_limits           | classe indeterminee pour wid=492 ('20mm M61') : aucune limite rendue
+2026-12-07 15:59:21.583 | loadout3d                | weapons endpoint: sq_vu=8005 → squadron=trouvé aircraft=F-16 sq_stores_len=1000 stock=1000 ssd_idx=63 stock_max=51 rack_wids=300 seats=[0] hp=11 weapons=54 (51 dispo)
+2026-12-07 15:59:21.585 | loadout_limits           | classe indeterminee pour wid=492 ('20mm M61') : aucune limite rendue
+2026-12-07 15:59:22.863 | loadout3d                | set_weapon: vu=20006 seats=[0] hp=1 wid=0 count=0 (PENDING, non écrit sur disque)
+2026-12-07 15:59:22.870 | loadout_laser            | package=1169 laser_flights=1 my_code=1688
+2026-12-07 15:59:22.870 | loadout_laser_dtc        | LaserTGP=1688 staged=1
+2026-12-07 15:59:22.870 | loadout_laser_dtc        | LaserST=40 staged=1
+2026-12-07 15:59:23.113 | loadout3d                | set_weapon: vu=20006 seats=[0] hp=1 wid=158 count=1 (PENDING, non écrit sur disque)
+2026-12-07 15:59:23.120 | loadout_laser            | package=1169 laser_flights=1 my_code=1688
+2026-12-07 15:59:23.121 | loadout_laser_dtc        | LaserTGP=1688 staged=1
+2026-12-07 15:59:23.121 | loadout_laser_dtc        | LaserST=40 staged=1
+2026-12-07 15:59:47.244 | loadout3d                | set_weapon: vu=20006 seats=[0] hp=1 wid=0 count=0 (PENDING, non écrit sur disque)
+2026-12-07 15:59:47.252 | loadout_laser            | package=1169 laser_flights=1 my_code=1688
+2026-12-07 15:59:47.252 | loadout_laser_dtc        | LaserTGP=1688 staged=1
+2026-12-07 15:59:47.252 | loadout_laser_dtc        | LaserST=40 staged=1
+2026-12-07 15:59:49.154 | loadout3d                | set_weapon: vu=20006 seats=[0] hp=1 wid=158 count=1 (PENDING, non écrit sur disque)
+2026-12-07 15:59:49.163 | loadout_laser            | package=1169 laser_flights=1 my_code=1688
+2026-12-07 15:59:49.164 | loadout_laser_dtc        | LaserTGP=1688 staged=1
+2026-12-07 15:59:49.164 | loadout_laser_dtc        | LaserST=40 staged=1
+2026-12-07 15:59:49.853 | loadout3d                | set_weapon: vu=20006 seats=[0] hp=1 wid=0 count=0 (PENDING, non écrit sur disque)
+2026-12-07 15:59:49.860 | loadout_laser            | package=1169 laser_flights=1 my_code=1688
+2026-12-07 15:59:49.860 | loadout_laser_dtc        | LaserTGP=1688 staged=1
+2026-12-07 15:59:49.861 | loadout_laser_dtc        | LaserST=40 staged=1
+2026-12-07 15:59:50.081 | loadout3d                | set_weapon: vu=20006 seats=[0] hp=1 wid=158 count=1 (PENDING, non écrit sur disque)
+2026-12-07 15:59:50.089 | loadout_laser            | package=1169 laser_flights=1 my_code=1688
+2026-12-07 15:59:50.090 | loadout_laser_dtc        | LaserTGP=1688 staged=1
+2026-12-07 15:59:50.090 | loadout_laser_dtc        | LaserST=40 staged=1
+2026-12-07 15:59:54.675 | loadout3d                | set_weapon: vu=20006 seats=[0] hp=1 wid=174 count=1 (PENDING, non écrit sur disque)
+2026-12-07 15:59:54.859 | loadout_laser            | package=1169 laser_flights=1 my_code=1688
+2026-12-07 15:59:54.860 | loadout_laser_dtc        | LaserTGP=1688 staged=1
+2026-12-07 15:59:54.860 | loadout_laser_dtc        | LaserST=40 staged=1
+2026-12-07 15:59:55.345 | loadout3d                | set_weapon: vu=20006 seats=[0] hp=1 wid=0 count=0 (PENDING, non écrit sur disque)
+2026-12-07 15:59:55.353 | loadout_laser            | package=1169 laser_flights=1 my_code=1688
+2026-12-07 15:59:55.353 | loadout_laser_dtc        | LaserTGP=1688 staged=1
+2026-12-07 15:59:55.353 | loadout_laser_dtc        | LaserST=40 staged=1
+2026-12-07 15:59:56.783 | loadout3d                | set_weapon: vu=20006 seats=[0] hp=1 wid=174 count=1 (PENDING, non écrit sur disque)
+2026-12-07 15:59:56.790 | loadout_laser            | package=1169 laser_flights=1 my_code=1688
+2026-12-07 15:59:56.791 | loadout_laser_dtc        | LaserTGP=1688 staged=1
+2026-12-07 15:59:56.791 | loadout_laser_dtc        | LaserST=40 staged=1
+2026-12-07 16:00:00.559 | loadout3d                | set_weapon: vu=20006 seats=[0] hp=1 wid=159 count=1 (PENDING, non écrit sur disque)
+2026-12-07 16:00:00.568 | loadout_laser            | package=1169 laser_flights=1 my_code=1688
+2026-12-07 16:00:00.569 | loadout_laser_dtc        | LaserTGP=1688 staged=1
+2026-12-07 16:00:00.569 | loadout_laser_dtc        | LaserST=40 staged=1
+2026-12-07 16:00:18.625 | loadout3d                | set_weapon: vu=20006 seats=[0] hp=9 wid=159 count=1 (PENDING, non écrit sur disque)
+2026-12-07 16:00:18.634 | loadout_laser            | package=1169 laser_flights=1 my_code=1688
+2026-12-07 16:00:18.635 | loadout_laser_dtc        | LaserTGP=1688 staged=1
+2026-12-07 16:00:18.635 | loadout_laser_dtc        | LaserST=40 staged=1
+2026-12-07 16:00:20.043 | loadout_laser            | package=1169 laser_flights=1 my_code=1688
+2026-12-07 16:00:20.044 | loadout_laser_dtc        | LaserTGP=1688 staged=1
+2026-12-07 16:00:20.045 | loadout_laser_dtc        | LaserST=40 staged=1
+2026-12-07 16:00:20.046 | loadout_weapon_dtc       | validated_fields=0 stage_sections=8
+2026-12-07 16:00:20.046 | loadout3d                | validate wpn_f: vu=None seats=None → 1 avion(s)
+2026-12-07 16:00:20.058 | loadout_laser            | package=1169 laser_flights=1 my_code=1688
+2026-12-07 16:00:20.058 | loadout_laser_dtc        | LaserTGP=1688 staged=1
+2026-12-07 16:00:20.059 | loadout_laser_dtc        | LaserST=40 staged=1
+2026-12-07 16:00:20.065 | loadout_laser            | package=1169 laser_flights=1 my_code=1688
+2026-12-07 16:00:20.095 | loadout3d                | scene unit_ct=294 veh_ct=2464 ac_model=1909 (F-16CM-52) slots=11 stores=12 seat=0
+2026-12-07 16:00:20.095 | loadout3d                |   HP 0 wid=492 model=None slot=None : 20mm M61
+2026-12-07 16:00:20.095 | loadout3d                |   HP 1 wid=159 model=2016 slot=[-15.5211611, -2.89403009, 0.210897997] : AIM-120C AMRAAM
+2026-12-07 16:00:20.095 | loadout3d                |   HP 2 wid=159 model=2016 slot=[-13.25, -3.70681906, 0.164210007] : AIM-120C AMRAAM
+2026-12-07 16:00:20.096 | loadout3d                |   HP 3 wid=296 model=1448 slot=[-10.0, -1.72720599, 0.127838001] : GBU-31(v)1/B /HE
+2026-12-07 16:00:20.096 | loadout3d                |   HP 4 wid=93 model=1380 slot=[-6.0, 1.10453105, 0.0865229964] : Tank 370gal
+2026-12-07 16:00:20.096 | loadout3d                |   HP 5 wid=189 model=1546 slot=[0.0, 1.08500099, -2.62065101] : AN/ALQ-184
+2026-12-07 16:00:20.096 | loadout3d                |   HP 6 wid=93 model=1380 slot=[6.0, 1.10453105, 0.0865229964] : Tank 370gal
+2026-12-07 16:00:20.096 | loadout3d                |   HP 7 wid=296 model=1448 slot=[10.0, -1.72720599, 0.127838001] : GBU-31(v)1/B /HE
+2026-12-07 16:00:20.096 | loadout3d                |   HP 8 wid=159 model=2016 slot=[13.25, -3.70681906, 0.164210007] : AIM-120C AMRAAM
+2026-12-07 16:00:20.096 | loadout3d                |   HP 9 wid=159 model=2016 slot=[15.5211611, -2.89403009, 0.210897997] : AIM-120C AMRAAM
+2026-12-07 16:00:20.096 | loadout3d                |   HP10 wid=179 model=971 slot=[-1.53898299, 10.133934, -2.44163299] : AN/AAQ-13 NAVPOD
+2026-12-07 16:00:20.096 | loadout3d                |   HP11 wid=182 model=719 slot=[1.53898299, 10.133934, -2.44163299] : AN/AAQ-33 SNIPER
+2026-12-07 16:00:20.100 | loadout_limits           | classe indeterminee pour wid=492 ('20mm M61') : aucune limite rendue
+2026-12-07 16:00:20.294 | loadout3d                | crew_art vu=20006 seat=0 pilot=None patch=70001
+2026-12-07 16:00:20.313 | loadout3d                | scene unit_ct=294 veh_ct=2464 ac_model=1909 (F-16CM-52) slots=11 stores=12 seat=0
+2026-12-07 16:00:20.314 | loadout3d                |   HP 0 wid=492 model=None slot=None : 20mm M61
+2026-12-07 16:00:20.314 | loadout3d                |   HP 1 wid=159 model=2016 slot=[-15.5211611, -2.89403009, 0.210897997] : AIM-120C AMRAAM
+2026-12-07 16:00:20.314 | loadout3d                |   HP 2 wid=159 model=2016 slot=[-13.25, -3.70681906, 0.164210007] : AIM-120C AMRAAM
+2026-12-07 16:00:20.314 | loadout3d                |   HP 3 wid=296 model=1448 slot=[-10.0, -1.72720599, 0.127838001] : GBU-31(v)1/B /HE
+2026-12-07 16:00:20.314 | loadout3d                |   HP 4 wid=93 model=1380 slot=[-6.0, 1.10453105, 0.0865229964] : Tank 370gal
+2026-12-07 16:00:20.314 | loadout3d                |   HP 5 wid=189 model=1546 slot=[0.0, 1.08500099, -2.62065101] : AN/ALQ-184
+2026-12-07 16:00:20.314 | loadout3d                |   HP 6 wid=93 model=1380 slot=[6.0, 1.10453105, 0.0865229964] : Tank 370gal
+2026-12-07 16:00:20.314 | loadout3d                |   HP 7 wid=296 model=1448 slot=[10.0, -1.72720599, 0.127838001] : GBU-31(v)1/B /HE
+2026-12-07 16:00:20.314 | loadout3d                |   HP 8 wid=159 model=2016 slot=[13.25, -3.70681906, 0.164210007] : AIM-120C AMRAAM
+2026-12-07 16:00:20.314 | loadout3d                |   HP 9 wid=159 model=2016 slot=[15.5211611, -2.89403009, 0.210897997] : AIM-120C AMRAAM
+2026-12-07 16:00:20.314 | loadout3d                |   HP10 wid=179 model=971 slot=[-1.53898299, 10.133934, -2.44163299] : AN/AAQ-13 NAVPOD
+2026-12-07 16:00:20.314 | loadout3d                |   HP11 wid=182 model=719 slot=[1.53898299, 10.133934, -2.44163299] : AN/AAQ-33 SNIPER
+2026-12-07 16:00:20.319 | loadout_limits           | classe indeterminee pour wid=492 ('20mm M61') : aucune limite rendue
+2026-12-07 16:00:20.520 | loadout3d                | crew_art vu=20006 seat=0 pilot=None patch=70001
+2026-12-07 16:00:20.524 | loadout3d                | _build_loadout_grow_mods: Plasma 4 vu=c:1190 1→4 entrée(s) d'emport (4 avion(s) au vol ; 3 de préservation)
+2026-12-07 16:00:20.526 | campaign_mods            | {'fpln': 0, 'loadout': 3, 'laser': 0, 'bullseye': 0, 'deletes': 0, 'packages': 0, 'squadron': 1} sig=<empreinte masquée>
+2026-12-07 16:00:20.723 | loadout3d                | _build_loadout_grow_mods: Plasma 4 vu=c:1190 1→4 entrée(s) d'emport (4 avion(s) au vol ; 3 de préservation)
+2026-12-07 16:00:20.725 | campaign_mods            | {'fpln': 0, 'loadout': 3, 'laser': 0, 'bullseye': 0, 'deletes': 0, 'packages': 0, 'squadron': 1} sig=<empreinte masquée>
+2026-12-07 16:00:20.744 | link16_fill              | package=8 (-0) buddies=0 (-0)
+2026-12-07 16:00:20.751 | radiomap_service         | radiomap path=C:\Falcon BMS 4.38\Data\Campaign\RadioMap.dat entries=1530 (campaigndir)
+2026-12-07 16:00:20.751 | mission_support          | awacs: bms nearest vu=20010
+2026-12-07 16:00:20.754 | radiomap_service         | radiomap path=C:\Falcon BMS 4.38\Data\Campaign\RadioMap.dat entries=1530 (campaigndir)
+2026-12-07 16:00:20.754 | package_comms            | tactical ch=6 primary=Plasma 4 uhf=366.375
+2026-12-07 16:00:20.764 | dtc_render               | path=Rouge.ini n_stpt=24 n_lines=2 n_ppt=0 n_dpi=0 n_divert=0 n_sections=48 hash=94b67885
+2026-12-07 16:00:20.789 | link16_fill              | package=8 (-0) buddies=0 (-0)
+2026-12-07 16:00:20.797 | radiomap_service         | radiomap path=C:\Falcon BMS 4.38\Data\Campaign\RadioMap.dat entries=1530 (campaigndir)
+2026-12-07 16:00:20.798 | mission_support          | awacs: bms nearest vu=20010
+2026-12-07 16:00:20.802 | radiomap_service         | radiomap path=C:\Falcon BMS 4.38\Data\Campaign\RadioMap.dat entries=1530 (campaigndir)
+2026-12-07 16:00:20.802 | package_comms            | tactical ch=6 primary=Plasma 4 uhf=366.375
+2026-12-07 16:00:20.812 | dtc_render               | path=Rouge.ini n_stpt=24 n_lines=2 n_ppt=0 n_dpi=0 n_divert=0 n_sections=48 hash=94b67885
+2026-12-07 16:00:20.837 | loadout3d                | weapons endpoint: sq_vu=8005 → squadron=trouvé aircraft=F-16 sq_stores_len=1000 stock=1000 ssd_idx=63 stock_max=51 rack_wids=300 seats=[0] hp=11 weapons=54 (51 dispo)
+2026-12-07 16:00:20.839 | loadout_limits           | classe indeterminee pour wid=492 ('20mm M61') : aucune limite rendue
+2026-12-07 16:00:21.101 | loadout3d                | weapons endpoint: sq_vu=8005 → squadron=trouvé aircraft=F-16 sq_stores_len=1000 stock=1000 ssd_idx=63 stock_max=51 rack_wids=300 seats=[0] hp=11 weapons=54 (51 dispo)
+2026-12-07 16:00:21.103 | loadout_limits           | classe indeterminee pour wid=492 ('20mm M61') : aucune limite rendue
+2026-12-07 16:00:43.605 | loadout3d                | copy_config: vu=20006 source=0 targets=[1, 2, 3] changed=6
+2026-12-07 16:00:43.628 | loadout3d                | scene unit_ct=294 veh_ct=2464 ac_model=1909 (F-16CM-52) slots=11 stores=12 seat=0
+2026-12-07 16:00:43.628 | loadout3d                |   HP 0 wid=492 model=None slot=None : 20mm M61
+2026-12-07 16:00:43.628 | loadout3d                |   HP 1 wid=159 model=2016 slot=[-15.5211611, -2.89403009, 0.210897997] : AIM-120C AMRAAM
+2026-12-07 16:00:43.628 | loadout3d                |   HP 2 wid=159 model=2016 slot=[-13.25, -3.70681906, 0.164210007] : AIM-120C AMRAAM
+2026-12-07 16:00:43.628 | loadout3d                |   HP 3 wid=296 model=1448 slot=[-10.0, -1.72720599, 0.127838001] : GBU-31(v)1/B /HE
+2026-12-07 16:00:43.628 | loadout3d                |   HP 4 wid=93 model=1380 slot=[-6.0, 1.10453105, 0.0865229964] : Tank 370gal
+2026-12-07 16:00:43.628 | loadout3d                |   HP 5 wid=189 model=1546 slot=[0.0, 1.08500099, -2.62065101] : AN/ALQ-184
+2026-12-07 16:00:43.628 | loadout3d                |   HP 6 wid=93 model=1380 slot=[6.0, 1.10453105, 0.0865229964] : Tank 370gal
+2026-12-07 16:00:43.628 | loadout3d                |   HP 7 wid=296 model=1448 slot=[10.0, -1.72720599, 0.127838001] : GBU-31(v)1/B /HE
+2026-12-07 16:00:43.628 | loadout3d                |   HP 8 wid=159 model=2016 slot=[13.25, -3.70681906, 0.164210007] : AIM-120C AMRAAM
+2026-12-07 16:00:43.628 | loadout3d                |   HP 9 wid=159 model=2016 slot=[15.5211611, -2.89403009, 0.210897997] : AIM-120C AMRAAM
+2026-12-07 16:00:43.628 | loadout3d                |   HP10 wid=179 model=971 slot=[-1.53898299, 10.133934, -2.44163299] : AN/AAQ-13 NAVPOD
+2026-12-07 16:00:43.628 | loadout3d                |   HP11 wid=182 model=719 slot=[1.53898299, 10.133934, -2.44163299] : AN/AAQ-33 SNIPER
+2026-12-07 16:00:43.631 | loadout_limits           | classe indeterminee pour wid=492 ('20mm M61') : aucune limite rendue
+2026-12-07 16:00:43.824 | loadout3d                | crew_art vu=20006 seat=0 pilot=None patch=70001
+2026-12-07 16:00:44.133 | loadout3d                | weapons endpoint: sq_vu=8005 → squadron=trouvé aircraft=F-16 sq_stores_len=1000 stock=1000 ssd_idx=63 stock_max=51 rack_wids=300 seats=[0] hp=11 weapons=54 (51 dispo)
+2026-12-07 16:00:44.135 | loadout_limits           | classe indeterminee pour wid=492 ('20mm M61') : aucune limite rendue
+2026-12-07 16:00:47.900 | loadout3d                | scene unit_ct=294 veh_ct=2464 ac_model=1909 (F-16CM-52) slots=11 stores=11 seat=0
+2026-12-07 16:00:47.900 | loadout3d                |   HP 0 wid=492 model=None slot=None : 20mm M61
+2026-12-07 16:00:47.901 | loadout3d                |   HP 1 wid=159 model=2016 slot=[-15.5211611, -2.89403009, 0.210897997] : AIM-120C AMRAAM
+2026-12-07 16:00:47.901 | loadout3d                |   HP 2 wid=176 model=1369 slot=[-13.25, -3.70681906, 0.164210007] : AIM-9X Sidewinder
+2026-12-07 16:00:47.901 | loadout3d                |   HP 3 wid=157 model=1363 slot=[-10.0, -1.72720599, 0.127838001] : AGM-88 HARM
+2026-12-07 16:00:47.901 | loadout3d                |   HP 4 wid=93 model=1380 slot=[-6.0, 1.10453105, 0.0865229964] : Tank 370gal
+2026-12-07 16:00:47.901 | loadout3d                |   HP 5 wid=189 model=1546 slot=[0.0, 1.08500099, -2.62065101] : AN/ALQ-184
+2026-12-07 16:00:47.901 | loadout3d                |   HP 6 wid=93 model=1380 slot=[6.0, 1.10453105, 0.0865229964] : Tank 370gal
+2026-12-07 16:00:47.901 | loadout3d                |   HP 7 wid=157 model=1363 slot=[10.0, -1.72720599, 0.127838001] : AGM-88 HARM
+2026-12-07 16:00:47.901 | loadout3d                |   HP 8 wid=176 model=1369 slot=[13.25, -3.70681906, 0.164210007] : AIM-9X Sidewinder
+2026-12-07 16:00:47.901 | loadout3d                |   HP 9 wid=159 model=2016 slot=[15.5211611, -2.89403009, 0.210897997] : AIM-120C AMRAAM
+2026-12-07 16:00:47.901 | loadout3d                |   HP10 wid=191 model=938 slot=[-1.53898299, 10.133934, -2.44163299] : AN/ASQ-213 HTS
+2026-12-07 16:00:47.904 | loadout_limits           | classe indeterminee pour wid=492 ('20mm M61') : aucune limite rendue
+2026-12-07 16:00:48.093 | loadout3d                | crew_art vu=20007 seat=0 pilot=None patch=70001
+2026-12-07 16:00:49.208 | loadout3d                | weapons endpoint: sq_vu=8005 → squadron=trouvé aircraft=F-16 sq_stores_len=1000 stock=1000 ssd_idx=63 stock_max=51 rack_wids=300 seats=[0] hp=11 weapons=54 (51 dispo)
+2026-12-07 16:00:49.210 | loadout_limits           | classe indeterminee pour wid=492 ('20mm M61') : aucune limite rendue
+2026-12-07 16:01:03.584 | loadout3d                | set_weapon: vu=20007 seats=[0] hp=2 wid=159 count=1 (PENDING, non écrit sur disque)
+2026-12-07 16:01:03.593 | loadout_laser            | package=1169 laser_flights=1 my_code=1688
+2026-12-07 16:01:03.594 | loadout_laser_dtc        | LaserTGP=1688 staged=1
+2026-12-07 16:01:03.595 | loadout_laser_dtc        | LaserST=40 staged=1
+2026-12-07 16:01:10.161 | loadout3d                | validate wpn_f: vu=None seats=None → 4 avion(s)
+2026-12-07 16:01:10.175 | loadout_laser            | package=1169 laser_flights=1 my_code=1688
+2026-12-07 16:01:10.176 | loadout_laser_dtc        | LaserTGP=1688 staged=1
+2026-12-07 16:01:10.176 | loadout_laser_dtc        | LaserST=40 staged=1
+2026-12-07 16:01:10.183 | loadout_laser            | package=1169 laser_flights=1 my_code=1688
+2026-12-07 16:01:10.215 | loadout3d                | scene unit_ct=294 veh_ct=2464 ac_model=1909 (F-16CM-52) slots=11 stores=11 seat=0
+2026-12-07 16:01:10.215 | loadout3d                |   HP 0 wid=492 model=None slot=None : 20mm M61
+2026-12-07 16:01:10.215 | loadout3d                |   HP 1 wid=159 model=2016 slot=[-15.5211611, -2.89403009, 0.210897997] : AIM-120C AMRAAM
+2026-12-07 16:01:10.215 | loadout3d                |   HP 2 wid=159 model=2016 slot=[-13.25, -3.70681906, 0.164210007] : AIM-120C AMRAAM
+2026-12-07 16:01:10.215 | loadout3d                |   HP 3 wid=157 model=1363 slot=[-10.0, -1.72720599, 0.127838001] : AGM-88 HARM
+2026-12-07 16:01:10.215 | loadout3d                |   HP 4 wid=93 model=1380 slot=[-6.0, 1.10453105, 0.0865229964] : Tank 370gal
+2026-12-07 16:01:10.215 | loadout3d                |   HP 5 wid=189 model=1546 slot=[0.0, 1.08500099, -2.62065101] : AN/ALQ-184
+2026-12-07 16:01:10.215 | loadout3d                |   HP 6 wid=93 model=1380 slot=[6.0, 1.10453105, 0.0865229964] : Tank 370gal
+2026-12-07 16:01:10.216 | loadout3d                |   HP 7 wid=157 model=1363 slot=[10.0, -1.72720599, 0.127838001] : AGM-88 HARM
+2026-12-07 16:01:10.216 | loadout3d                |   HP 8 wid=176 model=1369 slot=[13.25, -3.70681906, 0.164210007] : AIM-9X Sidewinder
+2026-12-07 16:01:10.216 | loadout3d                |   HP 9 wid=159 model=2016 slot=[15.5211611, -2.89403009, 0.210897997] : AIM-120C AMRAAM
+2026-12-07 16:01:10.216 | loadout3d                |   HP10 wid=191 model=938 slot=[-1.53898299, 10.133934, -2.44163299] : AN/ASQ-213 HTS
+2026-12-07 16:01:10.220 | loadout_limits           | classe indeterminee pour wid=492 ('20mm M61') : aucune limite rendue
+2026-12-07 16:01:10.465 | loadout3d                | crew_art vu=20007 seat=0 pilot=None patch=70001
+2026-12-07 16:01:10.484 | loadout3d                | scene unit_ct=294 veh_ct=2464 ac_model=1909 (F-16CM-52) slots=11 stores=11 seat=0
+2026-12-07 16:01:10.484 | loadout3d                |   HP 0 wid=492 model=None slot=None : 20mm M61
+2026-12-07 16:01:10.484 | loadout3d                |   HP 1 wid=159 model=2016 slot=[-15.5211611, -2.89403009, 0.210897997] : AIM-120C AMRAAM
+2026-12-07 16:01:10.484 | loadout3d                |   HP 2 wid=159 model=2016 slot=[-13.25, -3.70681906, 0.164210007] : AIM-120C AMRAAM
+2026-12-07 16:01:10.484 | loadout3d                |   HP 3 wid=157 model=1363 slot=[-10.0, -1.72720599, 0.127838001] : AGM-88 HARM
+2026-12-07 16:01:10.485 | loadout3d                |   HP 4 wid=93 model=1380 slot=[-6.0, 1.10453105, 0.0865229964] : Tank 370gal
+2026-12-07 16:01:10.485 | loadout3d                |   HP 5 wid=189 model=1546 slot=[0.0, 1.08500099, -2.62065101] : AN/ALQ-184
+2026-12-07 16:01:10.485 | loadout3d                |   HP 6 wid=93 model=1380 slot=[6.0, 1.10453105, 0.0865229964] : Tank 370gal
+2026-12-07 16:01:10.485 | loadout3d                |   HP 7 wid=157 model=1363 slot=[10.0, -1.72720599, 0.127838001] : AGM-88 HARM
+2026-12-07 16:01:10.485 | loadout3d                |   HP 8 wid=176 model=1369 slot=[13.25, -3.70681906, 0.164210007] : AIM-9X Sidewinder
+2026-12-07 16:01:10.485 | loadout3d                |   HP 9 wid=159 model=2016 slot=[15.5211611, -2.89403009, 0.210897997] : AIM-120C AMRAAM
+2026-12-07 16:01:10.485 | loadout3d                |   HP10 wid=191 model=938 slot=[-1.53898299, 10.133934, -2.44163299] : AN/ASQ-213 HTS
+2026-12-07 16:01:10.489 | loadout_limits           | classe indeterminee pour wid=492 ('20mm M61') : aucune limite rendue
+2026-12-07 16:01:10.707 | loadout3d                | _build_loadout_grow_mods: Plasma 4 vu=c:1190 1→4 entrée(s) d'emport (4 avion(s) au vol ; 0 de préservation)
+2026-12-07 16:01:10.708 | loadout3d                | _build_loadout_grow_mods: Cyborg 2 vu=c:1221 1→4 entrée(s) d'emport (4 avion(s) au vol ; 3 de préservation)
+2026-12-07 16:01:10.710 | campaign_mods            | {'fpln': 0, 'loadout': 5, 'laser': 0, 'bullseye': 0, 'deletes': 0, 'packages': 0, 'squadron': 1} sig=<empreinte masquée>
+2026-12-07 16:01:10.713 | loadout3d                | crew_art vu=20007 seat=0 pilot=None patch=70001
+2026-12-07 16:01:10.949 | loadout3d                | _build_loadout_grow_mods: Plasma 4 vu=c:1190 1→4 entrée(s) d'emport (4 avion(s) au vol ; 0 de préservation)
+2026-12-07 16:01:10.950 | loadout3d                | _build_loadout_grow_mods: Cyborg 2 vu=c:1221 1→4 entrée(s) d'emport (4 avion(s) au vol ; 3 de préservation)
+2026-12-07 16:01:10.953 | campaign_mods            | {'fpln': 0, 'loadout': 5, 'laser': 0, 'bullseye': 0, 'deletes': 0, 'packages': 0, 'squadron': 1} sig=<empreinte masquée>
+2026-12-07 16:01:10.975 | link16_fill              | package=8 (-0) buddies=0 (-0)
+2026-12-07 16:01:10.982 | radiomap_service         | radiomap path=C:\Falcon BMS 4.38\Data\Campaign\RadioMap.dat entries=1530 (campaigndir)
+2026-12-07 16:01:10.983 | mission_support          | awacs: bms nearest vu=20010
+2026-12-07 16:01:10.986 | radiomap_service         | radiomap path=C:\Falcon BMS 4.38\Data\Campaign\RadioMap.dat entries=1530 (campaigndir)
+2026-12-07 16:01:10.986 | package_comms            | tactical ch=6 primary=Plasma 4 uhf=366.375
+2026-12-07 16:01:10.997 | dtc_render               | path=Rouge.ini n_stpt=24 n_lines=2 n_ppt=0 n_dpi=0 n_divert=0 n_sections=48 hash=94b67885
+2026-12-07 16:01:11.029 | link16_fill              | package=8 (-0) buddies=0 (-0)
+2026-12-07 16:01:11.036 | radiomap_service         | radiomap path=C:\Falcon BMS 4.38\Data\Campaign\RadioMap.dat entries=1530 (campaigndir)
+2026-12-07 16:01:11.037 | mission_support          | awacs: bms nearest vu=20010
+2026-12-07 16:01:11.041 | radiomap_service         | radiomap path=C:\Falcon BMS 4.38\Data\Campaign\RadioMap.dat entries=1530 (campaigndir)
+2026-12-07 16:01:11.041 | package_comms            | tactical ch=6 primary=Plasma 4 uhf=366.375
+2026-12-07 16:01:11.052 | dtc_render               | path=Rouge.ini n_stpt=24 n_lines=2 n_ppt=0 n_dpi=0 n_divert=0 n_sections=48 hash=94b67885
+2026-12-07 16:01:11.080 | loadout3d                | weapons endpoint: sq_vu=8005 → squadron=trouvé aircraft=F-16 sq_stores_len=1000 stock=1000 ssd_idx=63 stock_max=51 rack_wids=300 seats=[0] hp=11 weapons=54 (51 dispo)
+2026-12-07 16:01:11.083 | loadout_limits           | classe indeterminee pour wid=492 ('20mm M61') : aucune limite rendue
+2026-12-07 16:01:11.379 | loadout3d                | weapons endpoint: sq_vu=8005 → squadron=trouvé aircraft=F-16 sq_stores_len=1000 stock=1000 ssd_idx=63 stock_max=51 rack_wids=300 seats=[0] hp=11 weapons=54 (51 dispo)
+2026-12-07 16:01:11.381 | loadout_limits           | classe indeterminee pour wid=492 ('20mm M61') : aucune limite rendue
+2026-12-07 16:01:21.414 | loadout3d                | set_weapon: vu=20007 seats=[0] hp=8 wid=159 count=1 (PENDING, non écrit sur disque)
+2026-12-07 16:01:21.424 | loadout_laser            | package=1169 laser_flights=1 my_code=1688
+2026-12-07 16:01:21.424 | loadout_laser_dtc        | LaserTGP=1688 staged=1
+2026-12-07 16:01:21.424 | loadout_laser_dtc        | LaserST=40 staged=1
+2026-12-07 16:01:24.413 | loadout3d                | validate wpn_f: vu=None seats=None → 1 avion(s)
+2026-12-07 16:01:24.427 | loadout_laser            | package=1169 laser_flights=1 my_code=1688
+2026-12-07 16:01:24.427 | loadout_laser_dtc        | LaserTGP=1688 staged=1
+2026-12-07 16:01:24.428 | loadout_laser_dtc        | LaserST=40 staged=1
+2026-12-07 16:01:24.434 | loadout_laser            | package=1169 laser_flights=1 my_code=1688
+2026-12-07 16:01:24.464 | loadout3d                | scene unit_ct=294 veh_ct=2464 ac_model=1909 (F-16CM-52) slots=11 stores=11 seat=0
+2026-12-07 16:01:24.464 | loadout3d                |   HP 0 wid=492 model=None slot=None : 20mm M61
+2026-12-07 16:01:24.464 | loadout3d                |   HP 1 wid=159 model=2016 slot=[-15.5211611, -2.89403009, 0.210897997] : AIM-120C AMRAAM
+2026-12-07 16:01:24.465 | loadout3d                |   HP 2 wid=159 model=2016 slot=[-13.25, -3.70681906, 0.164210007] : AIM-120C AMRAAM
+2026-12-07 16:01:24.465 | loadout3d                |   HP 3 wid=157 model=1363 slot=[-10.0, -1.72720599, 0.127838001] : AGM-88 HARM
+2026-12-07 16:01:24.465 | loadout3d                |   HP 4 wid=93 model=1380 slot=[-6.0, 1.10453105, 0.0865229964] : Tank 370gal
+2026-12-07 16:01:24.465 | loadout3d                |   HP 5 wid=189 model=1546 slot=[0.0, 1.08500099, -2.62065101] : AN/ALQ-184
+2026-12-07 16:01:24.465 | loadout3d                |   HP 6 wid=93 model=1380 slot=[6.0, 1.10453105, 0.0865229964] : Tank 370gal
+2026-12-07 16:01:24.465 | loadout3d                |   HP 7 wid=157 model=1363 slot=[10.0, -1.72720599, 0.127838001] : AGM-88 HARM
+2026-12-07 16:01:24.465 | loadout3d                |   HP 8 wid=159 model=2016 slot=[13.25, -3.70681906, 0.164210007] : AIM-120C AMRAAM
+2026-12-07 16:01:24.465 | loadout3d                |   HP 9 wid=159 model=2016 slot=[15.5211611, -2.89403009, 0.210897997] : AIM-120C AMRAAM
+2026-12-07 16:01:24.465 | loadout3d                |   HP10 wid=191 model=938 slot=[-1.53898299, 10.133934, -2.44163299] : AN/ASQ-213 HTS
+2026-12-07 16:01:24.469 | loadout_limits           | classe indeterminee pour wid=492 ('20mm M61') : aucune limite rendue
+2026-12-07 16:01:24.663 | loadout3d                | crew_art vu=20007 seat=0 pilot=None patch=70001
+2026-12-07 16:01:24.682 | loadout3d                | scene unit_ct=294 veh_ct=2464 ac_model=1909 (F-16CM-52) slots=11 stores=11 seat=0
+2026-12-07 16:01:24.682 | loadout3d                |   HP 0 wid=492 model=None slot=None : 20mm M61
+2026-12-07 16:01:24.682 | loadout3d                |   HP 1 wid=159 model=2016 slot=[-15.5211611, -2.89403009, 0.210897997] : AIM-120C AMRAAM
+2026-12-07 16:01:24.683 | loadout3d                |   HP 2 wid=159 model=2016 slot=[-13.25, -3.70681906, 0.164210007] : AIM-120C AMRAAM
+2026-12-07 16:01:24.683 | loadout3d                |   HP 3 wid=157 model=1363 slot=[-10.0, -1.72720599, 0.127838001] : AGM-88 HARM
+2026-12-07 16:01:24.683 | loadout3d                |   HP 4 wid=93 model=1380 slot=[-6.0, 1.10453105, 0.0865229964] : Tank 370gal
+2026-12-07 16:01:24.683 | loadout3d                |   HP 5 wid=189 model=1546 slot=[0.0, 1.08500099, -2.62065101] : AN/ALQ-184
+2026-12-07 16:01:24.683 | loadout3d                |   HP 6 wid=93 model=1380 slot=[6.0, 1.10453105, 0.0865229964] : Tank 370gal
+2026-12-07 16:01:24.683 | loadout3d                |   HP 7 wid=157 model=1363 slot=[10.0, -1.72720599, 0.127838001] : AGM-88 HARM
+2026-12-07 16:01:24.683 | loadout3d                |   HP 8 wid=159 model=2016 slot=[13.25, -3.70681906, 0.164210007] : AIM-120C AMRAAM
+2026-12-07 16:01:24.683 | loadout3d                |   HP 9 wid=159 model=2016 slot=[15.5211611, -2.89403009, 0.210897997] : AIM-120C AMRAAM
+2026-12-07 16:01:24.683 | loadout3d                |   HP10 wid=191 model=938 slot=[-1.53898299, 10.133934, -2.44163299] : AN/ASQ-213 HTS
+2026-12-07 16:01:24.687 | loadout_limits           | classe indeterminee pour wid=492 ('20mm M61') : aucune limite rendue
+2026-12-07 16:01:24.889 | loadout3d                | _build_loadout_grow_mods: Plasma 4 vu=c:1190 1→4 entrée(s) d'emport (4 avion(s) au vol ; 0 de préservation)
+2026-12-07 16:01:24.890 | loadout3d                | _build_loadout_grow_mods: Cyborg 2 vu=c:1221 1→4 entrée(s) d'emport (4 avion(s) au vol ; 3 de préservation)
+2026-12-07 16:01:24.892 | campaign_mods            | {'fpln': 0, 'loadout': 6, 'laser': 0, 'bullseye': 0, 'deletes': 0, 'packages': 0, 'squadron': 1} sig=<empreinte masquée>
+2026-12-07 16:01:24.897 | loadout3d                | crew_art vu=20007 seat=0 pilot=None patch=70001
+2026-12-07 16:01:25.090 | loadout3d                | _build_loadout_grow_mods: Plasma 4 vu=c:1190 1→4 entrée(s) d'emport (4 avion(s) au vol ; 0 de préservation)
+2026-12-07 16:01:25.094 | loadout3d                | _build_loadout_grow_mods: Cyborg 2 vu=c:1221 1→4 entrée(s) d'emport (4 avion(s) au vol ; 3 de préservation)
+2026-12-07 16:01:25.096 | campaign_mods            | {'fpln': 0, 'loadout': 6, 'laser': 0, 'bullseye': 0, 'deletes': 0, 'packages': 0, 'squadron': 1} sig=<empreinte masquée>
+2026-12-07 16:01:25.125 | link16_fill              | package=8 (-0) buddies=0 (-0)
+2026-12-07 16:01:25.132 | radiomap_service         | radiomap path=C:\Falcon BMS 4.38\Data\Campaign\RadioMap.dat entries=1530 (campaigndir)
+2026-12-07 16:01:25.133 | mission_support          | awacs: bms nearest vu=20010
+2026-12-07 16:01:25.136 | radiomap_service         | radiomap path=C:\Falcon BMS 4.38\Data\Campaign\RadioMap.dat entries=1530 (campaigndir)
+2026-12-07 16:01:25.136 | package_comms            | tactical ch=6 primary=Plasma 4 uhf=366.375
+2026-12-07 16:01:25.146 | dtc_render               | path=Rouge.ini n_stpt=24 n_lines=2 n_ppt=0 n_dpi=0 n_divert=0 n_sections=48 hash=94b67885
+2026-12-07 16:01:25.175 | link16_fill              | package=8 (-0) buddies=0 (-0)
+2026-12-07 16:01:25.182 | radiomap_service         | radiomap path=C:\Falcon BMS 4.38\Data\Campaign\RadioMap.dat entries=1530 (campaigndir)
+2026-12-07 16:01:25.183 | mission_support          | awacs: bms nearest vu=20010
+2026-12-07 16:01:25.186 | radiomap_service         | radiomap path=C:\Falcon BMS 4.38\Data\Campaign\RadioMap.dat entries=1530 (campaigndir)
+2026-12-07 16:01:25.187 | package_comms            | tactical ch=6 primary=Plasma 4 uhf=366.375
+2026-12-07 16:01:25.197 | dtc_render               | path=Rouge.ini n_stpt=24 n_lines=2 n_ppt=0 n_dpi=0 n_divert=0 n_sections=48 hash=94b67885
+2026-12-07 16:01:25.222 | loadout3d                | weapons endpoint: sq_vu=8005 → squadron=trouvé aircraft=F-16 sq_stores_len=1000 stock=1000 ssd_idx=63 stock_max=51 rack_wids=300 seats=[0] hp=11 weapons=54 (51 dispo)
+2026-12-07 16:01:25.223 | loadout_limits           | classe indeterminee pour wid=492 ('20mm M61') : aucune limite rendue
+2026-12-07 16:01:25.490 | loadout3d                | weapons endpoint: sq_vu=8005 → squadron=trouvé aircraft=F-16 sq_stores_len=1000 stock=1000 ssd_idx=63 stock_max=51 rack_wids=300 seats=[0] hp=11 weapons=54 (51 dispo)
+2026-12-07 16:01:25.492 | loadout_limits           | classe indeterminee pour wid=492 ('20mm M61') : aucune limite rendue
+2026-12-07 16:01:43.325 | loadout3d                | copy_config: vu=20007 source=0 targets=[1, 2, 3] changed=6
+2026-12-07 16:01:43.348 | loadout3d                | scene unit_ct=294 veh_ct=2464 ac_model=1909 (F-16CM-52) slots=11 stores=11 seat=0
+2026-12-07 16:01:43.348 | loadout3d                |   HP 0 wid=492 model=None slot=None : 20mm M61
+2026-12-07 16:01:43.348 | loadout3d                |   HP 1 wid=159 model=2016 slot=[-15.5211611, -2.89403009, 0.210897997] : AIM-120C AMRAAM
+2026-12-07 16:01:43.349 | loadout3d                |   HP 2 wid=159 model=2016 slot=[-13.25, -3.70681906, 0.164210007] : AIM-120C AMRAAM
+2026-12-07 16:01:43.349 | loadout3d                |   HP 3 wid=157 model=1363 slot=[-10.0, -1.72720599, 0.127838001] : AGM-88 HARM
+2026-12-07 16:01:43.349 | loadout3d                |   HP 4 wid=93 model=1380 slot=[-6.0, 1.10453105, 0.0865229964] : Tank 370gal
+2026-12-07 16:01:43.349 | loadout3d                |   HP 5 wid=189 model=1546 slot=[0.0, 1.08500099, -2.62065101] : AN/ALQ-184
+2026-12-07 16:01:43.349 | loadout3d                |   HP 6 wid=93 model=1380 slot=[6.0, 1.10453105, 0.0865229964] : Tank 370gal
+2026-12-07 16:01:43.349 | loadout3d                |   HP 7 wid=157 model=1363 slot=[10.0, -1.72720599, 0.127838001] : AGM-88 HARM
+2026-12-07 16:01:43.349 | loadout3d                |   HP 8 wid=159 model=2016 slot=[13.25, -3.70681906, 0.164210007] : AIM-120C AMRAAM
+2026-12-07 16:01:43.349 | loadout3d                |   HP 9 wid=159 model=2016 slot=[15.5211611, -2.89403009, 0.210897997] : AIM-120C AMRAAM
+2026-12-07 16:01:43.349 | loadout3d                |   HP10 wid=191 model=938 slot=[-1.53898299, 10.133934, -2.44163299] : AN/ASQ-213 HTS
+2026-12-07 16:01:43.352 | loadout_limits           | classe indeterminee pour wid=492 ('20mm M61') : aucune limite rendue
+2026-12-07 16:01:43.549 | loadout3d                | crew_art vu=20007 seat=0 pilot=None patch=70001
+2026-12-07 16:01:43.878 | loadout3d                | weapons endpoint: sq_vu=8005 → squadron=trouvé aircraft=F-16 sq_stores_len=1000 stock=1000 ssd_idx=63 stock_max=51 rack_wids=300 seats=[0] hp=11 weapons=54 (51 dispo)
+2026-12-07 16:01:43.880 | loadout_limits           | classe indeterminee pour wid=492 ('20mm M61') : aucune limite rendue
+2026-12-07 16:02:08.310 | loadout3d                | scene unit_ct=294 veh_ct=2464 ac_model=1909 (F-16CM-52) slots=11 stores=10 seat=0
+2026-12-07 16:02:08.310 | loadout3d                |   HP 0 wid=492 model=None slot=None : 20mm M61
+2026-12-07 16:02:08.311 | loadout3d                |   HP 1 wid=158 model=1690 slot=[-15.5211611, -2.89403009, 0.210897997] : AIM-120B AMRAAM
+2026-12-07 16:02:08.311 | loadout3d                |   HP 2 wid=158 model=1690 slot=[-13.25, -3.70681906, 0.164210007] : AIM-120B AMRAAM
+2026-12-07 16:02:08.311 | loadout3d                |   HP 3 wid=159 model=2016 slot=[-10.0, -1.72720599, 0.127838001] : AIM-120C AMRAAM
+2026-12-07 16:02:08.311 | loadout3d                |   HP 4 wid=93 model=1380 slot=[-6.0, 1.10453105, 0.0865229964] : Tank 370gal
+2026-12-07 16:02:08.311 | loadout3d                |   HP 5 wid=85 model=918 slot=[0.0, 1.08500099, -2.62065101] : Tank 300gal
+2026-12-07 16:02:08.311 | loadout3d                |   HP 6 wid=93 model=1380 slot=[6.0, 1.10453105, 0.0865229964] : Tank 370gal
+2026-12-07 16:02:08.311 | loadout3d                |   HP 7 wid=159 model=2016 slot=[10.0, -1.72720599, 0.127838001] : AIM-120C AMRAAM
+2026-12-07 16:02:08.311 | loadout3d                |   HP 8 wid=158 model=1690 slot=[13.25, -3.70681906, 0.164210007] : AIM-120B AMRAAM
+2026-12-07 16:02:08.311 | loadout3d                |   HP 9 wid=158 model=1690 slot=[15.5211611, -2.89403009, 0.210897997] : AIM-120B AMRAAM
+2026-12-07 16:02:08.314 | loadout_limits           | classe indeterminee pour wid=492 ('20mm M61') : aucune limite rendue
+2026-12-07 16:02:08.511 | loadout3d                | crew_art vu=20008 seat=0 pilot=None patch=70001
+2026-12-07 16:02:08.913 | loadout3d                | weapons endpoint: sq_vu=8005 → squadron=trouvé aircraft=F-16 sq_stores_len=1000 stock=1000 ssd_idx=63 stock_max=51 rack_wids=300 seats=[0] hp=11 weapons=54 (51 dispo)
+2026-12-07 16:02:08.915 | loadout_limits           | classe indeterminee pour wid=492 ('20mm M61') : aucune limite rendue
+2026-12-07 16:02:16.885 | loadout3d                | set_weapon: vu=20008 seats=[0] hp=8 wid=159 count=1 (PENDING, non écrit sur disque)
+2026-12-07 16:02:16.896 | loadout_laser            | package=1169 laser_flights=1 my_code=1688
+2026-12-07 16:02:16.897 | loadout_laser_dtc        | LaserTGP=1688 staged=1
+2026-12-07 16:02:16.897 | loadout_laser_dtc        | LaserST=40 staged=1
+2026-12-07 16:02:24.144 | loadout3d                | copy_config: vu=20008 source=0 targets=[1, 2, 3] changed=3
+2026-12-07 16:02:24.168 | loadout3d                | scene unit_ct=294 veh_ct=2464 ac_model=1909 (F-16CM-52) slots=11 stores=10 seat=0
+2026-12-07 16:02:24.169 | loadout3d                |   HP 0 wid=492 model=None slot=None : 20mm M61
+2026-12-07 16:02:24.169 | loadout3d                |   HP 1 wid=158 model=1690 slot=[-15.5211611, -2.89403009, 0.210897997] : AIM-120B AMRAAM
+2026-12-07 16:02:24.169 | loadout3d                |   HP 2 wid=158 model=1690 slot=[-13.25, -3.70681906, 0.164210007] : AIM-120B AMRAAM
+2026-12-07 16:02:24.169 | loadout3d                |   HP 3 wid=159 model=2016 slot=[-10.0, -1.72720599, 0.127838001] : AIM-120C AMRAAM
+2026-12-07 16:02:24.169 | loadout3d                |   HP 4 wid=93 model=1380 slot=[-6.0, 1.10453105, 0.0865229964] : Tank 370gal
+2026-12-07 16:02:24.169 | loadout3d                |   HP 5 wid=85 model=918 slot=[0.0, 1.08500099, -2.62065101] : Tank 300gal
+2026-12-07 16:02:24.169 | loadout3d                |   HP 6 wid=93 model=1380 slot=[6.0, 1.10453105, 0.0865229964] : Tank 370gal
+2026-12-07 16:02:24.169 | loadout3d                |   HP 7 wid=159 model=2016 slot=[10.0, -1.72720599, 0.127838001] : AIM-120C AMRAAM
+2026-12-07 16:02:24.169 | loadout3d                |   HP 8 wid=159 model=2016 slot=[13.25, -3.70681906, 0.164210007] : AIM-120C AMRAAM
+2026-12-07 16:02:24.169 | loadout3d                |   HP 9 wid=158 model=1690 slot=[15.5211611, -2.89403009, 0.210897997] : AIM-120B AMRAAM
+2026-12-07 16:02:24.172 | loadout_limits           | classe indeterminee pour wid=492 ('20mm M61') : aucune limite rendue
+2026-12-07 16:02:24.370 | loadout3d                | crew_art vu=20008 seat=0 pilot=None patch=70001
+2026-12-07 16:02:24.698 | loadout3d                | weapons endpoint: sq_vu=8005 → squadron=trouvé aircraft=F-16 sq_stores_len=1000 stock=1000 ssd_idx=63 stock_max=51 rack_wids=300 seats=[0] hp=11 weapons=54 (51 dispo)
+2026-12-07 16:02:24.700 | loadout_limits           | classe indeterminee pour wid=492 ('20mm M61') : aucune limite rendue
+2026-12-07 16:02:32.139 | loadout3d                | set_weapon: vu=20008 seats=[0] hp=1 wid=159 count=1 (PENDING, non écrit sur disque)
+2026-12-07 16:02:32.148 | loadout_laser            | package=1169 laser_flights=1 my_code=1688
+2026-12-07 16:02:32.149 | loadout_laser_dtc        | LaserTGP=1688 staged=1
+2026-12-07 16:02:32.149 | loadout_laser_dtc        | LaserST=40 staged=1
+2026-12-07 16:02:34.913 | loadout3d                | validate wpn_f: vu=None seats=None → 7 avion(s)
+2026-12-07 16:02:34.925 | loadout_laser            | package=1169 laser_flights=1 my_code=1688
+2026-12-07 16:02:34.926 | loadout_laser_dtc        | LaserTGP=1688 staged=1
+2026-12-07 16:02:34.926 | loadout_laser_dtc        | LaserST=40 staged=1
+2026-12-07 16:02:34.933 | loadout_laser            | package=1169 laser_flights=1 my_code=1688
+2026-12-07 16:02:34.970 | loadout3d                | scene unit_ct=294 veh_ct=2464 ac_model=1909 (F-16CM-52) slots=11 stores=10 seat=0
+2026-12-07 16:02:34.970 | loadout3d                |   HP 0 wid=492 model=None slot=None : 20mm M61
+2026-12-07 16:02:34.970 | loadout3d                |   HP 1 wid=159 model=2016 slot=[-15.5211611, -2.89403009, 0.210897997] : AIM-120C AMRAAM
+2026-12-07 16:02:34.971 | loadout3d                |   HP 2 wid=158 model=1690 slot=[-13.25, -3.70681906, 0.164210007] : AIM-120B AMRAAM
+2026-12-07 16:02:34.971 | loadout3d                |   HP 3 wid=159 model=2016 slot=[-10.0, -1.72720599, 0.127838001] : AIM-120C AMRAAM
+2026-12-07 16:02:34.971 | loadout3d                |   HP 4 wid=93 model=1380 slot=[-6.0, 1.10453105, 0.0865229964] : Tank 370gal
+2026-12-07 16:02:34.971 | loadout3d                |   HP 5 wid=85 model=918 slot=[0.0, 1.08500099, -2.62065101] : Tank 300gal
+2026-12-07 16:02:34.971 | loadout3d                |   HP 6 wid=93 model=1380 slot=[6.0, 1.10453105, 0.0865229964] : Tank 370gal
+2026-12-07 16:02:34.971 | loadout3d                |   HP 7 wid=159 model=2016 slot=[10.0, -1.72720599, 0.127838001] : AIM-120C AMRAAM
+2026-12-07 16:02:34.971 | loadout3d                |   HP 8 wid=159 model=2016 slot=[13.25, -3.70681906, 0.164210007] : AIM-120C AMRAAM
+2026-12-07 16:02:34.971 | loadout3d                |   HP 9 wid=158 model=1690 slot=[15.5211611, -2.89403009, 0.210897997] : AIM-120B AMRAAM
+2026-12-07 16:02:34.974 | loadout_limits           | classe indeterminee pour wid=492 ('20mm M61') : aucune limite rendue
+2026-12-07 16:02:35.177 | loadout3d                | crew_art vu=20008 seat=0 pilot=None patch=70001
+2026-12-07 16:02:35.193 | loadout3d                | scene unit_ct=294 veh_ct=2464 ac_model=1909 (F-16CM-52) slots=11 stores=10 seat=0
+2026-12-07 16:02:35.193 | loadout3d                |   HP 0 wid=492 model=None slot=None : 20mm M61
+2026-12-07 16:02:35.193 | loadout3d                |   HP 1 wid=159 model=2016 slot=[-15.5211611, -2.89403009, 0.210897997] : AIM-120C AMRAAM
+2026-12-07 16:02:35.194 | loadout3d                |   HP 2 wid=158 model=1690 slot=[-13.25, -3.70681906, 0.164210007] : AIM-120B AMRAAM
+2026-12-07 16:02:35.194 | loadout3d                |   HP 3 wid=159 model=2016 slot=[-10.0, -1.72720599, 0.127838001] : AIM-120C AMRAAM
+2026-12-07 16:02:35.194 | loadout3d                |   HP 4 wid=93 model=1380 slot=[-6.0, 1.10453105, 0.0865229964] : Tank 370gal
+2026-12-07 16:02:35.195 | loadout3d                |   HP 5 wid=85 model=918 slot=[0.0, 1.08500099, -2.62065101] : Tank 300gal
+2026-12-07 16:02:35.195 | loadout3d                |   HP 6 wid=93 model=1380 slot=[6.0, 1.10453105, 0.0865229964] : Tank 370gal
+2026-12-07 16:02:35.195 | loadout3d                |   HP 7 wid=159 model=2016 slot=[10.0, -1.72720599, 0.127838001] : AIM-120C AMRAAM
+2026-12-07 16:02:35.195 | loadout3d                |   HP 8 wid=159 model=2016 slot=[13.25, -3.70681906, 0.164210007] : AIM-120C AMRAAM
+2026-12-07 16:02:35.195 | loadout3d                |   HP 9 wid=158 model=1690 slot=[15.5211611, -2.89403009, 0.210897997] : AIM-120B AMRAAM
+2026-12-07 16:02:35.199 | loadout_limits           | classe indeterminee pour wid=492 ('20mm M61') : aucune limite rendue
+2026-12-07 16:02:35.410 | loadout3d                | _build_loadout_grow_mods: Plasma 4 vu=c:1190 1→4 entrée(s) d'emport (4 avion(s) au vol ; 0 de préservation)
+2026-12-07 16:02:35.410 | loadout3d                | _build_loadout_grow_mods: Cyborg 2 vu=c:1221 1→4 entrée(s) d'emport (4 avion(s) au vol ; 0 de préservation)
+2026-12-07 16:02:35.411 | loadout3d                | _build_loadout_grow_mods: Jaguar 6 vu=c:1222 1→4 entrée(s) d'emport (4 avion(s) au vol ; 0 de préservation)
+2026-12-07 16:02:35.413 | campaign_mods            | {'fpln': 0, 'loadout': 9, 'laser': 0, 'bullseye': 0, 'deletes': 0, 'packages': 0, 'squadron': 1} sig=<empreinte masquée>
+2026-12-07 16:02:35.428 | loadout3d                | crew_art vu=20008 seat=0 pilot=None patch=70001
+2026-12-07 16:02:35.435 | loadout3d                | _build_loadout_grow_mods: Plasma 4 vu=c:1190 1→4 entrée(s) d'emport (4 avion(s) au vol ; 0 de préservation)
+2026-12-07 16:02:35.436 | loadout3d                | _build_loadout_grow_mods: Cyborg 2 vu=c:1221 1→4 entrée(s) d'emport (4 avion(s) au vol ; 0 de préservation)
+2026-12-07 16:02:35.437 | loadout3d                | _build_loadout_grow_mods: Jaguar 6 vu=c:1222 1→4 entrée(s) d'emport (4 avion(s) au vol ; 0 de préservation)
+2026-12-07 16:02:35.612 | campaign_mods            | {'fpln': 0, 'loadout': 9, 'laser': 0, 'bullseye': 0, 'deletes': 0, 'packages': 0, 'squadron': 1} sig=<empreinte masquée>
+2026-12-07 16:02:35.637 | link16_fill              | package=8 (-0) buddies=0 (-0)
+2026-12-07 16:02:35.644 | radiomap_service         | radiomap path=C:\Falcon BMS 4.38\Data\Campaign\RadioMap.dat entries=1530 (campaigndir)
+2026-12-07 16:02:35.645 | mission_support          | awacs: bms nearest vu=20010
+2026-12-07 16:02:35.649 | radiomap_service         | radiomap path=C:\Falcon BMS 4.38\Data\Campaign\RadioMap.dat entries=1530 (campaigndir)
+2026-12-07 16:02:35.649 | package_comms            | tactical ch=6 primary=Plasma 4 uhf=366.375
+2026-12-07 16:02:35.660 | dtc_render               | path=Rouge.ini n_stpt=24 n_lines=2 n_ppt=0 n_dpi=0 n_divert=0 n_sections=48 hash=94b67885
+2026-12-07 16:02:35.684 | link16_fill              | package=8 (-0) buddies=0 (-0)
+2026-12-07 16:02:35.691 | radiomap_service         | radiomap path=C:\Falcon BMS 4.38\Data\Campaign\RadioMap.dat entries=1530 (campaigndir)
+2026-12-07 16:02:35.692 | mission_support          | awacs: bms nearest vu=20010
+2026-12-07 16:02:35.697 | radiomap_service         | radiomap path=C:\Falcon BMS 4.38\Data\Campaign\RadioMap.dat entries=1530 (campaigndir)
+2026-12-07 16:02:35.697 | package_comms            | tactical ch=6 primary=Plasma 4 uhf=366.375
+2026-12-07 16:02:35.707 | dtc_render               | path=Rouge.ini n_stpt=24 n_lines=2 n_ppt=0 n_dpi=0 n_divert=0 n_sections=48 hash=94b67885
+2026-12-07 16:02:35.733 | loadout3d                | weapons endpoint: sq_vu=8005 → squadron=trouvé aircraft=F-16 sq_stores_len=1000 stock=1000 ssd_idx=63 stock_max=51 rack_wids=300 seats=[0] hp=11 weapons=54 (51 dispo)
+2026-12-07 16:02:35.735 | loadout_limits           | classe indeterminee pour wid=492 ('20mm M61') : aucune limite rendue
+2026-12-07 16:02:36.002 | loadout3d                | weapons endpoint: sq_vu=8005 → squadron=trouvé aircraft=F-16 sq_stores_len=1000 stock=1000 ssd_idx=63 stock_max=51 rack_wids=300 seats=[0] hp=11 weapons=54 (51 dispo)
+2026-12-07 16:02:36.004 | loadout_limits           | classe indeterminee pour wid=492 ('20mm M61') : aucune limite rendue
+2026-12-07 16:02:43.375 | loadout3d                | set_weapon: vu=20008 seats=[0] hp=2 wid=159 count=1 (PENDING, non écrit sur disque)
+2026-12-07 16:02:43.387 | loadout_laser            | package=1169 laser_flights=1 my_code=1688
+2026-12-07 16:02:43.388 | loadout_laser_dtc        | LaserTGP=1688 staged=1
+2026-12-07 16:02:43.388 | loadout_laser_dtc        | LaserST=40 staged=1
+2026-12-07 16:02:45.861 | loadout3d                | validate wpn_f: vu=None seats=None → 1 avion(s)
+2026-12-07 16:02:45.874 | loadout_laser            | package=1169 laser_flights=1 my_code=1688
+2026-12-07 16:02:45.875 | loadout_laser_dtc        | LaserTGP=1688 staged=1
+2026-12-07 16:02:45.875 | loadout_laser_dtc        | LaserST=40 staged=1
+2026-12-07 16:02:45.882 | loadout_laser            | package=1169 laser_flights=1 my_code=1688
+2026-12-07 16:02:45.913 | loadout3d                | scene unit_ct=294 veh_ct=2464 ac_model=1909 (F-16CM-52) slots=11 stores=10 seat=0
+2026-12-07 16:02:45.913 | loadout3d                |   HP 0 wid=492 model=None slot=None : 20mm M61
+2026-12-07 16:02:45.913 | loadout3d                |   HP 1 wid=159 model=2016 slot=[-15.5211611, -2.89403009, 0.210897997] : AIM-120C AMRAAM
+2026-12-07 16:02:45.913 | loadout3d                |   HP 2 wid=159 model=2016 slot=[-13.25, -3.70681906, 0.164210007] : AIM-120C AMRAAM
+2026-12-07 16:02:45.913 | loadout3d                |   HP 3 wid=159 model=2016 slot=[-10.0, -1.72720599, 0.127838001] : AIM-120C AMRAAM
+2026-12-07 16:02:45.913 | loadout3d                |   HP 4 wid=93 model=1380 slot=[-6.0, 1.10453105, 0.0865229964] : Tank 370gal
+2026-12-07 16:02:45.913 | loadout3d                |   HP 5 wid=85 model=918 slot=[0.0, 1.08500099, -2.62065101] : Tank 300gal
+2026-12-07 16:02:45.913 | loadout3d                |   HP 6 wid=93 model=1380 slot=[6.0, 1.10453105, 0.0865229964] : Tank 370gal
+2026-12-07 16:02:45.913 | loadout3d                |   HP 7 wid=159 model=2016 slot=[10.0, -1.72720599, 0.127838001] : AIM-120C AMRAAM
+2026-12-07 16:02:45.913 | loadout3d                |   HP 8 wid=159 model=2016 slot=[13.25, -3.70681906, 0.164210007] : AIM-120C AMRAAM
+2026-12-07 16:02:45.913 | loadout3d                |   HP 9 wid=158 model=1690 slot=[15.5211611, -2.89403009, 0.210897997] : AIM-120B AMRAAM
+2026-12-07 16:02:45.917 | loadout_limits           | classe indeterminee pour wid=492 ('20mm M61') : aucune limite rendue
+2026-12-07 16:02:46.123 | loadout3d                | crew_art vu=20008 seat=0 pilot=None patch=70001
+2026-12-07 16:02:46.140 | loadout3d                | scene unit_ct=294 veh_ct=2464 ac_model=1909 (F-16CM-52) slots=11 stores=10 seat=0
+2026-12-07 16:02:46.140 | loadout3d                |   HP 0 wid=492 model=None slot=None : 20mm M61
+2026-12-07 16:02:46.140 | loadout3d                |   HP 1 wid=159 model=2016 slot=[-15.5211611, -2.89403009, 0.210897997] : AIM-120C AMRAAM
+2026-12-07 16:02:46.141 | loadout3d                |   HP 2 wid=159 model=2016 slot=[-13.25, -3.70681906, 0.164210007] : AIM-120C AMRAAM
+2026-12-07 16:02:46.141 | loadout3d                |   HP 3 wid=159 model=2016 slot=[-10.0, -1.72720599, 0.127838001] : AIM-120C AMRAAM
+2026-12-07 16:02:46.141 | loadout3d                |   HP 4 wid=93 model=1380 slot=[-6.0, 1.10453105, 0.0865229964] : Tank 370gal
+2026-12-07 16:02:46.141 | loadout3d                |   HP 5 wid=85 model=918 slot=[0.0, 1.08500099, -2.62065101] : Tank 300gal
+2026-12-07 16:02:46.141 | loadout3d                |   HP 6 wid=93 model=1380 slot=[6.0, 1.10453105, 0.0865229964] : Tank 370gal
+2026-12-07 16:02:46.141 | loadout3d                |   HP 7 wid=159 model=2016 slot=[10.0, -1.72720599, 0.127838001] : AIM-120C AMRAAM
+2026-12-07 16:02:46.141 | loadout3d                |   HP 8 wid=159 model=2016 slot=[13.25, -3.70681906, 0.164210007] : AIM-120C AMRAAM
+2026-12-07 16:02:46.141 | loadout3d                |   HP 9 wid=158 model=1690 slot=[15.5211611, -2.89403009, 0.210897997] : AIM-120B AMRAAM
+2026-12-07 16:02:46.146 | loadout_limits           | classe indeterminee pour wid=492 ('20mm M61') : aucune limite rendue
+2026-12-07 16:02:46.355 | loadout3d                | _build_loadout_grow_mods: Plasma 4 vu=c:1190 1→4 entrée(s) d'emport (4 avion(s) au vol ; 0 de préservation)
+2026-12-07 16:02:46.356 | loadout3d                | _build_loadout_grow_mods: Cyborg 2 vu=c:1221 1→4 entrée(s) d'emport (4 avion(s) au vol ; 0 de préservation)
+2026-12-07 16:02:46.356 | loadout3d                | _build_loadout_grow_mods: Jaguar 6 vu=c:1222 1→4 entrée(s) d'emport (4 avion(s) au vol ; 0 de préservation)
+2026-12-07 16:02:46.358 | campaign_mods            | {'fpln': 0, 'loadout': 10, 'laser': 0, 'bullseye': 0, 'deletes': 0, 'packages': 0, 'squadron': 1} sig=<empreinte masquée>
+2026-12-07 16:02:46.370 | loadout3d                | crew_art vu=20008 seat=0 pilot=None patch=70001
+2026-12-07 16:02:46.375 | loadout3d                | _build_loadout_grow_mods: Plasma 4 vu=c:1190 1→4 entrée(s) d'emport (4 avion(s) au vol ; 0 de préservation)
+2026-12-07 16:02:46.375 | loadout3d                | _build_loadout_grow_mods: Cyborg 2 vu=c:1221 1→4 entrée(s) d'emport (4 avion(s) au vol ; 0 de préservation)
+2026-12-07 16:02:46.376 | loadout3d                | _build_loadout_grow_mods: Jaguar 6 vu=c:1222 1→4 entrée(s) d'emport (4 avion(s) au vol ; 0 de préservation)
+2026-12-07 16:02:46.379 | campaign_mods            | {'fpln': 0, 'loadout': 10, 'laser': 0, 'bullseye': 0, 'deletes': 0, 'packages': 0, 'squadron': 1} sig=<empreinte masquée>
+2026-12-07 16:02:46.590 | link16_fill              | package=8 (-0) buddies=0 (-0)
+2026-12-07 16:02:46.598 | radiomap_service         | radiomap path=C:\Falcon BMS 4.38\Data\Campaign\RadioMap.dat entries=1530 (campaigndir)
+2026-12-07 16:02:46.599 | mission_support          | awacs: bms nearest vu=20010
+2026-12-07 16:02:46.603 | radiomap_service         | radiomap path=C:\Falcon BMS 4.38\Data\Campaign\RadioMap.dat entries=1530 (campaigndir)
+2026-12-07 16:02:46.604 | package_comms            | tactical ch=6 primary=Plasma 4 uhf=366.375
+2026-12-07 16:02:46.614 | dtc_render               | path=Rouge.ini n_stpt=24 n_lines=2 n_ppt=0 n_dpi=0 n_divert=0 n_sections=48 hash=94b67885
+2026-12-07 16:02:46.638 | link16_fill              | package=8 (-0) buddies=0 (-0)
+2026-12-07 16:02:46.644 | radiomap_service         | radiomap path=C:\Falcon BMS 4.38\Data\Campaign\RadioMap.dat entries=1530 (campaigndir)
+2026-12-07 16:02:46.645 | mission_support          | awacs: bms nearest vu=20010
+2026-12-07 16:02:46.650 | radiomap_service         | radiomap path=C:\Falcon BMS 4.38\Data\Campaign\RadioMap.dat entries=1530 (campaigndir)
+2026-12-07 16:02:46.650 | package_comms            | tactical ch=6 primary=Plasma 4 uhf=366.375
+2026-12-07 16:02:46.661 | dtc_render               | path=Rouge.ini n_stpt=24 n_lines=2 n_ppt=0 n_dpi=0 n_divert=0 n_sections=48 hash=94b67885
+2026-12-07 16:02:46.685 | loadout3d                | weapons endpoint: sq_vu=8005 → squadron=trouvé aircraft=F-16 sq_stores_len=1000 stock=1000 ssd_idx=63 stock_max=51 rack_wids=300 seats=[0] hp=11 weapons=54 (51 dispo)
+2026-12-07 16:02:46.687 | loadout_limits           | classe indeterminee pour wid=492 ('20mm M61') : aucune limite rendue
+2026-12-07 16:02:46.954 | loadout3d                | weapons endpoint: sq_vu=8005 → squadron=trouvé aircraft=F-16 sq_stores_len=1000 stock=1000 ssd_idx=63 stock_max=51 rack_wids=300 seats=[0] hp=11 weapons=54 (51 dispo)
+2026-12-07 16:02:46.956 | loadout_limits           | classe indeterminee pour wid=492 ('20mm M61') : aucune limite rendue
+2026-12-07 16:03:01.790 | loadout3d                | set_weapon: vu=20008 seats=[0] hp=9 wid=159 count=1 (PENDING, non écrit sur disque)
+2026-12-07 16:03:01.799 | loadout_laser            | package=1169 laser_flights=1 my_code=1688
+2026-12-07 16:03:01.800 | loadout_laser_dtc        | LaserTGP=1688 staged=1
+2026-12-07 16:03:01.800 | loadout_laser_dtc        | LaserST=40 staged=1
+2026-12-07 16:03:03.233 | loadout3d                | validate wpn_f: vu=None seats=None → 1 avion(s)
+2026-12-07 16:03:03.247 | loadout_laser            | package=1169 laser_flights=1 my_code=1688
+2026-12-07 16:03:03.248 | loadout_laser_dtc        | LaserTGP=1688 staged=1
+2026-12-07 16:03:03.249 | loadout_laser_dtc        | LaserST=40 staged=1
+2026-12-07 16:03:03.255 | loadout_laser            | package=1169 laser_flights=1 my_code=1688
+2026-12-07 16:03:03.285 | loadout3d                | scene unit_ct=294 veh_ct=2464 ac_model=1909 (F-16CM-52) slots=11 stores=10 seat=0
+2026-12-07 16:03:03.285 | loadout3d                |   HP 0 wid=492 model=None slot=None : 20mm M61
+2026-12-07 16:03:03.285 | loadout3d                |   HP 1 wid=159 model=2016 slot=[-15.5211611, -2.89403009, 0.210897997] : AIM-120C AMRAAM
+2026-12-07 16:03:03.285 | loadout3d                |   HP 2 wid=159 model=2016 slot=[-13.25, -3.70681906, 0.164210007] : AIM-120C AMRAAM
+2026-12-07 16:03:03.285 | loadout3d                |   HP 3 wid=159 model=2016 slot=[-10.0, -1.72720599, 0.127838001] : AIM-120C AMRAAM
+2026-12-07 16:03:03.285 | loadout3d                |   HP 4 wid=93 model=1380 slot=[-6.0, 1.10453105, 0.0865229964] : Tank 370gal
+2026-12-07 16:03:03.285 | loadout3d                |   HP 5 wid=85 model=918 slot=[0.0, 1.08500099, -2.62065101] : Tank 300gal
+2026-12-07 16:03:03.285 | loadout3d                |   HP 6 wid=93 model=1380 slot=[6.0, 1.10453105, 0.0865229964] : Tank 370gal
+2026-12-07 16:03:03.285 | loadout3d                |   HP 7 wid=159 model=2016 slot=[10.0, -1.72720599, 0.127838001] : AIM-120C AMRAAM
+2026-12-07 16:03:03.285 | loadout3d                |   HP 8 wid=159 model=2016 slot=[13.25, -3.70681906, 0.164210007] : AIM-120C AMRAAM
+2026-12-07 16:03:03.285 | loadout3d                |   HP 9 wid=159 model=2016 slot=[15.5211611, -2.89403009, 0.210897997] : AIM-120C AMRAAM
+2026-12-07 16:03:03.289 | loadout_limits           | classe indeterminee pour wid=492 ('20mm M61') : aucune limite rendue
+2026-12-07 16:03:03.493 | loadout3d                | crew_art vu=20008 seat=0 pilot=None patch=70001
+2026-12-07 16:03:03.510 | loadout3d                | scene unit_ct=294 veh_ct=2464 ac_model=1909 (F-16CM-52) slots=11 stores=10 seat=0
+2026-12-07 16:03:03.510 | loadout3d                |   HP 0 wid=492 model=None slot=None : 20mm M61
+2026-12-07 16:03:03.510 | loadout3d                |   HP 1 wid=159 model=2016 slot=[-15.5211611, -2.89403009, 0.210897997] : AIM-120C AMRAAM
+2026-12-07 16:03:03.510 | loadout3d                |   HP 2 wid=159 model=2016 slot=[-13.25, -3.70681906, 0.164210007] : AIM-120C AMRAAM
+2026-12-07 16:03:03.510 | loadout3d                |   HP 3 wid=159 model=2016 slot=[-10.0, -1.72720599, 0.127838001] : AIM-120C AMRAAM
+2026-12-07 16:03:03.511 | loadout3d                |   HP 4 wid=93 model=1380 slot=[-6.0, 1.10453105, 0.0865229964] : Tank 370gal
+2026-12-07 16:03:03.511 | loadout3d                |   HP 5 wid=85 model=918 slot=[0.0, 1.08500099, -2.62065101] : Tank 300gal
+2026-12-07 16:03:03.511 | loadout3d                |   HP 6 wid=93 model=1380 slot=[6.0, 1.10453105, 0.0865229964] : Tank 370gal
+2026-12-07 16:03:03.511 | loadout3d                |   HP 7 wid=159 model=2016 slot=[10.0, -1.72720599, 0.127838001] : AIM-120C AMRAAM
+2026-12-07 16:03:03.511 | loadout3d                |   HP 8 wid=159 model=2016 slot=[13.25, -3.70681906, 0.164210007] : AIM-120C AMRAAM
+2026-12-07 16:03:03.511 | loadout3d                |   HP 9 wid=159 model=2016 slot=[15.5211611, -2.89403009, 0.210897997] : AIM-120C AMRAAM
+2026-12-07 16:03:03.515 | loadout_limits           | classe indeterminee pour wid=492 ('20mm M61') : aucune limite rendue
+2026-12-07 16:03:03.724 | loadout3d                | _build_loadout_grow_mods: Plasma 4 vu=c:1190 1→4 entrée(s) d'emport (4 avion(s) au vol ; 0 de préservation)
+2026-12-07 16:03:03.724 | loadout3d                | _build_loadout_grow_mods: Cyborg 2 vu=c:1221 1→4 entrée(s) d'emport (4 avion(s) au vol ; 0 de préservation)
+2026-12-07 16:03:03.724 | loadout3d                | _build_loadout_grow_mods: Jaguar 6 vu=c:1222 1→4 entrée(s) d'emport (4 avion(s) au vol ; 0 de préservation)
+2026-12-07 16:03:03.727 | campaign_mods            | {'fpln': 0, 'loadout': 11, 'laser': 0, 'bullseye': 0, 'deletes': 0, 'packages': 0, 'squadron': 1} sig=<empreinte masquée>
+2026-12-07 16:03:03.731 | loadout3d                | crew_art vu=20008 seat=0 pilot=None patch=70001
+2026-12-07 16:03:03.742 | loadout3d                | _build_loadout_grow_mods: Plasma 4 vu=c:1190 1→4 entrée(s) d'emport (4 avion(s) au vol ; 0 de préservation)
+2026-12-07 16:03:03.742 | loadout3d                | _build_loadout_grow_mods: Cyborg 2 vu=c:1221 1→4 entrée(s) d'emport (4 avion(s) au vol ; 0 de préservation)
+2026-12-07 16:03:03.923 | loadout3d                | _build_loadout_grow_mods: Jaguar 6 vu=c:1222 1→4 entrée(s) d'emport (4 avion(s) au vol ; 0 de préservation)
+2026-12-07 16:03:03.928 | campaign_mods            | {'fpln': 0, 'loadout': 11, 'laser': 0, 'bullseye': 0, 'deletes': 0, 'packages': 0, 'squadron': 1} sig=<empreinte masquée>
+2026-12-07 16:03:03.956 | link16_fill              | package=8 (-0) buddies=0 (-0)
+2026-12-07 16:03:03.962 | radiomap_service         | radiomap path=C:\Falcon BMS 4.38\Data\Campaign\RadioMap.dat entries=1530 (campaigndir)
+2026-12-07 16:03:03.963 | mission_support          | awacs: bms nearest vu=20010
+2026-12-07 16:03:03.966 | radiomap_service         | radiomap path=C:\Falcon BMS 4.38\Data\Campaign\RadioMap.dat entries=1530 (campaigndir)
+2026-12-07 16:03:03.966 | package_comms            | tactical ch=6 primary=Plasma 4 uhf=366.375
+2026-12-07 16:03:03.975 | dtc_render               | path=Rouge.ini n_stpt=24 n_lines=2 n_ppt=0 n_dpi=0 n_divert=0 n_sections=48 hash=94b67885
+2026-12-07 16:03:04.003 | link16_fill              | package=8 (-0) buddies=0 (-0)
+2026-12-07 16:03:04.010 | radiomap_service         | radiomap path=C:\Falcon BMS 4.38\Data\Campaign\RadioMap.dat entries=1530 (campaigndir)
+2026-12-07 16:03:04.010 | mission_support          | awacs: bms nearest vu=20010
+2026-12-07 16:03:04.013 | radiomap_service         | radiomap path=C:\Falcon BMS 4.38\Data\Campaign\RadioMap.dat entries=1530 (campaigndir)
+2026-12-07 16:03:04.013 | package_comms            | tactical ch=6 primary=Plasma 4 uhf=366.375
+2026-12-07 16:03:04.023 | dtc_render               | path=Rouge.ini n_stpt=24 n_lines=2 n_ppt=0 n_dpi=0 n_divert=0 n_sections=48 hash=94b67885
+2026-12-07 16:03:04.050 | loadout3d                | weapons endpoint: sq_vu=8005 → squadron=trouvé aircraft=F-16 sq_stores_len=1000 stock=1000 ssd_idx=63 stock_max=51 rack_wids=300 seats=[0] hp=11 weapons=54 (51 dispo)
+2026-12-07 16:03:04.052 | loadout_limits           | classe indeterminee pour wid=492 ('20mm M61') : aucune limite rendue
+2026-12-07 16:03:04.514 | loadout3d                | weapons endpoint: sq_vu=8005 → squadron=trouvé aircraft=F-16 sq_stores_len=1000 stock=1000 ssd_idx=63 stock_max=51 rack_wids=300 seats=[0] hp=11 weapons=54 (51 dispo)
+2026-12-07 16:03:04.516 | loadout_limits           | classe indeterminee pour wid=492 ('20mm M61') : aucune limite rendue
+2026-12-07 16:03:21.075 | loadout3d                | copy_config: vu=20008 source=0 targets=[1, 2, 3] changed=9
+2026-12-07 16:03:21.099 | loadout3d                | scene unit_ct=294 veh_ct=2464 ac_model=1909 (F-16CM-52) slots=11 stores=10 seat=0
+2026-12-07 16:03:21.099 | loadout3d                |   HP 0 wid=492 model=None slot=None : 20mm M61
+2026-12-07 16:03:21.099 | loadout3d                |   HP 1 wid=159 model=2016 slot=[-15.5211611, -2.89403009, 0.210897997] : AIM-120C AMRAAM
+2026-12-07 16:03:21.099 | loadout3d                |   HP 2 wid=159 model=2016 slot=[-13.25, -3.70681906, 0.164210007] : AIM-120C AMRAAM
+2026-12-07 16:03:21.099 | loadout3d                |   HP 3 wid=159 model=2016 slot=[-10.0, -1.72720599, 0.127838001] : AIM-120C AMRAAM
+2026-12-07 16:03:21.099 | loadout3d                |   HP 4 wid=93 model=1380 slot=[-6.0, 1.10453105, 0.0865229964] : Tank 370gal
+2026-12-07 16:03:21.099 | loadout3d                |   HP 5 wid=85 model=918 slot=[0.0, 1.08500099, -2.62065101] : Tank 300gal
+2026-12-07 16:03:21.099 | loadout3d                |   HP 6 wid=93 model=1380 slot=[6.0, 1.10453105, 0.0865229964] : Tank 370gal
+2026-12-07 16:03:21.099 | loadout3d                |   HP 7 wid=159 model=2016 slot=[10.0, -1.72720599, 0.127838001] : AIM-120C AMRAAM
+2026-12-07 16:03:21.100 | loadout3d                |   HP 8 wid=159 model=2016 slot=[13.25, -3.70681906, 0.164210007] : AIM-120C AMRAAM
+2026-12-07 16:03:21.100 | loadout3d                |   HP 9 wid=159 model=2016 slot=[15.5211611, -2.89403009, 0.210897997] : AIM-120C AMRAAM
+2026-12-07 16:03:21.103 | loadout_limits           | classe indeterminee pour wid=492 ('20mm M61') : aucune limite rendue
+2026-12-07 16:03:21.300 | loadout3d                | crew_art vu=20008 seat=0 pilot=None patch=70001
+2026-12-07 16:03:21.615 | loadout3d                | weapons endpoint: sq_vu=8005 → squadron=trouvé aircraft=F-16 sq_stores_len=1000 stock=1000 ssd_idx=63 stock_max=51 rack_wids=300 seats=[0] hp=11 weapons=54 (51 dispo)
+2026-12-07 16:03:21.617 | loadout_limits           | classe indeterminee pour wid=492 ('20mm M61') : aucune limite rendue
+2026-12-07 16:03:25.320 | loadout3d                | validate wpn_f: vu=None seats=None → 3 avion(s)
+2026-12-07 16:03:25.330 | loadout_laser            | package=1169 laser_flights=1 my_code=1688
+2026-12-07 16:03:25.331 | loadout_laser_dtc        | LaserTGP=1688 staged=1
+2026-12-07 16:03:25.331 | loadout_laser_dtc        | LaserST=40 staged=1
+2026-12-07 16:03:25.340 | loadout_laser            | package=1169 laser_flights=1 my_code=1688
+2026-12-07 16:03:25.371 | loadout3d                | scene unit_ct=294 veh_ct=2464 ac_model=1909 (F-16CM-52) slots=11 stores=10 seat=0
+2026-12-07 16:03:25.371 | loadout3d                |   HP 0 wid=492 model=None slot=None : 20mm M61
+2026-12-07 16:03:25.371 | loadout3d                |   HP 1 wid=159 model=2016 slot=[-15.5211611, -2.89403009, 0.210897997] : AIM-120C AMRAAM
+2026-12-07 16:03:25.371 | loadout3d                |   HP 2 wid=159 model=2016 slot=[-13.25, -3.70681906, 0.164210007] : AIM-120C AMRAAM
+2026-12-07 16:03:25.371 | loadout3d                |   HP 3 wid=159 model=2016 slot=[-10.0, -1.72720599, 0.127838001] : AIM-120C AMRAAM
+2026-12-07 16:03:25.371 | loadout3d                |   HP 4 wid=93 model=1380 slot=[-6.0, 1.10453105, 0.0865229964] : Tank 370gal
+2026-12-07 16:03:25.371 | loadout3d                |   HP 5 wid=85 model=918 slot=[0.0, 1.08500099, -2.62065101] : Tank 300gal
+2026-12-07 16:03:25.371 | loadout3d                |   HP 6 wid=93 model=1380 slot=[6.0, 1.10453105, 0.0865229964] : Tank 370gal
+2026-12-07 16:03:25.371 | loadout3d                |   HP 7 wid=159 model=2016 slot=[10.0, -1.72720599, 0.127838001] : AIM-120C AMRAAM
+2026-12-07 16:03:25.371 | loadout3d                |   HP 8 wid=159 model=2016 slot=[13.25, -3.70681906, 0.164210007] : AIM-120C AMRAAM
+2026-12-07 16:03:25.371 | loadout3d                |   HP 9 wid=159 model=2016 slot=[15.5211611, -2.89403009, 0.210897997] : AIM-120C AMRAAM
+2026-12-07 16:03:25.375 | loadout_limits           | classe indeterminee pour wid=492 ('20mm M61') : aucune limite rendue
+2026-12-07 16:03:25.576 | loadout3d                | crew_art vu=20008 seat=0 pilot=None patch=70001
+2026-12-07 16:03:25.597 | loadout3d                | scene unit_ct=294 veh_ct=2464 ac_model=1909 (F-16CM-52) slots=11 stores=10 seat=0
+2026-12-07 16:03:25.597 | loadout3d                |   HP 0 wid=492 model=None slot=None : 20mm M61
+2026-12-07 16:03:25.597 | loadout3d                |   HP 1 wid=159 model=2016 slot=[-15.5211611, -2.89403009, 0.210897997] : AIM-120C AMRAAM
+2026-12-07 16:03:25.597 | loadout3d                |   HP 2 wid=159 model=2016 slot=[-13.25, -3.70681906, 0.164210007] : AIM-120C AMRAAM
+2026-12-07 16:03:25.597 | loadout3d                |   HP 3 wid=159 model=2016 slot=[-10.0, -1.72720599, 0.127838001] : AIM-120C AMRAAM
+2026-12-07 16:03:25.597 | loadout3d                |   HP 4 wid=93 model=1380 slot=[-6.0, 1.10453105, 0.0865229964] : Tank 370gal
+2026-12-07 16:03:25.597 | loadout3d                |   HP 5 wid=85 model=918 slot=[0.0, 1.08500099, -2.62065101] : Tank 300gal
+2026-12-07 16:03:25.597 | loadout3d                |   HP 6 wid=93 model=1380 slot=[6.0, 1.10453105, 0.0865229964] : Tank 370gal
+2026-12-07 16:03:25.598 | loadout3d                |   HP 7 wid=159 model=2016 slot=[10.0, -1.72720599, 0.127838001] : AIM-120C AMRAAM
+2026-12-07 16:03:25.598 | loadout3d                |   HP 8 wid=159 model=2016 slot=[13.25, -3.70681906, 0.164210007] : AIM-120C AMRAAM
+2026-12-07 16:03:25.598 | loadout3d                |   HP 9 wid=159 model=2016 slot=[15.5211611, -2.89403009, 0.210897997] : AIM-120C AMRAAM
+2026-12-07 16:03:25.602 | loadout_limits           | classe indeterminee pour wid=492 ('20mm M61') : aucune limite rendue
+2026-12-07 16:03:25.826 | loadout3d                | crew_art vu=20008 seat=0 pilot=None patch=70001
+2026-12-07 16:03:25.830 | loadout3d                | _build_loadout_grow_mods: Plasma 4 vu=c:1190 1→4 entrée(s) d'emport (4 avion(s) au vol ; 0 de préservation)
+2026-12-07 16:03:25.831 | loadout3d                | _build_loadout_grow_mods: Cyborg 2 vu=c:1221 1→4 entrée(s) d'emport (4 avion(s) au vol ; 0 de préservation)
+2026-12-07 16:03:25.832 | loadout3d                | _build_loadout_grow_mods: Jaguar 6 vu=c:1222 1→4 entrée(s) d'emport (4 avion(s) au vol ; 0 de préservation)
+2026-12-07 16:03:25.834 | campaign_mods            | {'fpln': 0, 'loadout': 11, 'laser': 0, 'bullseye': 0, 'deletes': 0, 'packages': 0, 'squadron': 1} sig=<empreinte masquée>
+2026-12-07 16:03:26.033 | loadout3d                | _build_loadout_grow_mods: Plasma 4 vu=c:1190 1→4 entrée(s) d'emport (4 avion(s) au vol ; 0 de préservation)
+2026-12-07 16:03:26.033 | loadout3d                | _build_loadout_grow_mods: Cyborg 2 vu=c:1221 1→4 entrée(s) d'emport (4 avion(s) au vol ; 0 de préservation)
+2026-12-07 16:03:26.033 | loadout3d                | _build_loadout_grow_mods: Jaguar 6 vu=c:1222 1→4 entrée(s) d'emport (4 avion(s) au vol ; 0 de préservation)
+2026-12-07 16:03:26.035 | campaign_mods            | {'fpln': 0, 'loadout': 11, 'laser': 0, 'bullseye': 0, 'deletes': 0, 'packages': 0, 'squadron': 1} sig=<empreinte masquée>
+2026-12-07 16:03:26.052 | link16_fill              | package=8 (-0) buddies=0 (-0)
+2026-12-07 16:03:26.058 | radiomap_service         | radiomap path=C:\Falcon BMS 4.38\Data\Campaign\RadioMap.dat entries=1530 (campaigndir)
+2026-12-07 16:03:26.059 | mission_support          | awacs: bms nearest vu=20010
+2026-12-07 16:03:26.062 | radiomap_service         | radiomap path=C:\Falcon BMS 4.38\Data\Campaign\RadioMap.dat entries=1530 (campaigndir)
+2026-12-07 16:03:26.062 | package_comms            | tactical ch=6 primary=Plasma 4 uhf=366.375
+2026-12-07 16:03:26.072 | dtc_render               | path=Rouge.ini n_stpt=24 n_lines=2 n_ppt=0 n_dpi=0 n_divert=0 n_sections=48 hash=94b67885
+2026-12-07 16:03:26.103 | link16_fill              | package=8 (-0) buddies=0 (-0)
+2026-12-07 16:03:26.110 | radiomap_service         | radiomap path=C:\Falcon BMS 4.38\Data\Campaign\RadioMap.dat entries=1530 (campaigndir)
+2026-12-07 16:03:26.111 | mission_support          | awacs: bms nearest vu=20010
+2026-12-07 16:03:26.113 | radiomap_service         | radiomap path=C:\Falcon BMS 4.38\Data\Campaign\RadioMap.dat entries=1530 (campaigndir)
+2026-12-07 16:03:26.114 | package_comms            | tactical ch=6 primary=Plasma 4 uhf=366.375
+2026-12-07 16:03:26.124 | dtc_render               | path=Rouge.ini n_stpt=24 n_lines=2 n_ppt=0 n_dpi=0 n_divert=0 n_sections=48 hash=94b67885
+2026-12-07 16:03:26.153 | loadout3d                | weapons endpoint: sq_vu=8005 → squadron=trouvé aircraft=F-16 sq_stores_len=1000 stock=1000 ssd_idx=63 stock_max=51 rack_wids=300 seats=[0] hp=11 weapons=54 (51 dispo)
+2026-12-07 16:03:26.155 | loadout_limits           | classe indeterminee pour wid=492 ('20mm M61') : aucune limite rendue
+2026-12-07 16:03:26.446 | loadout3d                | weapons endpoint: sq_vu=8005 → squadron=trouvé aircraft=F-16 sq_stores_len=1000 stock=1000 ssd_idx=63 stock_max=51 rack_wids=300 seats=[0] hp=11 weapons=54 (51 dispo)
+2026-12-07 16:03:26.448 | loadout_limits           | classe indeterminee pour wid=492 ('20mm M61') : aucune limite rendue
+2026-12-07 16:03:31.429 | loadout3d                | scene unit_ct=280 veh_ct=160 ac_model=898 (F-15C) slots=11 stores=11 seat=0
+2026-12-07 16:03:31.430 | loadout3d                |   HP 0 wid=492 model=None slot=None : 20mm M61
+2026-12-07 16:03:31.430 | loadout3d                |   HP 1 wid=158 model=1690 slot=[-10.6520004, 1.19839001, 0.572604001] : AIM-120B AMRAAM
+2026-12-07 16:03:31.430 | loadout3d                |   HP 2 wid=159 model=2016 slot=[-8.57439041, 1.19839001, 0.572605014] : AIM-120C AMRAAM
+2026-12-07 16:03:31.430 | loadout3d                |   HP 3 wid=158 model=1690 slot=[-4.82821989, 5.65186024, -1.59680998] : AIM-120B AMRAAM
+2026-12-07 16:03:31.430 | loadout3d                |   HP 4 wid=159 model=2016 slot=[-4.49561024, -7.15145016, -1.64473999] : AIM-120C AMRAAM
+2026-12-07 16:03:31.430 | loadout3d                |   HP 5 wid=130 model=1767 slot=[-9.60461044, -0.635809004, -0.109999999] : Tank F-15C 600gal
+2026-12-07 16:03:31.430 | loadout3d                |   HP 7 wid=130 model=1767 slot=[9.60461044, -0.635809004, -0.109999999] : Tank F-15C 600gal
+2026-12-07 16:03:31.430 | loadout3d                |   HP 8 wid=159 model=2016 slot=[4.49561024, -7.15145016, -1.64473999] : AIM-120C AMRAAM
+2026-12-07 16:03:31.430 | loadout3d                |   HP 9 wid=158 model=1690 slot=[4.82821989, 5.65186024, -1.59680998] : AIM-120B AMRAAM
+2026-12-07 16:03:31.430 | loadout3d                |   HP10 wid=159 model=2016 slot=[8.57439041, 1.19839001, 0.572605014] : AIM-120C AMRAAM
+2026-12-07 16:03:31.430 | loadout3d                |   HP11 wid=158 model=1690 slot=[10.6520004, 1.19839001, 0.572604001] : AIM-120B AMRAAM
+2026-12-07 16:03:31.434 | loadout_limits           | classe indeterminee pour wid=492 ('20mm M61') : aucune limite rendue
+2026-12-07 16:03:31.830 | loadout3d                | crew_art vu=20009 seat=0 pilot=None patch=70001
+2026-12-07 16:03:32.746 | loadout3d                | _str_compat: aucun .str pour aircraft='F-15', fallback global
+2026-12-07 16:03:32.752 | loadout3d                | _str_compat: aircraft=F-15 C:\Falcon BMS 4.38\Data\Campaign → 25 WIDs, 26/26 fichiers .str
+2026-12-07 16:03:32.800 | loadout3d                | weapons endpoint: sq_vu=8006 → squadron=trouvé aircraft=F-15 sq_stores_len=1000 stock=1000 ssd_idx=1 stock_max=11 rack_wids=300 seats=[0] hp=11 weapons=32 (10 dispo)
+2026-12-07 16:03:32.801 | loadout_limits           | classe indeterminee pour wid=492 ('20mm M61') : aucune limite rendue
+2026-12-07 16:03:33.192 | loadout3d                | scene unit_ct=294 veh_ct=2464 ac_model=1909 (F-16CM-52) slots=11 stores=10 seat=3
+2026-12-07 16:03:33.192 | loadout3d                |   HP 0 wid=492 model=None slot=None : 20mm M61
+2026-12-07 16:03:33.193 | loadout3d                |   HP 1 wid=159 model=2016 slot=[-15.5211611, -2.89403009, 0.210897997] : AIM-120C AMRAAM
+2026-12-07 16:03:33.193 | loadout3d                |   HP 2 wid=159 model=2016 slot=[-13.25, -3.70681906, 0.164210007] : AIM-120C AMRAAM
+2026-12-07 16:03:33.193 | loadout3d                |   HP 3 wid=159 model=2016 slot=[-10.0, -1.72720599, 0.127838001] : AIM-120C AMRAAM
+2026-12-07 16:03:33.193 | loadout3d                |   HP 4 wid=93 model=1380 slot=[-6.0, 1.10453105, 0.0865229964] : Tank 370gal
+2026-12-07 16:03:33.193 | loadout3d                |   HP 5 wid=85 model=918 slot=[0.0, 1.08500099, -2.62065101] : Tank 300gal
+2026-12-07 16:03:33.193 | loadout3d                |   HP 6 wid=93 model=1380 slot=[6.0, 1.10453105, 0.0865229964] : Tank 370gal
+2026-12-07 16:03:33.193 | loadout3d                |   HP 7 wid=159 model=2016 slot=[10.0, -1.72720599, 0.127838001] : AIM-120C AMRAAM
+2026-12-07 16:03:33.193 | loadout3d                |   HP 8 wid=159 model=2016 slot=[13.25, -3.70681906, 0.164210007] : AIM-120C AMRAAM
+2026-12-07 16:03:33.193 | loadout3d                |   HP 9 wid=159 model=2016 slot=[15.5211611, -2.89403009, 0.210897997] : AIM-120C AMRAAM
+2026-12-07 16:03:33.196 | loadout_limits           | classe indeterminee pour wid=492 ('20mm M61') : aucune limite rendue
+2026-12-07 16:03:33.405 | loadout3d                | crew_art vu=20008 seat=3 pilot=None patch=70001
+2026-12-07 16:03:33.769 | loadout3d                | weapons endpoint: sq_vu=8005 → squadron=trouvé aircraft=F-16 sq_stores_len=1000 stock=1000 ssd_idx=63 stock_max=51 rack_wids=300 seats=[3] hp=11 weapons=54 (51 dispo)
+2026-12-07 16:03:33.773 | loadout_limits           | classe indeterminee pour wid=492 ('20mm M61') : aucune limite rendue
+2026-12-07 16:03:43.225 | loadout3d                | scene unit_ct=280 veh_ct=160 ac_model=898 (F-15C) slots=11 stores=11 seat=0
+2026-12-07 16:03:43.226 | loadout3d                |   HP 0 wid=492 model=None slot=None : 20mm M61
+2026-12-07 16:03:43.226 | loadout3d                |   HP 1 wid=158 model=1690 slot=[-10.6520004, 1.19839001, 0.572604001] : AIM-120B AMRAAM
+2026-12-07 16:03:43.226 | loadout3d                |   HP 2 wid=159 model=2016 slot=[-8.57439041, 1.19839001, 0.572605014] : AIM-120C AMRAAM
+2026-12-07 16:03:43.226 | loadout3d                |   HP 3 wid=158 model=1690 slot=[-4.82821989, 5.65186024, -1.59680998] : AIM-120B AMRAAM
+2026-12-07 16:03:43.226 | loadout3d                |   HP 4 wid=159 model=2016 slot=[-4.49561024, -7.15145016, -1.64473999] : AIM-120C AMRAAM
+2026-12-07 16:03:43.226 | loadout3d                |   HP 5 wid=130 model=1767 slot=[-9.60461044, -0.635809004, -0.109999999] : Tank F-15C 600gal
+2026-12-07 16:03:43.226 | loadout3d                |   HP 7 wid=130 model=1767 slot=[9.60461044, -0.635809004, -0.109999999] : Tank F-15C 600gal
+2026-12-07 16:03:43.226 | loadout3d                |   HP 8 wid=159 model=2016 slot=[4.49561024, -7.15145016, -1.64473999] : AIM-120C AMRAAM
+2026-12-07 16:03:43.226 | loadout3d                |   HP 9 wid=158 model=1690 slot=[4.82821989, 5.65186024, -1.59680998] : AIM-120B AMRAAM
+2026-12-07 16:03:43.226 | loadout3d                |   HP10 wid=159 model=2016 slot=[8.57439041, 1.19839001, 0.572605014] : AIM-120C AMRAAM
+2026-12-07 16:03:43.226 | loadout3d                |   HP11 wid=158 model=1690 slot=[10.6520004, 1.19839001, 0.572604001] : AIM-120B AMRAAM
+2026-12-07 16:03:43.230 | loadout_limits           | classe indeterminee pour wid=492 ('20mm M61') : aucune limite rendue
+2026-12-07 16:03:43.590 | loadout3d                | crew_art vu=20009 seat=0 pilot=None patch=70001
+2026-12-07 16:03:44.023 | loadout3d                | weapons endpoint: sq_vu=8006 → squadron=trouvé aircraft=F-15 sq_stores_len=1000 stock=1000 ssd_idx=1 stock_max=11 rack_wids=300 seats=[0] hp=11 weapons=32 (10 dispo)
+2026-12-07 16:03:44.025 | loadout_limits           | classe indeterminee pour wid=492 ('20mm M61') : aucune limite rendue
+2026-12-07 16:04:06.425 | loadout3d                | set_weapon: vu=20009 seats=[0] hp=3 wid=159 count=1 (PENDING, non écrit sur disque)
+2026-12-07 16:04:06.434 | loadout_laser            | package=1169 laser_flights=1 my_code=1688
+2026-12-07 16:04:06.434 | loadout_laser_dtc        | LaserTGP=1688 staged=1
+2026-12-07 16:04:06.434 | loadout_laser_dtc        | LaserST=40 staged=1
+2026-12-07 16:04:07.801 | loadout3d                | validate wpn_f: vu=None seats=None → 1 avion(s)
+2026-12-07 16:04:07.815 | loadout_laser            | package=1169 laser_flights=1 my_code=1688
+2026-12-07 16:04:07.816 | loadout_laser_dtc        | LaserTGP=1688 staged=1
+2026-12-07 16:04:07.816 | loadout_laser_dtc        | LaserST=40 staged=1
+2026-12-07 16:04:07.822 | loadout_laser            | package=1169 laser_flights=1 my_code=1688
+2026-12-07 16:04:07.852 | loadout3d                | scene unit_ct=280 veh_ct=160 ac_model=898 (F-15C) slots=11 stores=11 seat=0
+2026-12-07 16:04:07.852 | loadout3d                |   HP 0 wid=492 model=None slot=None : 20mm M61
+2026-12-07 16:04:07.852 | loadout3d                |   HP 1 wid=158 model=1690 slot=[-10.6520004, 1.19839001, 0.572604001] : AIM-120B AMRAAM
+2026-12-07 16:04:07.852 | loadout3d                |   HP 2 wid=159 model=2016 slot=[-8.57439041, 1.19839001, 0.572605014] : AIM-120C AMRAAM
+2026-12-07 16:04:07.852 | loadout3d                |   HP 3 wid=159 model=2016 slot=[-4.82821989, 5.65186024, -1.59680998] : AIM-120C AMRAAM
+2026-12-07 16:04:07.852 | loadout3d                |   HP 4 wid=159 model=2016 slot=[-4.49561024, -7.15145016, -1.64473999] : AIM-120C AMRAAM
+2026-12-07 16:04:07.852 | loadout3d                |   HP 5 wid=130 model=1767 slot=[-9.60461044, -0.635809004, -0.109999999] : Tank F-15C 600gal
+2026-12-07 16:04:07.852 | loadout3d                |   HP 7 wid=130 model=1767 slot=[9.60461044, -0.635809004, -0.109999999] : Tank F-15C 600gal
+2026-12-07 16:04:07.852 | loadout3d                |   HP 8 wid=159 model=2016 slot=[4.49561024, -7.15145016, -1.64473999] : AIM-120C AMRAAM
+2026-12-07 16:04:07.852 | loadout3d                |   HP 9 wid=158 model=1690 slot=[4.82821989, 5.65186024, -1.59680998] : AIM-120B AMRAAM
+2026-12-07 16:04:07.853 | loadout3d                |   HP10 wid=159 model=2016 slot=[8.57439041, 1.19839001, 0.572605014] : AIM-120C AMRAAM
+2026-12-07 16:04:07.853 | loadout3d                |   HP11 wid=158 model=1690 slot=[10.6520004, 1.19839001, 0.572604001] : AIM-120B AMRAAM
+2026-12-07 16:04:07.856 | loadout_limits           | classe indeterminee pour wid=492 ('20mm M61') : aucune limite rendue
+2026-12-07 16:04:08.253 | loadout3d                | _build_loadout_grow_mods: Plasma 4 vu=c:1190 1→4 entrée(s) d'emport (4 avion(s) au vol ; 0 de préservation)
+2026-12-07 16:04:08.254 | loadout3d                | _build_loadout_grow_mods: Cyborg 2 vu=c:1221 1→4 entrée(s) d'emport (4 avion(s) au vol ; 0 de préservation)
+2026-12-07 16:04:08.254 | loadout3d                | _build_loadout_grow_mods: Jaguar 6 vu=c:1222 1→4 entrée(s) d'emport (4 avion(s) au vol ; 0 de préservation)
+2026-12-07 16:04:08.254 | loadout3d                | _build_loadout_grow_mods: Hog 2 vu=c:1223 1→4 entrée(s) d'emport (4 avion(s) au vol ; 3 de préservation)
+2026-12-07 16:04:08.257 | campaign_mods            | {'fpln': 0, 'loadout': 13, 'laser': 0, 'bullseye': 0, 'deletes': 0, 'packages': 0, 'squadron': 2} sig=<empreinte masquée>
+2026-12-07 16:04:08.264 | loadout3d                | crew_art vu=20009 seat=0 pilot=None patch=70001
+2026-12-07 16:04:08.277 | loadout3d                | _build_loadout_grow_mods: Plasma 4 vu=c:1190 1→4 entrée(s) d'emport (4 avion(s) au vol ; 0 de préservation)
+2026-12-07 16:04:08.278 | loadout3d                | _build_loadout_grow_mods: Cyborg 2 vu=c:1221 1→4 entrée(s) d'emport (4 avion(s) au vol ; 0 de préservation)
+2026-12-07 16:04:08.278 | loadout3d                | _build_loadout_grow_mods: Jaguar 6 vu=c:1222 1→4 entrée(s) d'emport (4 avion(s) au vol ; 0 de préservation)
+2026-12-07 16:04:08.279 | loadout3d                | _build_loadout_grow_mods: Hog 2 vu=c:1223 1→4 entrée(s) d'emport (4 avion(s) au vol ; 3 de préservation)
+2026-12-07 16:04:08.283 | campaign_mods            | {'fpln': 0, 'loadout': 13, 'laser': 0, 'bullseye': 0, 'deletes': 0, 'packages': 0, 'squadron': 2} sig=<empreinte masquée>
+2026-12-07 16:04:08.296 | link16_fill              | package=8 (-0) buddies=0 (-0)
+2026-12-07 16:04:08.303 | loadout3d                | scene unit_ct=280 veh_ct=160 ac_model=898 (F-15C) slots=11 stores=11 seat=0
+2026-12-07 16:04:08.303 | loadout3d                |   HP 0 wid=492 model=None slot=None : 20mm M61
+2026-12-07 16:04:08.303 | loadout3d                |   HP 1 wid=158 model=1690 slot=[-10.6520004, 1.19839001, 0.572604001] : AIM-120B AMRAAM
+2026-12-07 16:04:08.304 | loadout3d                |   HP 2 wid=159 model=2016 slot=[-8.57439041, 1.19839001, 0.572605014] : AIM-120C AMRAAM
+2026-12-07 16:04:08.304 | loadout3d                |   HP 3 wid=159 model=2016 slot=[-4.82821989, 5.65186024, -1.59680998] : AIM-120C AMRAAM
+2026-12-07 16:04:08.304 | loadout3d                |   HP 4 wid=159 model=2016 slot=[-4.49561024, -7.15145016, -1.64473999] : AIM-120C AMRAAM
+2026-12-07 16:04:08.304 | loadout3d                |   HP 5 wid=130 model=1767 slot=[-9.60461044, -0.635809004, -0.109999999] : Tank F-15C 600gal
+2026-12-07 16:04:08.304 | loadout3d                |   HP 7 wid=130 model=1767 slot=[9.60461044, -0.635809004, -0.109999999] : Tank F-15C 600gal
+2026-12-07 16:04:08.304 | loadout3d                |   HP 8 wid=159 model=2016 slot=[4.49561024, -7.15145016, -1.64473999] : AIM-120C AMRAAM
+2026-12-07 16:04:08.304 | loadout3d                |   HP 9 wid=158 model=1690 slot=[4.82821989, 5.65186024, -1.59680998] : AIM-120B AMRAAM
+2026-12-07 16:04:08.304 | loadout3d                |   HP10 wid=159 model=2016 slot=[8.57439041, 1.19839001, 0.572605014] : AIM-120C AMRAAM
+2026-12-07 16:04:08.305 | loadout3d                |   HP11 wid=158 model=1690 slot=[10.6520004, 1.19839001, 0.572604001] : AIM-120B AMRAAM
+2026-12-07 16:04:08.306 | radiomap_service         | radiomap path=C:\Falcon BMS 4.38\Data\Campaign\RadioMap.dat entries=1530 (campaigndir)
+2026-12-07 16:04:08.307 | mission_support          | awacs: bms nearest vu=20010
+2026-12-07 16:04:08.312 | loadout_limits           | classe indeterminee pour wid=492 ('20mm M61') : aucune limite rendue
+2026-12-07 16:04:08.313 | radiomap_service         | radiomap path=C:\Falcon BMS 4.38\Data\Campaign\RadioMap.dat entries=1530 (campaigndir)
+2026-12-07 16:04:08.313 | package_comms            | tactical ch=6 primary=Plasma 4 uhf=366.375
+2026-12-07 16:04:08.324 | dtc_render               | path=Rouge.ini n_stpt=24 n_lines=2 n_ppt=0 n_dpi=0 n_divert=0 n_sections=48 hash=94b67885
+2026-12-07 16:04:08.370 | link16_fill              | package=8 (-0) buddies=0 (-0)
+2026-12-07 16:04:08.396 | radiomap_service         | radiomap path=C:\Falcon BMS 4.38\Data\Campaign\RadioMap.dat entries=1530 (campaigndir)
+2026-12-07 16:04:08.397 | mission_support          | awacs: bms nearest vu=20010
+2026-12-07 16:04:08.412 | radiomap_service         | radiomap path=C:\Falcon BMS 4.38\Data\Campaign\RadioMap.dat entries=1530 (campaigndir)
+2026-12-07 16:04:08.412 | package_comms            | tactical ch=6 primary=Plasma 4 uhf=366.375
+2026-12-07 16:04:08.428 | dtc_render               | path=Rouge.ini n_stpt=24 n_lines=2 n_ppt=0 n_dpi=0 n_divert=0 n_sections=48 hash=94b67885
+2026-12-07 16:04:08.446 | loadout3d                | weapons endpoint: sq_vu=8006 → squadron=trouvé aircraft=F-15 sq_stores_len=1000 stock=1000 ssd_idx=1 stock_max=11 rack_wids=300 seats=[0] hp=11 weapons=32 (10 dispo)
+2026-12-07 16:04:08.449 | loadout_limits           | classe indeterminee pour wid=492 ('20mm M61') : aucune limite rendue
+2026-12-07 16:04:08.959 | loadout3d                | crew_art vu=20009 seat=0 pilot=None patch=70001
+2026-12-07 16:04:09.677 | loadout3d                | weapons endpoint: sq_vu=8006 → squadron=trouvé aircraft=F-15 sq_stores_len=1000 stock=1000 ssd_idx=1 stock_max=11 rack_wids=300 seats=[0] hp=11 weapons=32 (10 dispo)
+2026-12-07 16:04:09.679 | loadout_limits           | classe indeterminee pour wid=492 ('20mm M61') : aucune limite rendue
+2026-12-07 16:04:25.206 | loadout3d                | set_weapon: vu=20009 seats=[0] hp=1 wid=159 count=1 (PENDING, non écrit sur disque)
+2026-12-07 16:04:25.216 | loadout_laser            | package=1169 laser_flights=1 my_code=1688
+2026-12-07 16:04:25.217 | loadout_laser_dtc        | LaserTGP=1688 staged=1
+2026-12-07 16:04:25.217 | loadout_laser_dtc        | LaserST=40 staged=1
+2026-12-07 16:04:33.253 | loadout3d                | validate wpn_f: vu=None seats=None → 1 avion(s)
+2026-12-07 16:04:33.267 | loadout_laser            | package=1169 laser_flights=1 my_code=1688
+2026-12-07 16:04:33.268 | loadout_laser_dtc        | LaserTGP=1688 staged=1
+2026-12-07 16:04:33.268 | loadout_laser_dtc        | LaserST=40 staged=1
+2026-12-07 16:04:33.275 | loadout_laser            | package=1169 laser_flights=1 my_code=1688
+2026-12-07 16:04:33.306 | loadout3d                | scene unit_ct=280 veh_ct=160 ac_model=898 (F-15C) slots=11 stores=11 seat=0
+2026-12-07 16:04:33.306 | loadout3d                |   HP 0 wid=492 model=None slot=None : 20mm M61
+2026-12-07 16:04:33.306 | loadout3d                |   HP 1 wid=159 model=2016 slot=[-10.6520004, 1.19839001, 0.572604001] : AIM-120C AMRAAM
+2026-12-07 16:04:33.306 | loadout3d                |   HP 2 wid=159 model=2016 slot=[-8.57439041, 1.19839001, 0.572605014] : AIM-120C AMRAAM
+2026-12-07 16:04:33.307 | loadout3d                |   HP 3 wid=159 model=2016 slot=[-4.82821989, 5.65186024, -1.59680998] : AIM-120C AMRAAM
+2026-12-07 16:04:33.307 | loadout3d                |   HP 4 wid=159 model=2016 slot=[-4.49561024, -7.15145016, -1.64473999] : AIM-120C AMRAAM
+2026-12-07 16:04:33.307 | loadout3d                |   HP 5 wid=130 model=1767 slot=[-9.60461044, -0.635809004, -0.109999999] : Tank F-15C 600gal
+2026-12-07 16:04:33.307 | loadout3d                |   HP 7 wid=130 model=1767 slot=[9.60461044, -0.635809004, -0.109999999] : Tank F-15C 600gal
+2026-12-07 16:04:33.307 | loadout3d                |   HP 8 wid=159 model=2016 slot=[4.49561024, -7.15145016, -1.64473999] : AIM-120C AMRAAM
+2026-12-07 16:04:33.307 | loadout3d                |   HP 9 wid=158 model=1690 slot=[4.82821989, 5.65186024, -1.59680998] : AIM-120B AMRAAM
+2026-12-07 16:04:33.307 | loadout3d                |   HP10 wid=159 model=2016 slot=[8.57439041, 1.19839001, 0.572605014] : AIM-120C AMRAAM
+2026-12-07 16:04:33.307 | loadout3d                |   HP11 wid=158 model=1690 slot=[10.6520004, 1.19839001, 0.572604001] : AIM-120B AMRAAM
+2026-12-07 16:04:33.310 | loadout_limits           | classe indeterminee pour wid=492 ('20mm M61') : aucune limite rendue
+2026-12-07 16:04:33.704 | loadout3d                | _build_loadout_grow_mods: Plasma 4 vu=c:1190 1→4 entrée(s) d'emport (4 avion(s) au vol ; 0 de préservation)
+2026-12-07 16:04:33.706 | loadout3d                | _build_loadout_grow_mods: Cyborg 2 vu=c:1221 1→4 entrée(s) d'emport (4 avion(s) au vol ; 0 de préservation)
+2026-12-07 16:04:33.707 | loadout3d                | _build_loadout_grow_mods: Jaguar 6 vu=c:1222 1→4 entrée(s) d'emport (4 avion(s) au vol ; 0 de préservation)
+2026-12-07 16:04:33.707 | loadout3d                | _build_loadout_grow_mods: Hog 2 vu=c:1223 1→4 entrée(s) d'emport (4 avion(s) au vol ; 3 de préservation)
+2026-12-07 16:04:33.707 | loadout3d                | crew_art vu=20009 seat=0 pilot=None patch=70001
+2026-12-07 16:04:33.710 | campaign_mods            | {'fpln': 0, 'loadout': 14, 'laser': 0, 'bullseye': 0, 'deletes': 0, 'packages': 0, 'squadron': 2} sig=<empreinte masquée>
+2026-12-07 16:04:33.732 | loadout3d                | _build_loadout_grow_mods: Plasma 4 vu=c:1190 1→4 entrée(s) d'emport (4 avion(s) au vol ; 0 de préservation)
+2026-12-07 16:04:33.733 | loadout3d                | _build_loadout_grow_mods: Cyborg 2 vu=c:1221 1→4 entrée(s) d'emport (4 avion(s) au vol ; 0 de préservation)
+2026-12-07 16:04:33.733 | loadout3d                | _build_loadout_grow_mods: Jaguar 6 vu=c:1222 1→4 entrée(s) d'emport (4 avion(s) au vol ; 0 de préservation)
+2026-12-07 16:04:33.733 | loadout3d                | _build_loadout_grow_mods: Hog 2 vu=c:1223 1→4 entrée(s) d'emport (4 avion(s) au vol ; 3 de préservation)
+2026-12-07 16:04:33.735 | campaign_mods            | {'fpln': 0, 'loadout': 14, 'laser': 0, 'bullseye': 0, 'deletes': 0, 'packages': 0, 'squadron': 2} sig=<empreinte masquée>
+2026-12-07 16:04:33.748 | link16_fill              | package=8 (-0) buddies=0 (-0)
+2026-12-07 16:04:33.755 | loadout3d                | scene unit_ct=280 veh_ct=160 ac_model=898 (F-15C) slots=11 stores=11 seat=0
+2026-12-07 16:04:33.755 | loadout3d                |   HP 0 wid=492 model=None slot=None : 20mm M61
+2026-12-07 16:04:33.755 | loadout3d                |   HP 1 wid=159 model=2016 slot=[-10.6520004, 1.19839001, 0.572604001] : AIM-120C AMRAAM
+2026-12-07 16:04:33.755 | loadout3d                |   HP 2 wid=159 model=2016 slot=[-8.57439041, 1.19839001, 0.572605014] : AIM-120C AMRAAM
+2026-12-07 16:04:33.755 | loadout3d                |   HP 3 wid=159 model=2016 slot=[-4.82821989, 5.65186024, -1.59680998] : AIM-120C AMRAAM
+2026-12-07 16:04:33.755 | loadout3d                |   HP 4 wid=159 model=2016 slot=[-4.49561024, -7.15145016, -1.64473999] : AIM-120C AMRAAM
+2026-12-07 16:04:33.755 | loadout3d                |   HP 5 wid=130 model=1767 slot=[-9.60461044, -0.635809004, -0.109999999] : Tank F-15C 600gal
+2026-12-07 16:04:33.756 | loadout3d                |   HP 7 wid=130 model=1767 slot=[9.60461044, -0.635809004, -0.109999999] : Tank F-15C 600gal
+2026-12-07 16:04:33.756 | loadout3d                |   HP 8 wid=159 model=2016 slot=[4.49561024, -7.15145016, -1.64473999] : AIM-120C AMRAAM
+2026-12-07 16:04:33.756 | loadout3d                |   HP 9 wid=158 model=1690 slot=[4.82821989, 5.65186024, -1.59680998] : AIM-120B AMRAAM
+2026-12-07 16:04:33.756 | loadout3d                |   HP10 wid=159 model=2016 slot=[8.57439041, 1.19839001, 0.572605014] : AIM-120C AMRAAM
+2026-12-07 16:04:33.756 | loadout3d                |   HP11 wid=158 model=1690 slot=[10.6520004, 1.19839001, 0.572604001] : AIM-120B AMRAAM
+2026-12-07 16:04:33.759 | radiomap_service         | radiomap path=C:\Falcon BMS 4.38\Data\Campaign\RadioMap.dat entries=1530 (campaigndir)
+2026-12-07 16:04:33.760 | mission_support          | awacs: bms nearest vu=20010
+2026-12-07 16:04:33.763 | loadout_limits           | classe indeterminee pour wid=492 ('20mm M61') : aucune limite rendue
+2026-12-07 16:04:33.766 | radiomap_service         | radiomap path=C:\Falcon BMS 4.38\Data\Campaign\RadioMap.dat entries=1530 (campaigndir)
+2026-12-07 16:04:33.767 | package_comms            | tactical ch=6 primary=Plasma 4 uhf=366.375
+2026-12-07 16:04:33.778 | dtc_render               | path=Rouge.ini n_stpt=24 n_lines=2 n_ppt=0 n_dpi=0 n_divert=0 n_sections=48 hash=94b67885
+2026-12-07 16:04:33.824 | link16_fill              | package=8 (-0) buddies=0 (-0)
+2026-12-07 16:04:33.853 | radiomap_service         | radiomap path=C:\Falcon BMS 4.38\Data\Campaign\RadioMap.dat entries=1530 (campaigndir)
+2026-12-07 16:04:33.854 | mission_support          | awacs: bms nearest vu=20010
+2026-12-07 16:04:33.861 | radiomap_service         | radiomap path=C:\Falcon BMS 4.38\Data\Campaign\RadioMap.dat entries=1530 (campaigndir)
+2026-12-07 16:04:33.862 | package_comms            | tactical ch=6 primary=Plasma 4 uhf=366.375
+2026-12-07 16:04:33.879 | dtc_render               | path=Rouge.ini n_stpt=24 n_lines=2 n_ppt=0 n_dpi=0 n_divert=0 n_sections=48 hash=94b67885
+2026-12-07 16:04:33.899 | loadout3d                | weapons endpoint: sq_vu=8006 → squadron=trouvé aircraft=F-15 sq_stores_len=1000 stock=1000 ssd_idx=1 stock_max=11 rack_wids=300 seats=[0] hp=11 weapons=32 (10 dispo)
+2026-12-07 16:04:33.901 | loadout_limits           | classe indeterminee pour wid=492 ('20mm M61') : aucune limite rendue
+2026-12-07 16:04:34.196 | loadout3d                | crew_art vu=20009 seat=0 pilot=None patch=70001
+2026-12-07 16:04:34.908 | loadout3d                | weapons endpoint: sq_vu=8006 → squadron=trouvé aircraft=F-15 sq_stores_len=1000 stock=1000 ssd_idx=1 stock_max=11 rack_wids=300 seats=[0] hp=11 weapons=32 (10 dispo)
+2026-12-07 16:04:34.911 | loadout_limits           | classe indeterminee pour wid=492 ('20mm M61') : aucune limite rendue
+2026-12-07 16:04:47.666 | loadout3d                | set_weapon: vu=20009 seats=[0] hp=9 wid=159 count=1 (PENDING, non écrit sur disque)
+2026-12-07 16:04:47.676 | loadout_laser            | package=1169 laser_flights=1 my_code=1688
+2026-12-07 16:04:47.677 | loadout_laser_dtc        | LaserTGP=1688 staged=1
+2026-12-07 16:04:47.677 | loadout_laser_dtc        | LaserST=40 staged=1
+2026-12-07 16:04:50.432 | loadout3d                | validate wpn_f: vu=None seats=None → 1 avion(s)
+2026-12-07 16:04:50.444 | loadout_laser            | package=1169 laser_flights=1 my_code=1688
+2026-12-07 16:04:50.445 | loadout_laser_dtc        | LaserTGP=1688 staged=1
+2026-12-07 16:04:50.445 | loadout_laser_dtc        | LaserST=40 staged=1
+2026-12-07 16:04:50.452 | loadout_laser            | package=1169 laser_flights=1 my_code=1688
+2026-12-07 16:04:50.490 | loadout3d                | scene unit_ct=280 veh_ct=160 ac_model=898 (F-15C) slots=11 stores=11 seat=0
+2026-12-07 16:04:50.490 | loadout3d                |   HP 0 wid=492 model=None slot=None : 20mm M61
+2026-12-07 16:04:50.490 | loadout3d                |   HP 1 wid=159 model=2016 slot=[-10.6520004, 1.19839001, 0.572604001] : AIM-120C AMRAAM
+2026-12-07 16:04:50.490 | loadout3d                |   HP 2 wid=159 model=2016 slot=[-8.57439041, 1.19839001, 0.572605014] : AIM-120C AMRAAM
+2026-12-07 16:04:50.490 | loadout3d                |   HP 3 wid=159 model=2016 slot=[-4.82821989, 5.65186024, -1.59680998] : AIM-120C AMRAAM
+2026-12-07 16:04:50.490 | loadout3d                |   HP 4 wid=159 model=2016 slot=[-4.49561024, -7.15145016, -1.64473999] : AIM-120C AMRAAM
+2026-12-07 16:04:50.490 | loadout3d                |   HP 5 wid=130 model=1767 slot=[-9.60461044, -0.635809004, -0.109999999] : Tank F-15C 600gal
+2026-12-07 16:04:50.490 | loadout3d                |   HP 7 wid=130 model=1767 slot=[9.60461044, -0.635809004, -0.109999999] : Tank F-15C 600gal
+2026-12-07 16:04:50.490 | loadout3d                |   HP 8 wid=159 model=2016 slot=[4.49561024, -7.15145016, -1.64473999] : AIM-120C AMRAAM
+2026-12-07 16:04:50.490 | loadout3d                |   HP 9 wid=159 model=2016 slot=[4.82821989, 5.65186024, -1.59680998] : AIM-120C AMRAAM
+2026-12-07 16:04:50.490 | loadout3d                |   HP10 wid=159 model=2016 slot=[8.57439041, 1.19839001, 0.572605014] : AIM-120C AMRAAM
+2026-12-07 16:04:50.490 | loadout3d                |   HP11 wid=158 model=1690 slot=[10.6520004, 1.19839001, 0.572604001] : AIM-120B AMRAAM
+2026-12-07 16:04:50.494 | loadout_limits           | classe indeterminee pour wid=492 ('20mm M61') : aucune limite rendue
+2026-12-07 16:04:50.869 | loadout3d                | _build_loadout_grow_mods: Plasma 4 vu=c:1190 1→4 entrée(s) d'emport (4 avion(s) au vol ; 0 de préservation)
+2026-12-07 16:04:50.870 | loadout3d                | _build_loadout_grow_mods: Cyborg 2 vu=c:1221 1→4 entrée(s) d'emport (4 avion(s) au vol ; 0 de préservation)
+2026-12-07 16:04:50.870 | loadout3d                | _build_loadout_grow_mods: Jaguar 6 vu=c:1222 1→4 entrée(s) d'emport (4 avion(s) au vol ; 0 de préservation)
+2026-12-07 16:04:50.873 | loadout3d                | _build_loadout_grow_mods: Hog 2 vu=c:1223 1→4 entrée(s) d'emport (4 avion(s) au vol ; 3 de préservation)
+2026-12-07 16:04:50.875 | campaign_mods            | {'fpln': 0, 'loadout': 15, 'laser': 0, 'bullseye': 0, 'deletes': 0, 'packages': 0, 'squadron': 2} sig=<empreinte masquée>
+2026-12-07 16:04:50.879 | loadout3d                | crew_art vu=20009 seat=0 pilot=None patch=70001
+2026-12-07 16:04:50.895 | loadout3d                | _build_loadout_grow_mods: Plasma 4 vu=c:1190 1→4 entrée(s) d'emport (4 avion(s) au vol ; 0 de préservation)
+2026-12-07 16:04:50.896 | loadout3d                | _build_loadout_grow_mods: Cyborg 2 vu=c:1221 1→4 entrée(s) d'emport (4 avion(s) au vol ; 0 de préservation)
+2026-12-07 16:04:50.898 | loadout3d                | _build_loadout_grow_mods: Jaguar 6 vu=c:1222 1→4 entrée(s) d'emport (4 avion(s) au vol ; 0 de préservation)
+2026-12-07 16:04:50.899 | loadout3d                | _build_loadout_grow_mods: Hog 2 vu=c:1223 1→4 entrée(s) d'emport (4 avion(s) au vol ; 3 de préservation)
+2026-12-07 16:04:50.901 | campaign_mods            | {'fpln': 0, 'loadout': 15, 'laser': 0, 'bullseye': 0, 'deletes': 0, 'packages': 0, 'squadron': 2} sig=<empreinte masquée>
+2026-12-07 16:04:50.915 | link16_fill              | package=8 (-0) buddies=0 (-0)
+2026-12-07 16:04:50.922 | loadout3d                | scene unit_ct=280 veh_ct=160 ac_model=898 (F-15C) slots=11 stores=11 seat=0
+2026-12-07 16:04:50.923 | loadout3d                |   HP 0 wid=492 model=None slot=None : 20mm M61
+2026-12-07 16:04:50.923 | loadout3d                |   HP 1 wid=159 model=2016 slot=[-10.6520004, 1.19839001, 0.572604001] : AIM-120C AMRAAM
+2026-12-07 16:04:50.923 | loadout3d                |   HP 2 wid=159 model=2016 slot=[-8.57439041, 1.19839001, 0.572605014] : AIM-120C AMRAAM
+2026-12-07 16:04:50.923 | loadout3d                |   HP 3 wid=159 model=2016 slot=[-4.82821989, 5.65186024, -1.59680998] : AIM-120C AMRAAM
+2026-12-07 16:04:50.923 | loadout3d                |   HP 4 wid=159 model=2016 slot=[-4.49561024, -7.15145016, -1.64473999] : AIM-120C AMRAAM
+2026-12-07 16:04:50.923 | loadout3d                |   HP 5 wid=130 model=1767 slot=[-9.60461044, -0.635809004, -0.109999999] : Tank F-15C 600gal
+2026-12-07 16:04:50.923 | loadout3d                |   HP 7 wid=130 model=1767 slot=[9.60461044, -0.635809004, -0.109999999] : Tank F-15C 600gal
+2026-12-07 16:04:50.923 | loadout3d                |   HP 8 wid=159 model=2016 slot=[4.49561024, -7.15145016, -1.64473999] : AIM-120C AMRAAM
+2026-12-07 16:04:50.923 | loadout3d                |   HP 9 wid=159 model=2016 slot=[4.82821989, 5.65186024, -1.59680998] : AIM-120C AMRAAM
+2026-12-07 16:04:50.924 | loadout3d                |   HP10 wid=159 model=2016 slot=[8.57439041, 1.19839001, 0.572605014] : AIM-120C AMRAAM
+2026-12-07 16:04:50.924 | loadout3d                |   HP11 wid=158 model=1690 slot=[10.6520004, 1.19839001, 0.572604001] : AIM-120B AMRAAM
+2026-12-07 16:04:50.923 | radiomap_service         | radiomap path=C:\Falcon BMS 4.38\Data\Campaign\RadioMap.dat entries=1530 (campaigndir)
+2026-12-07 16:04:50.926 | mission_support          | awacs: bms nearest vu=20010
+2026-12-07 16:04:50.931 | loadout_limits           | classe indeterminee pour wid=492 ('20mm M61') : aucune limite rendue
+2026-12-07 16:04:50.932 | radiomap_service         | radiomap path=C:\Falcon BMS 4.38\Data\Campaign\RadioMap.dat entries=1530 (campaigndir)
+2026-12-07 16:04:50.932 | package_comms            | tactical ch=6 primary=Plasma 4 uhf=366.375
+2026-12-07 16:04:50.944 | dtc_render               | path=Rouge.ini n_stpt=24 n_lines=2 n_ppt=0 n_dpi=0 n_divert=0 n_sections=48 hash=94b67885
+2026-12-07 16:04:50.984 | link16_fill              | package=8 (-0) buddies=0 (-0)
+2026-12-07 16:04:50.996 | radiomap_service         | radiomap path=C:\Falcon BMS 4.38\Data\Campaign\RadioMap.dat entries=1530 (campaigndir)
+2026-12-07 16:04:51.010 | mission_support          | awacs: bms nearest vu=20010
+2026-12-07 16:04:51.023 | radiomap_service         | radiomap path=C:\Falcon BMS 4.38\Data\Campaign\RadioMap.dat entries=1530 (campaigndir)
+2026-12-07 16:04:51.023 | package_comms            | tactical ch=6 primary=Plasma 4 uhf=366.375
+2026-12-07 16:04:51.035 | dtc_render               | path=Rouge.ini n_stpt=24 n_lines=2 n_ppt=0 n_dpi=0 n_divert=0 n_sections=48 hash=94b67885
+2026-12-07 16:04:51.066 | loadout3d                | weapons endpoint: sq_vu=8006 → squadron=trouvé aircraft=F-15 sq_stores_len=1000 stock=1000 ssd_idx=1 stock_max=11 rack_wids=300 seats=[0] hp=11 weapons=32 (10 dispo)
+2026-12-07 16:04:51.068 | loadout_limits           | classe indeterminee pour wid=492 ('20mm M61') : aucune limite rendue
+2026-12-07 16:04:51.366 | loadout3d                | crew_art vu=20009 seat=0 pilot=None patch=70001
+2026-12-07 16:04:52.118 | loadout3d                | weapons endpoint: sq_vu=8006 → squadron=trouvé aircraft=F-15 sq_stores_len=1000 stock=1000 ssd_idx=1 stock_max=11 rack_wids=300 seats=[0] hp=11 weapons=32 (10 dispo)
+2026-12-07 16:04:52.120 | loadout_limits           | classe indeterminee pour wid=492 ('20mm M61') : aucune limite rendue
+2026-12-07 16:04:52.809 | loadout3d                | copy_config: vu=20009 source=0 targets=[1, 2, 3] changed=9
+2026-12-07 16:04:52.828 | loadout3d                | scene unit_ct=280 veh_ct=160 ac_model=898 (F-15C) slots=11 stores=11 seat=0
+2026-12-07 16:04:52.829 | loadout3d                |   HP 0 wid=492 model=None slot=None : 20mm M61
+2026-12-07 16:04:52.829 | loadout3d                |   HP 1 wid=159 model=2016 slot=[-10.6520004, 1.19839001, 0.572604001] : AIM-120C AMRAAM
+2026-12-07 16:04:52.829 | loadout3d                |   HP 2 wid=159 model=2016 slot=[-8.57439041, 1.19839001, 0.572605014] : AIM-120C AMRAAM
+2026-12-07 16:04:52.829 | loadout3d                |   HP 3 wid=159 model=2016 slot=[-4.82821989, 5.65186024, -1.59680998] : AIM-120C AMRAAM
+2026-12-07 16:04:52.829 | loadout3d                |   HP 4 wid=159 model=2016 slot=[-4.49561024, -7.15145016, -1.64473999] : AIM-120C AMRAAM
+2026-12-07 16:04:52.829 | loadout3d                |   HP 5 wid=130 model=1767 slot=[-9.60461044, -0.635809004, -0.109999999] : Tank F-15C 600gal
+2026-12-07 16:04:52.829 | loadout3d                |   HP 7 wid=130 model=1767 slot=[9.60461044, -0.635809004, -0.109999999] : Tank F-15C 600gal
+2026-12-07 16:04:52.829 | loadout3d                |   HP 8 wid=159 model=2016 slot=[4.49561024, -7.15145016, -1.64473999] : AIM-120C AMRAAM
+2026-12-07 16:04:52.829 | loadout3d                |   HP 9 wid=159 model=2016 slot=[4.82821989, 5.65186024, -1.59680998] : AIM-120C AMRAAM
+2026-12-07 16:04:52.829 | loadout3d                |   HP10 wid=159 model=2016 slot=[8.57439041, 1.19839001, 0.572605014] : AIM-120C AMRAAM
+2026-12-07 16:04:52.829 | loadout3d                |   HP11 wid=158 model=1690 slot=[10.6520004, 1.19839001, 0.572604001] : AIM-120B AMRAAM
+2026-12-07 16:04:52.833 | loadout_limits           | classe indeterminee pour wid=492 ('20mm M61') : aucune limite rendue
+2026-12-07 16:04:53.209 | loadout3d                | crew_art vu=20009 seat=0 pilot=None patch=70001
+2026-12-07 16:04:53.688 | loadout3d                | weapons endpoint: sq_vu=8006 → squadron=trouvé aircraft=F-15 sq_stores_len=1000 stock=1000 ssd_idx=1 stock_max=11 rack_wids=300 seats=[0] hp=11 weapons=32 (10 dispo)
+2026-12-07 16:04:53.690 | loadout_limits           | classe indeterminee pour wid=492 ('20mm M61') : aucune limite rendue
+2026-12-07 16:05:03.130 | loadout3d                | _build_loadout_grow_mods: Plasma 4 vu=c:1190 1→4 entrée(s) d'emport (4 avion(s) au vol ; 0 de préservation)
+2026-12-07 16:05:03.131 | loadout3d                | _build_loadout_grow_mods: Cyborg 2 vu=c:1221 1→4 entrée(s) d'emport (4 avion(s) au vol ; 0 de préservation)
+2026-12-07 16:05:03.131 | loadout3d                | _build_loadout_grow_mods: Jaguar 6 vu=c:1222 1→4 entrée(s) d'emport (4 avion(s) au vol ; 0 de préservation)
+2026-12-07 16:05:03.131 | loadout3d                | _build_loadout_grow_mods: Hog 2 vu=c:1223 1→4 entrée(s) d'emport (4 avion(s) au vol ; 3 de préservation)
+2026-12-07 16:05:03.133 | campaign_mods            | {'fpln': 0, 'loadout': 15, 'laser': 0, 'bullseye': 0, 'deletes': 0, 'packages': 0, 'squadron': 2} sig=<empreinte masquée>
+2026-12-07 16:05:03.146 | link16_fill              | package=8 (-0) buddies=0 (-0)
+2026-12-07 16:05:03.152 | radiomap_service         | radiomap path=C:\Falcon BMS 4.38\Data\Campaign\RadioMap.dat entries=1530 (campaigndir)
+2026-12-07 16:05:03.152 | mission_support          | awacs: bms nearest vu=20010
+2026-12-07 16:05:03.155 | radiomap_service         | radiomap path=C:\Falcon BMS 4.38\Data\Campaign\RadioMap.dat entries=1530 (campaigndir)
+2026-12-07 16:05:03.155 | package_comms            | tactical ch=6 primary=Plasma 4 uhf=366.375
+2026-12-07 16:05:03.166 | dtc_render               | path=Rouge.ini n_stpt=24 n_lines=2 n_ppt=0 n_dpi=0 n_divert=0 n_sections=48 hash=94b67885
+2026-12-07 16:05:44.079 | fpln_op                  | vus=1 wps=1 key='C:\\Falcon BMS 4.38\\Data\\Campaign\\Construction_TE.tac'
+2026-12-07 16:05:44.549 | loadout3d                | _build_loadout_grow_mods: Plasma 4 vu=c:1190 1→4 entrée(s) d'emport (4 avion(s) au vol ; 0 de préservation)
+2026-12-07 16:05:44.550 | loadout3d                | _build_loadout_grow_mods: Cyborg 2 vu=c:1221 1→4 entrée(s) d'emport (4 avion(s) au vol ; 0 de préservation)
+2026-12-07 16:05:44.550 | loadout3d                | _build_loadout_grow_mods: Jaguar 6 vu=c:1222 1→4 entrée(s) d'emport (4 avion(s) au vol ; 0 de préservation)
+2026-12-07 16:05:44.550 | loadout3d                | _build_loadout_grow_mods: Hog 2 vu=c:1223 1→4 entrée(s) d'emport (4 avion(s) au vol ; 3 de préservation)
+2026-12-07 16:05:44.552 | campaign_mods            | {'fpln': 0, 'loadout': 15, 'laser': 0, 'bullseye': 0, 'deletes': 0, 'packages': 0, 'squadron': 2} sig=<empreinte masquée>
+2026-12-07 16:05:44.833 | loadout3d                | _build_loadout_grow_mods: Plasma 4 vu=c:1190 1→4 entrée(s) d'emport (4 avion(s) au vol ; 0 de préservation)
+2026-12-07 16:05:44.833 | loadout3d                | _build_loadout_grow_mods: Cyborg 2 vu=c:1221 1→4 entrée(s) d'emport (4 avion(s) au vol ; 0 de préservation)
+2026-12-07 16:05:44.834 | loadout3d                | _build_loadout_grow_mods: Jaguar 6 vu=c:1222 1→4 entrée(s) d'emport (4 avion(s) au vol ; 0 de préservation)
+2026-12-07 16:05:44.834 | loadout3d                | _build_loadout_grow_mods: Hog 2 vu=c:1223 1→4 entrée(s) d'emport (4 avion(s) au vol ; 3 de préservation)
+2026-12-07 16:05:44.835 | campaign_mods            | {'fpln': 0, 'loadout': 15, 'laser': 0, 'bullseye': 0, 'deletes': 0, 'packages': 0, 'squadron': 2} sig=<empreinte masquée>
+2026-12-07 16:05:47.985 | fpln_op                  | vus=0 wps=0 key='C:\\Falcon BMS 4.38\\Data\\Campaign\\Construction_TE.tac'
+2026-12-07 16:05:48.450 | loadout3d                | _build_loadout_grow_mods: Plasma 4 vu=c:1190 1→4 entrée(s) d'emport (4 avion(s) au vol ; 0 de préservation)
+2026-12-07 16:05:48.450 | loadout3d                | _build_loadout_grow_mods: Cyborg 2 vu=c:1221 1→4 entrée(s) d'emport (4 avion(s) au vol ; 0 de préservation)
+2026-12-07 16:05:48.450 | loadout3d                | _build_loadout_grow_mods: Jaguar 6 vu=c:1222 1→4 entrée(s) d'emport (4 avion(s) au vol ; 0 de préservation)
+2026-12-07 16:05:48.450 | loadout3d                | _build_loadout_grow_mods: Hog 2 vu=c:1223 1→4 entrée(s) d'emport (4 avion(s) au vol ; 3 de préservation)
+2026-12-07 16:05:48.452 | campaign_mods            | {'fpln': 0, 'loadout': 15, 'laser': 0, 'bullseye': 0, 'deletes': 0, 'packages': 0, 'squadron': 2} sig=<empreinte masquée>
+2026-12-07 16:05:48.727 | loadout3d                | _build_loadout_grow_mods: Plasma 4 vu=c:1190 1→4 entrée(s) d'emport (4 avion(s) au vol ; 0 de préservation)
+2026-12-07 16:05:48.727 | loadout3d                | _build_loadout_grow_mods: Cyborg 2 vu=c:1221 1→4 entrée(s) d'emport (4 avion(s) au vol ; 0 de préservation)
+2026-12-07 16:05:48.728 | loadout3d                | _build_loadout_grow_mods: Jaguar 6 vu=c:1222 1→4 entrée(s) d'emport (4 avion(s) au vol ; 0 de préservation)
+2026-12-07 16:05:48.728 | loadout3d                | _build_loadout_grow_mods: Hog 2 vu=c:1223 1→4 entrée(s) d'emport (4 avion(s) au vol ; 3 de préservation)
+2026-12-07 16:05:48.729 | campaign_mods            | {'fpln': 0, 'loadout': 15, 'laser': 0, 'bullseye': 0, 'deletes': 0, 'packages': 0, 'squadron': 2} sig=<empreinte masquée>
+2026-12-07 16:05:50.124 | fpln_op                  | vus=1 wps=1 key='C:\\Falcon BMS 4.38\\Data\\Campaign\\Construction_TE.tac'
+2026-12-07 16:05:50.589 | loadout3d                | _build_loadout_grow_mods: Plasma 4 vu=c:1190 1→4 entrée(s) d'emport (4 avion(s) au vol ; 0 de préservation)
+2026-12-07 16:05:50.590 | loadout3d                | _build_loadout_grow_mods: Cyborg 2 vu=c:1221 1→4 entrée(s) d'emport (4 avion(s) au vol ; 0 de préservation)
+2026-12-07 16:05:50.590 | loadout3d                | _build_loadout_grow_mods: Jaguar 6 vu=c:1222 1→4 entrée(s) d'emport (4 avion(s) au vol ; 0 de préservation)
+2026-12-07 16:05:50.590 | loadout3d                | _build_loadout_grow_mods: Hog 2 vu=c:1223 1→4 entrée(s) d'emport (4 avion(s) au vol ; 3 de préservation)
+2026-12-07 16:05:50.592 | campaign_mods            | {'fpln': 0, 'loadout': 15, 'laser': 0, 'bullseye': 0, 'deletes': 0, 'packages': 0, 'squadron': 2} sig=<empreinte masquée>
+2026-12-07 16:05:50.877 | loadout3d                | _build_loadout_grow_mods: Plasma 4 vu=c:1190 1→4 entrée(s) d'emport (4 avion(s) au vol ; 0 de préservation)
+2026-12-07 16:05:50.878 | loadout3d                | _build_loadout_grow_mods: Cyborg 2 vu=c:1221 1→4 entrée(s) d'emport (4 avion(s) au vol ; 0 de préservation)
+2026-12-07 16:05:50.878 | loadout3d                | _build_loadout_grow_mods: Jaguar 6 vu=c:1222 1→4 entrée(s) d'emport (4 avion(s) au vol ; 0 de préservation)
+2026-12-07 16:05:50.878 | loadout3d                | _build_loadout_grow_mods: Hog 2 vu=c:1223 1→4 entrée(s) d'emport (4 avion(s) au vol ; 3 de préservation)
+2026-12-07 16:05:50.880 | campaign_mods            | {'fpln': 0, 'loadout': 15, 'laser': 0, 'bullseye': 0, 'deletes': 0, 'packages': 0, 'squadron': 2} sig=<empreinte masquée>
+2026-12-07 16:05:53.412 | fpln_op                  | vus=1 wps=2 key='C:\\Falcon BMS 4.38\\Data\\Campaign\\Construction_TE.tac'
+2026-12-07 16:05:53.883 | loadout3d                | _build_loadout_grow_mods: Plasma 4 vu=c:1190 1→4 entrée(s) d'emport (4 avion(s) au vol ; 0 de préservation)
+2026-12-07 16:05:53.883 | loadout3d                | _build_loadout_grow_mods: Cyborg 2 vu=c:1221 1→4 entrée(s) d'emport (4 avion(s) au vol ; 0 de préservation)
+2026-12-07 16:05:53.884 | loadout3d                | _build_loadout_grow_mods: Jaguar 6 vu=c:1222 1→4 entrée(s) d'emport (4 avion(s) au vol ; 0 de préservation)
+2026-12-07 16:05:53.884 | loadout3d                | _build_loadout_grow_mods: Hog 2 vu=c:1223 1→4 entrée(s) d'emport (4 avion(s) au vol ; 3 de préservation)
+2026-12-07 16:05:53.886 | campaign_mods            | {'fpln': 0, 'loadout': 15, 'laser': 0, 'bullseye': 0, 'deletes': 0, 'packages': 0, 'squadron': 2} sig=<empreinte masquée>
+2026-12-07 16:05:54.166 | loadout3d                | _build_loadout_grow_mods: Plasma 4 vu=c:1190 1→4 entrée(s) d'emport (4 avion(s) au vol ; 0 de préservation)
+2026-12-07 16:05:54.167 | loadout3d                | _build_loadout_grow_mods: Cyborg 2 vu=c:1221 1→4 entrée(s) d'emport (4 avion(s) au vol ; 0 de préservation)
+2026-12-07 16:05:54.167 | loadout3d                | _build_loadout_grow_mods: Jaguar 6 vu=c:1222 1→4 entrée(s) d'emport (4 avion(s) au vol ; 0 de préservation)
+2026-12-07 16:05:54.167 | loadout3d                | _build_loadout_grow_mods: Hog 2 vu=c:1223 1→4 entrée(s) d'emport (4 avion(s) au vol ; 3 de préservation)
+2026-12-07 16:05:54.168 | campaign_mods            | {'fpln': 0, 'loadout': 15, 'laser': 0, 'bullseye': 0, 'deletes': 0, 'packages': 0, 'squadron': 2} sig=<empreinte masquée>
+2026-12-07 16:05:57.815 | fpln_op                  | vus=1 wps=1 key='C:\\Falcon BMS 4.38\\Data\\Campaign\\Construction_TE.tac'
+2026-12-07 16:05:58.272 | loadout3d                | _build_loadout_grow_mods: Plasma 4 vu=c:1190 1→4 entrée(s) d'emport (4 avion(s) au vol ; 0 de préservation)
+2026-12-07 16:05:58.273 | loadout3d                | _build_loadout_grow_mods: Cyborg 2 vu=c:1221 1→4 entrée(s) d'emport (4 avion(s) au vol ; 0 de préservation)
+2026-12-07 16:05:58.273 | loadout3d                | _build_loadout_grow_mods: Jaguar 6 vu=c:1222 1→4 entrée(s) d'emport (4 avion(s) au vol ; 0 de préservation)
+2026-12-07 16:05:58.273 | loadout3d                | _build_loadout_grow_mods: Hog 2 vu=c:1223 1→4 entrée(s) d'emport (4 avion(s) au vol ; 3 de préservation)
+2026-12-07 16:05:58.275 | campaign_mods            | {'fpln': 0, 'loadout': 15, 'laser': 0, 'bullseye': 0, 'deletes': 0, 'packages': 0, 'squadron': 2} sig=<empreinte masquée>
+2026-12-07 16:05:58.564 | loadout3d                | _build_loadout_grow_mods: Plasma 4 vu=c:1190 1→4 entrée(s) d'emport (4 avion(s) au vol ; 0 de préservation)
+2026-12-07 16:05:58.565 | loadout3d                | _build_loadout_grow_mods: Cyborg 2 vu=c:1221 1→4 entrée(s) d'emport (4 avion(s) au vol ; 0 de préservation)
+2026-12-07 16:05:58.565 | loadout3d                | _build_loadout_grow_mods: Jaguar 6 vu=c:1222 1→4 entrée(s) d'emport (4 avion(s) au vol ; 0 de préservation)
+2026-12-07 16:05:58.565 | loadout3d                | _build_loadout_grow_mods: Hog 2 vu=c:1223 1→4 entrée(s) d'emport (4 avion(s) au vol ; 3 de préservation)
+2026-12-07 16:05:58.567 | campaign_mods            | {'fpln': 0, 'loadout': 15, 'laser': 0, 'bullseye': 0, 'deletes': 0, 'packages': 0, 'squadron': 2} sig=<empreinte masquée>
+2026-12-07 16:06:04.211 | fpln_op                  | vus=1 wps=2 key='C:\\Falcon BMS 4.38\\Data\\Campaign\\Construction_TE.tac'
+2026-12-07 16:06:04.677 | loadout3d                | _build_loadout_grow_mods: Plasma 4 vu=c:1190 1→4 entrée(s) d'emport (4 avion(s) au vol ; 0 de préservation)
+2026-12-07 16:06:04.678 | loadout3d                | _build_loadout_grow_mods: Cyborg 2 vu=c:1221 1→4 entrée(s) d'emport (4 avion(s) au vol ; 0 de préservation)
+2026-12-07 16:06:04.678 | loadout3d                | _build_loadout_grow_mods: Jaguar 6 vu=c:1222 1→4 entrée(s) d'emport (4 avion(s) au vol ; 0 de préservation)
+2026-12-07 16:06:04.678 | loadout3d                | _build_loadout_grow_mods: Hog 2 vu=c:1223 1→4 entrée(s) d'emport (4 avion(s) au vol ; 3 de préservation)
+2026-12-07 16:06:04.680 | campaign_mods            | {'fpln': 0, 'loadout': 15, 'laser': 0, 'bullseye': 0, 'deletes': 0, 'packages': 0, 'squadron': 2} sig=<empreinte masquée>
+2026-12-07 16:06:04.955 | loadout3d                | _build_loadout_grow_mods: Plasma 4 vu=c:1190 1→4 entrée(s) d'emport (4 avion(s) au vol ; 0 de préservation)
+2026-12-07 16:06:04.955 | loadout3d                | _build_loadout_grow_mods: Cyborg 2 vu=c:1221 1→4 entrée(s) d'emport (4 avion(s) au vol ; 0 de préservation)
+2026-12-07 16:06:04.956 | loadout3d                | _build_loadout_grow_mods: Jaguar 6 vu=c:1222 1→4 entrée(s) d'emport (4 avion(s) au vol ; 0 de préservation)
+2026-12-07 16:06:04.956 | loadout3d                | _build_loadout_grow_mods: Hog 2 vu=c:1223 1→4 entrée(s) d'emport (4 avion(s) au vol ; 3 de préservation)
+2026-12-07 16:06:04.957 | campaign_mods            | {'fpln': 0, 'loadout': 15, 'laser': 0, 'bullseye': 0, 'deletes': 0, 'packages': 0, 'squadron': 2} sig=<empreinte masquée>
+2026-12-07 16:06:12.076 | fpln_op                  | vus=1 wps=1 key='C:\\Falcon BMS 4.38\\Data\\Campaign\\Construction_TE.tac'
+2026-12-07 16:06:12.539 | loadout3d                | _build_loadout_grow_mods: Plasma 4 vu=c:1190 1→4 entrée(s) d'emport (4 avion(s) au vol ; 0 de préservation)
+2026-12-07 16:06:12.539 | loadout3d                | _build_loadout_grow_mods: Cyborg 2 vu=c:1221 1→4 entrée(s) d'emport (4 avion(s) au vol ; 0 de préservation)
+2026-12-07 16:06:12.539 | loadout3d                | _build_loadout_grow_mods: Jaguar 6 vu=c:1222 1→4 entrée(s) d'emport (4 avion(s) au vol ; 0 de préservation)
+2026-12-07 16:06:12.539 | loadout3d                | _build_loadout_grow_mods: Hog 2 vu=c:1223 1→4 entrée(s) d'emport (4 avion(s) au vol ; 3 de préservation)
+2026-12-07 16:06:12.541 | campaign_mods            | {'fpln': 0, 'loadout': 15, 'laser': 0, 'bullseye': 0, 'deletes': 0, 'packages': 0, 'squadron': 2} sig=<empreinte masquée>
+2026-12-07 16:06:12.826 | loadout3d                | _build_loadout_grow_mods: Plasma 4 vu=c:1190 1→4 entrée(s) d'emport (4 avion(s) au vol ; 0 de préservation)
+2026-12-07 16:06:12.826 | loadout3d                | _build_loadout_grow_mods: Cyborg 2 vu=c:1221 1→4 entrée(s) d'emport (4 avion(s) au vol ; 0 de préservation)
+2026-12-07 16:06:12.826 | loadout3d                | _build_loadout_grow_mods: Jaguar 6 vu=c:1222 1→4 entrée(s) d'emport (4 avion(s) au vol ; 0 de préservation)
+2026-12-07 16:06:12.827 | loadout3d                | _build_loadout_grow_mods: Hog 2 vu=c:1223 1→4 entrée(s) d'emport (4 avion(s) au vol ; 3 de préservation)
+2026-12-07 16:06:12.828 | campaign_mods            | {'fpln': 0, 'loadout': 15, 'laser': 0, 'bullseye': 0, 'deletes': 0, 'packages': 0, 'squadron': 2} sig=<empreinte masquée>
+2026-12-07 16:06:15.568 | fpln_op                  | vus=1 wps=2 key='C:\\Falcon BMS 4.38\\Data\\Campaign\\Construction_TE.tac'
+2026-12-07 16:06:16.039 | loadout3d                | _build_loadout_grow_mods: Plasma 4 vu=c:1190 1→4 entrée(s) d'emport (4 avion(s) au vol ; 0 de préservation)
+2026-12-07 16:06:16.039 | loadout3d                | _build_loadout_grow_mods: Cyborg 2 vu=c:1221 1→4 entrée(s) d'emport (4 avion(s) au vol ; 0 de préservation)
+2026-12-07 16:06:16.039 | loadout3d                | _build_loadout_grow_mods: Jaguar 6 vu=c:1222 1→4 entrée(s) d'emport (4 avion(s) au vol ; 0 de préservation)
+2026-12-07 16:06:16.039 | loadout3d                | _build_loadout_grow_mods: Hog 2 vu=c:1223 1→4 entrée(s) d'emport (4 avion(s) au vol ; 3 de préservation)
+2026-12-07 16:06:16.041 | campaign_mods            | {'fpln': 0, 'loadout': 15, 'laser': 0, 'bullseye': 0, 'deletes': 0, 'packages': 0, 'squadron': 2} sig=<empreinte masquée>
+2026-12-07 16:06:16.317 | loadout3d                | _build_loadout_grow_mods: Plasma 4 vu=c:1190 1→4 entrée(s) d'emport (4 avion(s) au vol ; 0 de préservation)
+2026-12-07 16:06:16.317 | loadout3d                | _build_loadout_grow_mods: Cyborg 2 vu=c:1221 1→4 entrée(s) d'emport (4 avion(s) au vol ; 0 de préservation)
+2026-12-07 16:06:16.317 | loadout3d                | _build_loadout_grow_mods: Jaguar 6 vu=c:1222 1→4 entrée(s) d'emport (4 avion(s) au vol ; 0 de préservation)
+2026-12-07 16:06:16.317 | loadout3d                | _build_loadout_grow_mods: Hog 2 vu=c:1223 1→4 entrée(s) d'emport (4 avion(s) au vol ; 3 de préservation)
+2026-12-07 16:06:16.319 | campaign_mods            | {'fpln': 0, 'loadout': 15, 'laser': 0, 'bullseye': 0, 'deletes': 0, 'packages': 0, 'squadron': 2} sig=<empreinte masquée>
+2026-12-07 16:06:19.364 | fpln_op                  | vus=1 wps=1 key='C:\\Falcon BMS 4.38\\Data\\Campaign\\Construction_TE.tac'
+2026-12-07 16:06:19.827 | loadout3d                | _build_loadout_grow_mods: Plasma 4 vu=c:1190 1→4 entrée(s) d'emport (4 avion(s) au vol ; 0 de préservation)
+2026-12-07 16:06:19.827 | loadout3d                | _build_loadout_grow_mods: Cyborg 2 vu=c:1221 1→4 entrée(s) d'emport (4 avion(s) au vol ; 0 de préservation)
+2026-12-07 16:06:19.828 | loadout3d                | _build_loadout_grow_mods: Jaguar 6 vu=c:1222 1→4 entrée(s) d'emport (4 avion(s) au vol ; 0 de préservation)
+2026-12-07 16:06:19.828 | loadout3d                | _build_loadout_grow_mods: Hog 2 vu=c:1223 1→4 entrée(s) d'emport (4 avion(s) au vol ; 3 de préservation)
+2026-12-07 16:06:19.829 | campaign_mods            | {'fpln': 0, 'loadout': 15, 'laser': 0, 'bullseye': 0, 'deletes': 0, 'packages': 0, 'squadron': 2} sig=<empreinte masquée>
+2026-12-07 16:06:20.114 | loadout3d                | _build_loadout_grow_mods: Plasma 4 vu=c:1190 1→4 entrée(s) d'emport (4 avion(s) au vol ; 0 de préservation)
+2026-12-07 16:06:20.115 | loadout3d                | _build_loadout_grow_mods: Cyborg 2 vu=c:1221 1→4 entrée(s) d'emport (4 avion(s) au vol ; 0 de préservation)
+2026-12-07 16:06:20.115 | loadout3d                | _build_loadout_grow_mods: Jaguar 6 vu=c:1222 1→4 entrée(s) d'emport (4 avion(s) au vol ; 0 de préservation)
+2026-12-07 16:06:20.115 | loadout3d                | _build_loadout_grow_mods: Hog 2 vu=c:1223 1→4 entrée(s) d'emport (4 avion(s) au vol ; 3 de préservation)
+2026-12-07 16:06:20.117 | campaign_mods            | {'fpln': 0, 'loadout': 15, 'laser': 0, 'bullseye': 0, 'deletes': 0, 'packages': 0, 'squadron': 2} sig=<empreinte masquée>
+2026-12-07 16:06:24.677 | fpln_op                  | vus=1 wps=2 key='C:\\Falcon BMS 4.38\\Data\\Campaign\\Construction_TE.tac'
+2026-12-07 16:06:25.150 | loadout3d                | _build_loadout_grow_mods: Plasma 4 vu=c:1190 1→4 entrée(s) d'emport (4 avion(s) au vol ; 0 de préservation)
+2026-12-07 16:06:25.150 | loadout3d                | _build_loadout_grow_mods: Cyborg 2 vu=c:1221 1→4 entrée(s) d'emport (4 avion(s) au vol ; 0 de préservation)
+2026-12-07 16:06:25.150 | loadout3d                | _build_loadout_grow_mods: Jaguar 6 vu=c:1222 1→4 entrée(s) d'emport (4 avion(s) au vol ; 0 de préservation)
+2026-12-07 16:06:25.150 | loadout3d                | _build_loadout_grow_mods: Hog 2 vu=c:1223 1→4 entrée(s) d'emport (4 avion(s) au vol ; 3 de préservation)
+2026-12-07 16:06:25.152 | campaign_mods            | {'fpln': 0, 'loadout': 15, 'laser': 0, 'bullseye': 0, 'deletes': 0, 'packages': 0, 'squadron': 2} sig=<empreinte masquée>
+2026-12-07 16:06:25.428 | loadout3d                | _build_loadout_grow_mods: Plasma 4 vu=c:1190 1→4 entrée(s) d'emport (4 avion(s) au vol ; 0 de préservation)
+2026-12-07 16:06:25.428 | loadout3d                | _build_loadout_grow_mods: Cyborg 2 vu=c:1221 1→4 entrée(s) d'emport (4 avion(s) au vol ; 0 de préservation)
+2026-12-07 16:06:25.429 | loadout3d                | _build_loadout_grow_mods: Jaguar 6 vu=c:1222 1→4 entrée(s) d'emport (4 avion(s) au vol ; 0 de préservation)
+2026-12-07 16:06:25.429 | loadout3d                | _build_loadout_grow_mods: Hog 2 vu=c:1223 1→4 entrée(s) d'emport (4 avion(s) au vol ; 3 de préservation)
+2026-12-07 16:06:25.431 | campaign_mods            | {'fpln': 0, 'loadout': 15, 'laser': 0, 'bullseye': 0, 'deletes': 0, 'packages': 0, 'squadron': 2} sig=<empreinte masquée>
+2026-12-07 16:06:32.873 | fpln_op                  | vus=1 wps=1 key='C:\\Falcon BMS 4.38\\Data\\Campaign\\Construction_TE.tac'
+2026-12-07 16:06:33.334 | loadout3d                | _build_loadout_grow_mods: Plasma 4 vu=c:1190 1→4 entrée(s) d'emport (4 avion(s) au vol ; 0 de préservation)
+2026-12-07 16:06:33.334 | loadout3d                | _build_loadout_grow_mods: Cyborg 2 vu=c:1221 1→4 entrée(s) d'emport (4 avion(s) au vol ; 0 de préservation)
+2026-12-07 16:06:33.335 | loadout3d                | _build_loadout_grow_mods: Jaguar 6 vu=c:1222 1→4 entrée(s) d'emport (4 avion(s) au vol ; 0 de préservation)
+2026-12-07 16:06:33.335 | loadout3d                | _build_loadout_grow_mods: Hog 2 vu=c:1223 1→4 entrée(s) d'emport (4 avion(s) au vol ; 3 de préservation)
+2026-12-07 16:06:33.337 | campaign_mods            | {'fpln': 0, 'loadout': 15, 'laser': 0, 'bullseye': 0, 'deletes': 0, 'packages': 0, 'squadron': 2} sig=<empreinte masquée>
+2026-12-07 16:06:33.611 | loadout3d                | _build_loadout_grow_mods: Plasma 4 vu=c:1190 1→4 entrée(s) d'emport (4 avion(s) au vol ; 0 de préservation)
+2026-12-07 16:06:33.611 | loadout3d                | _build_loadout_grow_mods: Cyborg 2 vu=c:1221 1→4 entrée(s) d'emport (4 avion(s) au vol ; 0 de préservation)
+2026-12-07 16:06:33.611 | loadout3d                | _build_loadout_grow_mods: Jaguar 6 vu=c:1222 1→4 entrée(s) d'emport (4 avion(s) au vol ; 0 de préservation)
+2026-12-07 16:06:33.611 | loadout3d                | _build_loadout_grow_mods: Hog 2 vu=c:1223 1→4 entrée(s) d'emport (4 avion(s) au vol ; 3 de préservation)
+2026-12-07 16:06:33.613 | campaign_mods            | {'fpln': 0, 'loadout': 15, 'laser': 0, 'bullseye': 0, 'deletes': 0, 'packages': 0, 'squadron': 2} sig=<empreinte masquée>
+2026-12-07 16:06:37.754 | fpln_op                  | vus=1 wps=2 key='C:\\Falcon BMS 4.38\\Data\\Campaign\\Construction_TE.tac'
+2026-12-07 16:06:38.222 | loadout3d                | _build_loadout_grow_mods: Plasma 4 vu=c:1190 1→4 entrée(s) d'emport (4 avion(s) au vol ; 0 de préservation)
+2026-12-07 16:06:38.222 | loadout3d                | _build_loadout_grow_mods: Cyborg 2 vu=c:1221 1→4 entrée(s) d'emport (4 avion(s) au vol ; 0 de préservation)
+2026-12-07 16:06:38.222 | loadout3d                | _build_loadout_grow_mods: Jaguar 6 vu=c:1222 1→4 entrée(s) d'emport (4 avion(s) au vol ; 0 de préservation)
+2026-12-07 16:06:38.222 | loadout3d                | _build_loadout_grow_mods: Hog 2 vu=c:1223 1→4 entrée(s) d'emport (4 avion(s) au vol ; 3 de préservation)
+2026-12-07 16:06:38.224 | campaign_mods            | {'fpln': 0, 'loadout': 15, 'laser': 0, 'bullseye': 0, 'deletes': 0, 'packages': 0, 'squadron': 2} sig=<empreinte masquée>
+2026-12-07 16:06:38.510 | loadout3d                | _build_loadout_grow_mods: Plasma 4 vu=c:1190 1→4 entrée(s) d'emport (4 avion(s) au vol ; 0 de préservation)
+2026-12-07 16:06:38.510 | loadout3d                | _build_loadout_grow_mods: Cyborg 2 vu=c:1221 1→4 entrée(s) d'emport (4 avion(s) au vol ; 0 de préservation)
+2026-12-07 16:06:38.511 | loadout3d                | _build_loadout_grow_mods: Jaguar 6 vu=c:1222 1→4 entrée(s) d'emport (4 avion(s) au vol ; 0 de préservation)
+2026-12-07 16:06:38.511 | loadout3d                | _build_loadout_grow_mods: Hog 2 vu=c:1223 1→4 entrée(s) d'emport (4 avion(s) au vol ; 3 de préservation)
+2026-12-07 16:06:38.512 | campaign_mods            | {'fpln': 0, 'loadout': 15, 'laser': 0, 'bullseye': 0, 'deletes': 0, 'packages': 0, 'squadron': 2} sig=<empreinte masquée>
+2026-12-07 16:06:47.255 | fpln_op                  | vus=1 wps=1 key='C:\\Falcon BMS 4.38\\Data\\Campaign\\Construction_TE.tac'
+2026-12-07 16:06:47.716 | loadout3d                | _build_loadout_grow_mods: Plasma 4 vu=c:1190 1→4 entrée(s) d'emport (4 avion(s) au vol ; 0 de préservation)
+2026-12-07 16:06:47.717 | loadout3d                | _build_loadout_grow_mods: Cyborg 2 vu=c:1221 1→4 entrée(s) d'emport (4 avion(s) au vol ; 0 de préservation)
+2026-12-07 16:06:47.717 | loadout3d                | _build_loadout_grow_mods: Jaguar 6 vu=c:1222 1→4 entrée(s) d'emport (4 avion(s) au vol ; 0 de préservation)
+2026-12-07 16:06:47.717 | loadout3d                | _build_loadout_grow_mods: Hog 2 vu=c:1223 1→4 entrée(s) d'emport (4 avion(s) au vol ; 3 de préservation)
+2026-12-07 16:06:47.719 | campaign_mods            | {'fpln': 0, 'loadout': 15, 'laser': 0, 'bullseye': 0, 'deletes': 0, 'packages': 0, 'squadron': 2} sig=<empreinte masquée>
+2026-12-07 16:06:48.005 | loadout3d                | _build_loadout_grow_mods: Plasma 4 vu=c:1190 1→4 entrée(s) d'emport (4 avion(s) au vol ; 0 de préservation)
+2026-12-07 16:06:48.005 | loadout3d                | _build_loadout_grow_mods: Cyborg 2 vu=c:1221 1→4 entrée(s) d'emport (4 avion(s) au vol ; 0 de préservation)
+2026-12-07 16:06:48.005 | loadout3d                | _build_loadout_grow_mods: Jaguar 6 vu=c:1222 1→4 entrée(s) d'emport (4 avion(s) au vol ; 0 de préservation)
+2026-12-07 16:06:48.005 | loadout3d                | _build_loadout_grow_mods: Hog 2 vu=c:1223 1→4 entrée(s) d'emport (4 avion(s) au vol ; 3 de préservation)
+2026-12-07 16:06:48.007 | campaign_mods            | {'fpln': 0, 'loadout': 15, 'laser': 0, 'bullseye': 0, 'deletes': 0, 'packages': 0, 'squadron': 2} sig=<empreinte masquée>
+2026-12-07 16:06:53.471 | fpln_op                  | vus=1 wps=2 key='C:\\Falcon BMS 4.38\\Data\\Campaign\\Construction_TE.tac'
+2026-12-07 16:06:53.933 | loadout3d                | _build_loadout_grow_mods: Plasma 4 vu=c:1190 1→4 entrée(s) d'emport (4 avion(s) au vol ; 0 de préservation)
+2026-12-07 16:06:53.934 | loadout3d                | _build_loadout_grow_mods: Cyborg 2 vu=c:1221 1→4 entrée(s) d'emport (4 avion(s) au vol ; 0 de préservation)
+2026-12-07 16:06:53.934 | loadout3d                | _build_loadout_grow_mods: Jaguar 6 vu=c:1222 1→4 entrée(s) d'emport (4 avion(s) au vol ; 0 de préservation)
+2026-12-07 16:06:53.934 | loadout3d                | _build_loadout_grow_mods: Hog 2 vu=c:1223 1→4 entrée(s) d'emport (4 avion(s) au vol ; 3 de préservation)
+2026-12-07 16:06:53.936 | campaign_mods            | {'fpln': 0, 'loadout': 15, 'laser': 0, 'bullseye': 0, 'deletes': 0, 'packages': 0, 'squadron': 2} sig=<empreinte masquée>
+2026-12-07 16:06:54.213 | loadout3d                | _build_loadout_grow_mods: Plasma 4 vu=c:1190 1→4 entrée(s) d'emport (4 avion(s) au vol ; 0 de préservation)
+2026-12-07 16:06:54.213 | loadout3d                | _build_loadout_grow_mods: Cyborg 2 vu=c:1221 1→4 entrée(s) d'emport (4 avion(s) au vol ; 0 de préservation)
+2026-12-07 16:06:54.213 | loadout3d                | _build_loadout_grow_mods: Jaguar 6 vu=c:1222 1→4 entrée(s) d'emport (4 avion(s) au vol ; 0 de préservation)
+2026-12-07 16:06:54.214 | loadout3d                | _build_loadout_grow_mods: Hog 2 vu=c:1223 1→4 entrée(s) d'emport (4 avion(s) au vol ; 3 de préservation)
+2026-12-07 16:06:54.215 | campaign_mods            | {'fpln': 0, 'loadout': 15, 'laser': 0, 'bullseye': 0, 'deletes': 0, 'packages': 0, 'squadron': 2} sig=<empreinte masquée>
+2026-12-07 16:06:55.202 | fpln_op                  | vus=1 wps=3 key='C:\\Falcon BMS 4.38\\Data\\Campaign\\Construction_TE.tac'
+2026-12-07 16:06:55.665 | loadout3d                | _build_loadout_grow_mods: Plasma 4 vu=c:1190 1→4 entrée(s) d'emport (4 avion(s) au vol ; 0 de préservation)
+2026-12-07 16:06:55.666 | loadout3d                | _build_loadout_grow_mods: Cyborg 2 vu=c:1221 1→4 entrée(s) d'emport (4 avion(s) au vol ; 0 de préservation)
+2026-12-07 16:06:55.666 | loadout3d                | _build_loadout_grow_mods: Jaguar 6 vu=c:1222 1→4 entrée(s) d'emport (4 avion(s) au vol ; 0 de préservation)
+2026-12-07 16:06:55.666 | loadout3d                | _build_loadout_grow_mods: Hog 2 vu=c:1223 1→4 entrée(s) d'emport (4 avion(s) au vol ; 3 de préservation)
+2026-12-07 16:06:55.667 | campaign_mods            | {'fpln': 0, 'loadout': 15, 'laser': 0, 'bullseye': 0, 'deletes': 0, 'packages': 0, 'squadron': 2} sig=<empreinte masquée>
+2026-12-07 16:06:55.944 | loadout3d                | _build_loadout_grow_mods: Plasma 4 vu=c:1190 1→4 entrée(s) d'emport (4 avion(s) au vol ; 0 de préservation)
+2026-12-07 16:06:55.944 | loadout3d                | _build_loadout_grow_mods: Cyborg 2 vu=c:1221 1→4 entrée(s) d'emport (4 avion(s) au vol ; 0 de préservation)
+2026-12-07 16:06:55.945 | loadout3d                | _build_loadout_grow_mods: Jaguar 6 vu=c:1222 1→4 entrée(s) d'emport (4 avion(s) au vol ; 0 de préservation)
+2026-12-07 16:06:55.945 | loadout3d                | _build_loadout_grow_mods: Hog 2 vu=c:1223 1→4 entrée(s) d'emport (4 avion(s) au vol ; 3 de préservation)
+2026-12-07 16:06:55.946 | campaign_mods            | {'fpln': 0, 'loadout': 15, 'laser': 0, 'bullseye': 0, 'deletes': 0, 'packages': 0, 'squadron': 2} sig=<empreinte masquée>
+2026-12-07 16:06:56.005 | fpln_op                  | vus=1 wps=2 key='C:\\Falcon BMS 4.38\\Data\\Campaign\\Construction_TE.tac'
+2026-12-07 16:06:56.475 | loadout3d                | _build_loadout_grow_mods: Plasma 4 vu=c:1190 1→4 entrée(s) d'emport (4 avion(s) au vol ; 0 de préservation)
+2026-12-07 16:06:56.475 | loadout3d                | _build_loadout_grow_mods: Cyborg 2 vu=c:1221 1→4 entrée(s) d'emport (4 avion(s) au vol ; 0 de préservation)
+2026-12-07 16:06:56.476 | loadout3d                | _build_loadout_grow_mods: Jaguar 6 vu=c:1222 1→4 entrée(s) d'emport (4 avion(s) au vol ; 0 de préservation)
+2026-12-07 16:06:56.476 | loadout3d                | _build_loadout_grow_mods: Hog 2 vu=c:1223 1→4 entrée(s) d'emport (4 avion(s) au vol ; 3 de préservation)
+2026-12-07 16:06:56.477 | campaign_mods            | {'fpln': 0, 'loadout': 15, 'laser': 0, 'bullseye': 0, 'deletes': 0, 'packages': 0, 'squadron': 2} sig=<empreinte masquée>
+2026-12-07 16:06:56.755 | loadout3d                | _build_loadout_grow_mods: Plasma 4 vu=c:1190 1→4 entrée(s) d'emport (4 avion(s) au vol ; 0 de préservation)
+2026-12-07 16:06:56.755 | loadout3d                | _build_loadout_grow_mods: Cyborg 2 vu=c:1221 1→4 entrée(s) d'emport (4 avion(s) au vol ; 0 de préservation)
+2026-12-07 16:06:56.755 | loadout3d                | _build_loadout_grow_mods: Jaguar 6 vu=c:1222 1→4 entrée(s) d'emport (4 avion(s) au vol ; 0 de préservation)
+2026-12-07 16:06:56.755 | loadout3d                | _build_loadout_grow_mods: Hog 2 vu=c:1223 1→4 entrée(s) d'emport (4 avion(s) au vol ; 3 de préservation)
+2026-12-07 16:06:56.757 | campaign_mods            | {'fpln': 0, 'loadout': 15, 'laser': 0, 'bullseye': 0, 'deletes': 0, 'packages': 0, 'squadron': 2} sig=<empreinte masquée>
+2026-12-07 16:06:57.354 | fpln_op                  | vus=1 wps=1 key='C:\\Falcon BMS 4.38\\Data\\Campaign\\Construction_TE.tac'
+2026-12-07 16:06:57.816 | loadout3d                | _build_loadout_grow_mods: Plasma 4 vu=c:1190 1→4 entrée(s) d'emport (4 avion(s) au vol ; 0 de préservation)
+2026-12-07 16:06:57.816 | loadout3d                | _build_loadout_grow_mods: Cyborg 2 vu=c:1221 1→4 entrée(s) d'emport (4 avion(s) au vol ; 0 de préservation)
+2026-12-07 16:06:57.816 | loadout3d                | _build_loadout_grow_mods: Jaguar 6 vu=c:1222 1→4 entrée(s) d'emport (4 avion(s) au vol ; 0 de préservation)
+2026-12-07 16:06:57.816 | loadout3d                | _build_loadout_grow_mods: Hog 2 vu=c:1223 1→4 entrée(s) d'emport (4 avion(s) au vol ; 3 de préservation)
+2026-12-07 16:06:57.818 | campaign_mods            | {'fpln': 0, 'loadout': 15, 'laser': 0, 'bullseye': 0, 'deletes': 0, 'packages': 0, 'squadron': 2} sig=<empreinte masquée>
+2026-12-07 16:06:58.089 | loadout3d                | _build_loadout_grow_mods: Plasma 4 vu=c:1190 1→4 entrée(s) d'emport (4 avion(s) au vol ; 0 de préservation)
+2026-12-07 16:06:58.089 | loadout3d                | _build_loadout_grow_mods: Cyborg 2 vu=c:1221 1→4 entrée(s) d'emport (4 avion(s) au vol ; 0 de préservation)
+2026-12-07 16:06:58.089 | loadout3d                | _build_loadout_grow_mods: Jaguar 6 vu=c:1222 1→4 entrée(s) d'emport (4 avion(s) au vol ; 0 de préservation)
+2026-12-07 16:06:58.089 | loadout3d                | _build_loadout_grow_mods: Hog 2 vu=c:1223 1→4 entrée(s) d'emport (4 avion(s) au vol ; 3 de préservation)
+2026-12-07 16:06:58.091 | campaign_mods            | {'fpln': 0, 'loadout': 15, 'laser': 0, 'bullseye': 0, 'deletes': 0, 'packages': 0, 'squadron': 2} sig=<empreinte masquée>
+2026-12-07 16:06:58.744 | fpln_op                  | vus=1 wps=2 key='C:\\Falcon BMS 4.38\\Data\\Campaign\\Construction_TE.tac'
+2026-12-07 16:06:59.205 | loadout3d                | _build_loadout_grow_mods: Plasma 4 vu=c:1190 1→4 entrée(s) d'emport (4 avion(s) au vol ; 0 de préservation)
+2026-12-07 16:06:59.206 | loadout3d                | _build_loadout_grow_mods: Cyborg 2 vu=c:1221 1→4 entrée(s) d'emport (4 avion(s) au vol ; 0 de préservation)
+2026-12-07 16:06:59.206 | loadout3d                | _build_loadout_grow_mods: Jaguar 6 vu=c:1222 1→4 entrée(s) d'emport (4 avion(s) au vol ; 0 de préservation)
+2026-12-07 16:06:59.206 | loadout3d                | _build_loadout_grow_mods: Hog 2 vu=c:1223 1→4 entrée(s) d'emport (4 avion(s) au vol ; 3 de préservation)
+2026-12-07 16:06:59.208 | campaign_mods            | {'fpln': 0, 'loadout': 15, 'laser': 0, 'bullseye': 0, 'deletes': 0, 'packages': 0, 'squadron': 2} sig=<empreinte masquée>
+2026-12-07 16:06:59.489 | loadout3d                | _build_loadout_grow_mods: Plasma 4 vu=c:1190 1→4 entrée(s) d'emport (4 avion(s) au vol ; 0 de préservation)
+2026-12-07 16:06:59.489 | loadout3d                | _build_loadout_grow_mods: Cyborg 2 vu=c:1221 1→4 entrée(s) d'emport (4 avion(s) au vol ; 0 de préservation)
+2026-12-07 16:06:59.489 | loadout3d                | _build_loadout_grow_mods: Jaguar 6 vu=c:1222 1→4 entrée(s) d'emport (4 avion(s) au vol ; 0 de préservation)
+2026-12-07 16:06:59.489 | loadout3d                | _build_loadout_grow_mods: Hog 2 vu=c:1223 1→4 entrée(s) d'emport (4 avion(s) au vol ; 3 de préservation)
+2026-12-07 16:06:59.491 | campaign_mods            | {'fpln': 0, 'loadout': 15, 'laser': 0, 'bullseye': 0, 'deletes': 0, 'packages': 0, 'squadron': 2} sig=<empreinte masquée>
+2026-12-07 16:07:02.039 | fpln_op                  | vus=1 wps=1 key='C:\\Falcon BMS 4.38\\Data\\Campaign\\Construction_TE.tac'
+2026-12-07 16:07:02.510 | loadout3d                | _build_loadout_grow_mods: Plasma 4 vu=c:1190 1→4 entrée(s) d'emport (4 avion(s) au vol ; 0 de préservation)
+2026-12-07 16:07:02.511 | loadout3d                | _build_loadout_grow_mods: Cyborg 2 vu=c:1221 1→4 entrée(s) d'emport (4 avion(s) au vol ; 0 de préservation)
+2026-12-07 16:07:02.511 | loadout3d                | _build_loadout_grow_mods: Jaguar 6 vu=c:1222 1→4 entrée(s) d'emport (4 avion(s) au vol ; 0 de préservation)
+2026-12-07 16:07:02.511 | loadout3d                | _build_loadout_grow_mods: Hog 2 vu=c:1223 1→4 entrée(s) d'emport (4 avion(s) au vol ; 3 de préservation)
+2026-12-07 16:07:02.513 | campaign_mods            | {'fpln': 0, 'loadout': 15, 'laser': 0, 'bullseye': 0, 'deletes': 0, 'packages': 0, 'squadron': 2} sig=<empreinte masquée>
+2026-12-07 16:07:02.799 | loadout3d                | _build_loadout_grow_mods: Plasma 4 vu=c:1190 1→4 entrée(s) d'emport (4 avion(s) au vol ; 0 de préservation)
+2026-12-07 16:07:02.799 | loadout3d                | _build_loadout_grow_mods: Cyborg 2 vu=c:1221 1→4 entrée(s) d'emport (4 avion(s) au vol ; 0 de préservation)
+2026-12-07 16:07:02.799 | loadout3d                | _build_loadout_grow_mods: Jaguar 6 vu=c:1222 1→4 entrée(s) d'emport (4 avion(s) au vol ; 0 de préservation)
+2026-12-07 16:07:02.800 | loadout3d                | _build_loadout_grow_mods: Hog 2 vu=c:1223 1→4 entrée(s) d'emport (4 avion(s) au vol ; 3 de préservation)
+2026-12-07 16:07:02.801 | campaign_mods            | {'fpln': 0, 'loadout': 15, 'laser': 0, 'bullseye': 0, 'deletes': 0, 'packages': 0, 'squadron': 2} sig=<empreinte masquée>
+2026-12-07 16:07:21.387 | fpln_wp                  | final vu=c:1190 ARRIVE 10 wp  src=op  POST /op activate
+2026-12-07 16:07:21.392 | fpln_op                  | vus=0 wps=0 key='C:\\Falcon BMS 4.38\\Data\\Campaign\\Construction_TE.tac'
+2026-12-07 16:07:21.860 | loadout3d                | _build_loadout_grow_mods: Plasma 4 vu=c:1190 1→4 entrée(s) d'emport (4 avion(s) au vol ; 0 de préservation)
+2026-12-07 16:07:21.860 | loadout3d                | _build_loadout_grow_mods: Cyborg 2 vu=c:1221 1→4 entrée(s) d'emport (4 avion(s) au vol ; 0 de préservation)
+2026-12-07 16:07:21.860 | loadout3d                | _build_loadout_grow_mods: Jaguar 6 vu=c:1222 1→4 entrée(s) d'emport (4 avion(s) au vol ; 0 de préservation)
+2026-12-07 16:07:21.861 | loadout3d                | _build_loadout_grow_mods: Hog 2 vu=c:1223 1→4 entrée(s) d'emport (4 avion(s) au vol ; 3 de préservation)
+2026-12-07 16:07:21.862 | campaign_mods            | {'fpln': 2, 'loadout': 15, 'laser': 0, 'bullseye': 0, 'deletes': 0, 'packages': 0, 'squadron': 2} sig=<empreinte masquée>
+2026-12-07 16:07:22.141 | loadout3d                | _build_loadout_grow_mods: Plasma 4 vu=c:1190 1→4 entrée(s) d'emport (4 avion(s) au vol ; 0 de préservation)
+2026-12-07 16:07:22.142 | loadout3d                | _build_loadout_grow_mods: Cyborg 2 vu=c:1221 1→4 entrée(s) d'emport (4 avion(s) au vol ; 0 de préservation)
+2026-12-07 16:07:22.142 | loadout3d                | _build_loadout_grow_mods: Jaguar 6 vu=c:1222 1→4 entrée(s) d'emport (4 avion(s) au vol ; 0 de préservation)
+2026-12-07 16:07:22.142 | loadout3d                | _build_loadout_grow_mods: Hog 2 vu=c:1223 1→4 entrée(s) d'emport (4 avion(s) au vol ; 3 de préservation)
+2026-12-07 16:07:22.144 | campaign_mods            | {'fpln': 2, 'loadout': 15, 'laser': 0, 'bullseye': 0, 'deletes': 0, 'packages': 0, 'squadron': 2} sig=<empreinte masquée>
+2026-12-07 16:07:24.207 | fpln_op                  | vus=1 wps=1 key='C:\\Falcon BMS 4.38\\Data\\Campaign\\Construction_TE.tac'
+2026-12-07 16:07:24.668 | loadout3d                | _build_loadout_grow_mods: Plasma 4 vu=c:1190 1→4 entrée(s) d'emport (4 avion(s) au vol ; 0 de préservation)
+2026-12-07 16:07:24.668 | loadout3d                | _build_loadout_grow_mods: Cyborg 2 vu=c:1221 1→4 entrée(s) d'emport (4 avion(s) au vol ; 0 de préservation)
+2026-12-07 16:07:24.668 | loadout3d                | _build_loadout_grow_mods: Jaguar 6 vu=c:1222 1→4 entrée(s) d'emport (4 avion(s) au vol ; 0 de préservation)
+2026-12-07 16:07:24.668 | loadout3d                | _build_loadout_grow_mods: Hog 2 vu=c:1223 1→4 entrée(s) d'emport (4 avion(s) au vol ; 3 de préservation)
+2026-12-07 16:07:24.670 | campaign_mods            | {'fpln': 2, 'loadout': 15, 'laser': 0, 'bullseye': 0, 'deletes': 0, 'packages': 0, 'squadron': 2} sig=<empreinte masquée>
+2026-12-07 16:07:24.956 | loadout3d                | _build_loadout_grow_mods: Plasma 4 vu=c:1190 1→4 entrée(s) d'emport (4 avion(s) au vol ; 0 de préservation)
+2026-12-07 16:07:24.956 | loadout3d                | _build_loadout_grow_mods: Cyborg 2 vu=c:1221 1→4 entrée(s) d'emport (4 avion(s) au vol ; 0 de préservation)
+2026-12-07 16:07:24.957 | loadout3d                | _build_loadout_grow_mods: Jaguar 6 vu=c:1222 1→4 entrée(s) d'emport (4 avion(s) au vol ; 0 de préservation)
+2026-12-07 16:07:24.957 | loadout3d                | _build_loadout_grow_mods: Hog 2 vu=c:1223 1→4 entrée(s) d'emport (4 avion(s) au vol ; 3 de préservation)
+2026-12-07 16:07:24.959 | campaign_mods            | {'fpln': 2, 'loadout': 15, 'laser': 0, 'bullseye': 0, 'deletes': 0, 'packages': 0, 'squadron': 2} sig=<empreinte masquée>
+2026-12-07 16:07:26.524 | fpln_op                  | vus=0 wps=0 key='C:\\Falcon BMS 4.38\\Data\\Campaign\\Construction_TE.tac'
+2026-12-07 16:07:26.995 | loadout3d                | _build_loadout_grow_mods: Plasma 4 vu=c:1190 1→4 entrée(s) d'emport (4 avion(s) au vol ; 0 de préservation)
+2026-12-07 16:07:26.995 | loadout3d                | _build_loadout_grow_mods: Cyborg 2 vu=c:1221 1→4 entrée(s) d'emport (4 avion(s) au vol ; 0 de préservation)
+2026-12-07 16:07:26.995 | loadout3d                | _build_loadout_grow_mods: Jaguar 6 vu=c:1222 1→4 entrée(s) d'emport (4 avion(s) au vol ; 0 de préservation)
+2026-12-07 16:07:26.995 | loadout3d                | _build_loadout_grow_mods: Hog 2 vu=c:1223 1→4 entrée(s) d'emport (4 avion(s) au vol ; 3 de préservation)
+2026-12-07 16:07:26.998 | campaign_mods            | {'fpln': 2, 'loadout': 15, 'laser': 0, 'bullseye': 0, 'deletes': 0, 'packages': 0, 'squadron': 2} sig=<empreinte masquée>
+2026-12-07 16:07:27.272 | loadout3d                | _build_loadout_grow_mods: Plasma 4 vu=c:1190 1→4 entrée(s) d'emport (4 avion(s) au vol ; 0 de préservation)
+2026-12-07 16:07:27.273 | loadout3d                | _build_loadout_grow_mods: Cyborg 2 vu=c:1221 1→4 entrée(s) d'emport (4 avion(s) au vol ; 0 de préservation)
+2026-12-07 16:07:27.273 | loadout3d                | _build_loadout_grow_mods: Jaguar 6 vu=c:1222 1→4 entrée(s) d'emport (4 avion(s) au vol ; 0 de préservation)
+2026-12-07 16:07:27.273 | loadout3d                | _build_loadout_grow_mods: Hog 2 vu=c:1223 1→4 entrée(s) d'emport (4 avion(s) au vol ; 3 de préservation)
+2026-12-07 16:07:27.275 | campaign_mods            | {'fpln': 2, 'loadout': 15, 'laser': 0, 'bullseye': 0, 'deletes': 0, 'packages': 0, 'squadron': 2} sig=<empreinte masquée>
+2026-12-07 16:07:29.067 | fpln_op                  | vus=1 wps=1 key='C:\\Falcon BMS 4.38\\Data\\Campaign\\Construction_TE.tac'
+2026-12-07 16:07:29.539 | loadout3d                | _build_loadout_grow_mods: Plasma 4 vu=c:1190 1→4 entrée(s) d'emport (4 avion(s) au vol ; 0 de préservation)
+2026-12-07 16:07:29.540 | loadout3d                | _build_loadout_grow_mods: Cyborg 2 vu=c:1221 1→4 entrée(s) d'emport (4 avion(s) au vol ; 0 de préservation)
+2026-12-07 16:07:29.540 | loadout3d                | _build_loadout_grow_mods: Jaguar 6 vu=c:1222 1→4 entrée(s) d'emport (4 avion(s) au vol ; 0 de préservation)
+2026-12-07 16:07:29.540 | loadout3d                | _build_loadout_grow_mods: Hog 2 vu=c:1223 1→4 entrée(s) d'emport (4 avion(s) au vol ; 3 de préservation)
+2026-12-07 16:07:29.542 | campaign_mods            | {'fpln': 2, 'loadout': 15, 'laser': 0, 'bullseye': 0, 'deletes': 0, 'packages': 0, 'squadron': 2} sig=<empreinte masquée>
+2026-12-07 16:07:29.822 | loadout3d                | _build_loadout_grow_mods: Plasma 4 vu=c:1190 1→4 entrée(s) d'emport (4 avion(s) au vol ; 0 de préservation)
+2026-12-07 16:07:29.822 | loadout3d                | _build_loadout_grow_mods: Cyborg 2 vu=c:1221 1→4 entrée(s) d'emport (4 avion(s) au vol ; 0 de préservation)
+2026-12-07 16:07:29.822 | loadout3d                | _build_loadout_grow_mods: Jaguar 6 vu=c:1222 1→4 entrée(s) d'emport (4 avion(s) au vol ; 0 de préservation)
+2026-12-07 16:07:29.822 | loadout3d                | _build_loadout_grow_mods: Hog 2 vu=c:1223 1→4 entrée(s) d'emport (4 avion(s) au vol ; 3 de préservation)
+2026-12-07 16:07:29.824 | campaign_mods            | {'fpln': 2, 'loadout': 15, 'laser': 0, 'bullseye': 0, 'deletes': 0, 'packages': 0, 'squadron': 2} sig=<empreinte masquée>
+2026-12-07 16:07:49.754 | fpln_op                  | vus=0 wps=0 key='C:\\Falcon BMS 4.38\\Data\\Campaign\\Construction_TE.tac'
+2026-12-07 16:07:50.223 | loadout3d                | _build_loadout_grow_mods: Plasma 4 vu=c:1190 1→4 entrée(s) d'emport (4 avion(s) au vol ; 0 de préservation)
+2026-12-07 16:07:50.223 | loadout3d                | _build_loadout_grow_mods: Cyborg 2 vu=c:1221 1→4 entrée(s) d'emport (4 avion(s) au vol ; 0 de préservation)
+2026-12-07 16:07:50.224 | loadout3d                | _build_loadout_grow_mods: Jaguar 6 vu=c:1222 1→4 entrée(s) d'emport (4 avion(s) au vol ; 0 de préservation)
+2026-12-07 16:07:50.224 | loadout3d                | _build_loadout_grow_mods: Hog 2 vu=c:1223 1→4 entrée(s) d'emport (4 avion(s) au vol ; 3 de préservation)
+2026-12-07 16:07:50.226 | campaign_mods            | {'fpln': 2, 'loadout': 15, 'laser': 0, 'bullseye': 0, 'deletes': 0, 'packages': 0, 'squadron': 2} sig=<empreinte masquée>
+2026-12-07 16:07:50.511 | loadout3d                | _build_loadout_grow_mods: Plasma 4 vu=c:1190 1→4 entrée(s) d'emport (4 avion(s) au vol ; 0 de préservation)
+2026-12-07 16:07:50.511 | loadout3d                | _build_loadout_grow_mods: Cyborg 2 vu=c:1221 1→4 entrée(s) d'emport (4 avion(s) au vol ; 0 de préservation)
+2026-12-07 16:07:50.511 | loadout3d                | _build_loadout_grow_mods: Jaguar 6 vu=c:1222 1→4 entrée(s) d'emport (4 avion(s) au vol ; 0 de préservation)
+2026-12-07 16:07:50.511 | loadout3d                | _build_loadout_grow_mods: Hog 2 vu=c:1223 1→4 entrée(s) d'emport (4 avion(s) au vol ; 3 de préservation)
+2026-12-07 16:07:50.513 | campaign_mods            | {'fpln': 2, 'loadout': 15, 'laser': 0, 'bullseye': 0, 'deletes': 0, 'packages': 0, 'squadron': 2} sig=<empreinte masquée>
+2026-12-07 16:07:51.991 | fpln_op                  | vus=1 wps=1 key='C:\\Falcon BMS 4.38\\Data\\Campaign\\Construction_TE.tac'
+2026-12-07 16:07:52.450 | loadout3d                | _build_loadout_grow_mods: Plasma 4 vu=c:1190 1→4 entrée(s) d'emport (4 avion(s) au vol ; 0 de préservation)
+2026-12-07 16:07:52.450 | loadout3d                | _build_loadout_grow_mods: Cyborg 2 vu=c:1221 1→4 entrée(s) d'emport (4 avion(s) au vol ; 0 de préservation)
+2026-12-07 16:07:52.451 | loadout3d                | _build_loadout_grow_mods: Jaguar 6 vu=c:1222 1→4 entrée(s) d'emport (4 avion(s) au vol ; 0 de préservation)
+2026-12-07 16:07:52.451 | loadout3d                | _build_loadout_grow_mods: Hog 2 vu=c:1223 1→4 entrée(s) d'emport (4 avion(s) au vol ; 3 de préservation)
+2026-12-07 16:07:52.453 | campaign_mods            | {'fpln': 2, 'loadout': 15, 'laser': 0, 'bullseye': 0, 'deletes': 0, 'packages': 0, 'squadron': 2} sig=<empreinte masquée>
+2026-12-07 16:07:52.738 | loadout3d                | _build_loadout_grow_mods: Plasma 4 vu=c:1190 1→4 entrée(s) d'emport (4 avion(s) au vol ; 0 de préservation)
+2026-12-07 16:07:52.738 | loadout3d                | _build_loadout_grow_mods: Cyborg 2 vu=c:1221 1→4 entrée(s) d'emport (4 avion(s) au vol ; 0 de préservation)
+2026-12-07 16:07:52.739 | loadout3d                | _build_loadout_grow_mods: Jaguar 6 vu=c:1222 1→4 entrée(s) d'emport (4 avion(s) au vol ; 0 de préservation)
+2026-12-07 16:07:52.739 | loadout3d                | _build_loadout_grow_mods: Hog 2 vu=c:1223 1→4 entrée(s) d'emport (4 avion(s) au vol ; 3 de préservation)
+2026-12-07 16:07:52.741 | campaign_mods            | {'fpln': 2, 'loadout': 15, 'laser': 0, 'bullseye': 0, 'deletes': 0, 'packages': 0, 'squadron': 2} sig=<empreinte masquée>
+2026-12-07 16:07:53.699 | fpln_op                  | vus=0 wps=0 key='C:\\Falcon BMS 4.38\\Data\\Campaign\\Construction_TE.tac'
+2026-12-07 16:07:54.155 | loadout3d                | _build_loadout_grow_mods: Plasma 4 vu=c:1190 1→4 entrée(s) d'emport (4 avion(s) au vol ; 0 de préservation)
+2026-12-07 16:07:54.156 | loadout3d                | _build_loadout_grow_mods: Cyborg 2 vu=c:1221 1→4 entrée(s) d'emport (4 avion(s) au vol ; 0 de préservation)
+2026-12-07 16:07:54.156 | loadout3d                | _build_loadout_grow_mods: Jaguar 6 vu=c:1222 1→4 entrée(s) d'emport (4 avion(s) au vol ; 0 de préservation)
+2026-12-07 16:07:54.156 | loadout3d                | _build_loadout_grow_mods: Hog 2 vu=c:1223 1→4 entrée(s) d'emport (4 avion(s) au vol ; 3 de préservation)
+2026-12-07 16:07:54.158 | campaign_mods            | {'fpln': 2, 'loadout': 15, 'laser': 0, 'bullseye': 0, 'deletes': 0, 'packages': 0, 'squadron': 2} sig=<empreinte masquée>
+2026-12-07 16:07:54.439 | loadout3d                | _build_loadout_grow_mods: Plasma 4 vu=c:1190 1→4 entrée(s) d'emport (4 avion(s) au vol ; 0 de préservation)
+2026-12-07 16:07:54.439 | loadout3d                | _build_loadout_grow_mods: Cyborg 2 vu=c:1221 1→4 entrée(s) d'emport (4 avion(s) au vol ; 0 de préservation)
+2026-12-07 16:07:54.439 | loadout3d                | _build_loadout_grow_mods: Jaguar 6 vu=c:1222 1→4 entrée(s) d'emport (4 avion(s) au vol ; 0 de préservation)
+2026-12-07 16:07:54.440 | loadout3d                | _build_loadout_grow_mods: Hog 2 vu=c:1223 1→4 entrée(s) d'emport (4 avion(s) au vol ; 3 de préservation)
+2026-12-07 16:07:54.442 | campaign_mods            | {'fpln': 2, 'loadout': 15, 'laser': 0, 'bullseye': 0, 'deletes': 0, 'packages': 0, 'squadron': 2} sig=<empreinte masquée>
+2026-12-07 16:07:55.660 | fpln_op                  | vus=1 wps=1 key='C:\\Falcon BMS 4.38\\Data\\Campaign\\Construction_TE.tac'
+2026-12-07 16:07:56.134 | loadout3d                | _build_loadout_grow_mods: Plasma 4 vu=c:1190 1→4 entrée(s) d'emport (4 avion(s) au vol ; 0 de préservation)
+2026-12-07 16:07:56.135 | loadout3d                | _build_loadout_grow_mods: Cyborg 2 vu=c:1221 1→4 entrée(s) d'emport (4 avion(s) au vol ; 0 de préservation)
+2026-12-07 16:07:56.135 | loadout3d                | _build_loadout_grow_mods: Jaguar 6 vu=c:1222 1→4 entrée(s) d'emport (4 avion(s) au vol ; 0 de préservation)
+2026-12-07 16:07:56.135 | loadout3d                | _build_loadout_grow_mods: Hog 2 vu=c:1223 1→4 entrée(s) d'emport (4 avion(s) au vol ; 3 de préservation)
+2026-12-07 16:07:56.137 | campaign_mods            | {'fpln': 2, 'loadout': 15, 'laser': 0, 'bullseye': 0, 'deletes': 0, 'packages': 0, 'squadron': 2} sig=<empreinte masquée>
+2026-12-07 16:07:56.415 | loadout3d                | _build_loadout_grow_mods: Plasma 4 vu=c:1190 1→4 entrée(s) d'emport (4 avion(s) au vol ; 0 de préservation)
+2026-12-07 16:07:56.415 | loadout3d                | _build_loadout_grow_mods: Cyborg 2 vu=c:1221 1→4 entrée(s) d'emport (4 avion(s) au vol ; 0 de préservation)
+2026-12-07 16:07:56.415 | loadout3d                | _build_loadout_grow_mods: Jaguar 6 vu=c:1222 1→4 entrée(s) d'emport (4 avion(s) au vol ; 0 de préservation)
+2026-12-07 16:07:56.415 | loadout3d                | _build_loadout_grow_mods: Hog 2 vu=c:1223 1→4 entrée(s) d'emport (4 avion(s) au vol ; 3 de préservation)
+2026-12-07 16:07:56.417 | campaign_mods            | {'fpln': 2, 'loadout': 15, 'laser': 0, 'bullseye': 0, 'deletes': 0, 'packages': 0, 'squadron': 2} sig=<empreinte masquée>
+2026-12-07 16:08:01.575 | fpln_op                  | vus=0 wps=0 key='C:\\Falcon BMS 4.38\\Data\\Campaign\\Construction_TE.tac'
+2026-12-07 16:08:02.045 | loadout3d                | _build_loadout_grow_mods: Plasma 4 vu=c:1190 1→4 entrée(s) d'emport (4 avion(s) au vol ; 0 de préservation)
+2026-12-07 16:08:02.045 | loadout3d                | _build_loadout_grow_mods: Cyborg 2 vu=c:1221 1→4 entrée(s) d'emport (4 avion(s) au vol ; 0 de préservation)
+2026-12-07 16:08:02.046 | loadout3d                | _build_loadout_grow_mods: Jaguar 6 vu=c:1222 1→4 entrée(s) d'emport (4 avion(s) au vol ; 0 de préservation)
+2026-12-07 16:08:02.046 | loadout3d                | _build_loadout_grow_mods: Hog 2 vu=c:1223 1→4 entrée(s) d'emport (4 avion(s) au vol ; 3 de préservation)
+2026-12-07 16:08:02.048 | campaign_mods            | {'fpln': 2, 'loadout': 15, 'laser': 0, 'bullseye': 0, 'deletes': 0, 'packages': 0, 'squadron': 2} sig=<empreinte masquée>
+2026-12-07 16:08:02.322 | loadout3d                | _build_loadout_grow_mods: Plasma 4 vu=c:1190 1→4 entrée(s) d'emport (4 avion(s) au vol ; 0 de préservation)
+2026-12-07 16:08:02.322 | loadout3d                | _build_loadout_grow_mods: Cyborg 2 vu=c:1221 1→4 entrée(s) d'emport (4 avion(s) au vol ; 0 de préservation)
+2026-12-07 16:08:02.322 | loadout3d                | _build_loadout_grow_mods: Jaguar 6 vu=c:1222 1→4 entrée(s) d'emport (4 avion(s) au vol ; 0 de préservation)
+2026-12-07 16:08:02.323 | loadout3d                | _build_loadout_grow_mods: Hog 2 vu=c:1223 1→4 entrée(s) d'emport (4 avion(s) au vol ; 3 de préservation)
+2026-12-07 16:08:02.325 | campaign_mods            | {'fpln': 2, 'loadout': 15, 'laser': 0, 'bullseye': 0, 'deletes': 0, 'packages': 0, 'squadron': 2} sig=<empreinte masquée>
+2026-12-07 16:08:06.251 | fpln_op                  | vus=1 wps=1 key='C:\\Falcon BMS 4.38\\Data\\Campaign\\Construction_TE.tac'
+2026-12-07 16:08:06.711 | loadout3d                | _build_loadout_grow_mods: Plasma 4 vu=c:1190 1→4 entrée(s) d'emport (4 avion(s) au vol ; 0 de préservation)
+2026-12-07 16:08:06.712 | loadout3d                | _build_loadout_grow_mods: Cyborg 2 vu=c:1221 1→4 entrée(s) d'emport (4 avion(s) au vol ; 0 de préservation)
+2026-12-07 16:08:06.712 | loadout3d                | _build_loadout_grow_mods: Jaguar 6 vu=c:1222 1→4 entrée(s) d'emport (4 avion(s) au vol ; 0 de préservation)
+2026-12-07 16:08:06.712 | loadout3d                | _build_loadout_grow_mods: Hog 2 vu=c:1223 1→4 entrée(s) d'emport (4 avion(s) au vol ; 3 de préservation)
+2026-12-07 16:08:06.715 | campaign_mods            | {'fpln': 2, 'loadout': 15, 'laser': 0, 'bullseye': 0, 'deletes': 0, 'packages': 0, 'squadron': 2} sig=<empreinte masquée>
+2026-12-07 16:08:06.995 | loadout3d                | _build_loadout_grow_mods: Plasma 4 vu=c:1190 1→4 entrée(s) d'emport (4 avion(s) au vol ; 0 de préservation)
+2026-12-07 16:08:06.995 | loadout3d                | _build_loadout_grow_mods: Cyborg 2 vu=c:1221 1→4 entrée(s) d'emport (4 avion(s) au vol ; 0 de préservation)
+2026-12-07 16:08:06.995 | loadout3d                | _build_loadout_grow_mods: Jaguar 6 vu=c:1222 1→4 entrée(s) d'emport (4 avion(s) au vol ; 0 de préservation)
+2026-12-07 16:08:06.996 | loadout3d                | _build_loadout_grow_mods: Hog 2 vu=c:1223 1→4 entrée(s) d'emport (4 avion(s) au vol ; 3 de préservation)
+2026-12-07 16:08:06.997 | campaign_mods            | {'fpln': 2, 'loadout': 15, 'laser': 0, 'bullseye': 0, 'deletes': 0, 'packages': 0, 'squadron': 2} sig=<empreinte masquée>
+2026-12-07 16:08:35.685 | ato_departure            | resolved=4/4
+2026-12-07 16:11:30.167 | fpln_op                  | vus=0 wps=0 key='C:\\Falcon BMS 4.38\\Data\\Campaign\\Construction_TE.tac'
+2026-12-07 16:11:30.626 | loadout3d                | _build_loadout_grow_mods: Plasma 4 vu=c:1190 1→4 entrée(s) d'emport (4 avion(s) au vol ; 0 de préservation)
+2026-12-07 16:11:30.626 | loadout3d                | _build_loadout_grow_mods: Cyborg 2 vu=c:1221 1→4 entrée(s) d'emport (4 avion(s) au vol ; 0 de préservation)
+2026-12-07 16:11:30.627 | loadout3d                | _build_loadout_grow_mods: Jaguar 6 vu=c:1222 1→4 entrée(s) d'emport (4 avion(s) au vol ; 0 de préservation)
+2026-12-07 16:11:30.627 | loadout3d                | _build_loadout_grow_mods: Hog 2 vu=c:1223 1→4 entrée(s) d'emport (4 avion(s) au vol ; 3 de préservation)
+2026-12-07 16:11:30.629 | campaign_mods            | {'fpln': 2, 'loadout': 15, 'laser': 0, 'bullseye': 0, 'deletes': 0, 'packages': 0, 'squadron': 2} sig=<empreinte masquée>
+2026-12-07 16:11:30.904 | loadout3d                | _build_loadout_grow_mods: Plasma 4 vu=c:1190 1→4 entrée(s) d'emport (4 avion(s) au vol ; 0 de préservation)
+2026-12-07 16:11:30.904 | loadout3d                | _build_loadout_grow_mods: Cyborg 2 vu=c:1221 1→4 entrée(s) d'emport (4 avion(s) au vol ; 0 de préservation)
+2026-12-07 16:11:30.904 | loadout3d                | _build_loadout_grow_mods: Jaguar 6 vu=c:1222 1→4 entrée(s) d'emport (4 avion(s) au vol ; 0 de préservation)
+2026-12-07 16:11:30.905 | loadout3d                | _build_loadout_grow_mods: Hog 2 vu=c:1223 1→4 entrée(s) d'emport (4 avion(s) au vol ; 3 de préservation)
+2026-12-07 16:11:30.906 | campaign_mods            | {'fpln': 2, 'loadout': 15, 'laser': 0, 'bullseye': 0, 'deletes': 0, 'packages': 0, 'squadron': 2} sig=<empreinte masquée>
+2026-12-07 16:11:36.792 | fpln_op                  | vus=1 wps=1 key='C:\\Falcon BMS 4.38\\Data\\Campaign\\Construction_TE.tac'
+2026-12-07 16:11:37.254 | loadout3d                | _build_loadout_grow_mods: Plasma 4 vu=c:1190 1→4 entrée(s) d'emport (4 avion(s) au vol ; 0 de préservation)
+2026-12-07 16:11:37.254 | loadout3d                | _build_loadout_grow_mods: Cyborg 2 vu=c:1221 1→4 entrée(s) d'emport (4 avion(s) au vol ; 0 de préservation)
+2026-12-07 16:11:37.254 | loadout3d                | _build_loadout_grow_mods: Jaguar 6 vu=c:1222 1→4 entrée(s) d'emport (4 avion(s) au vol ; 0 de préservation)
+2026-12-07 16:11:37.254 | loadout3d                | _build_loadout_grow_mods: Hog 2 vu=c:1223 1→4 entrée(s) d'emport (4 avion(s) au vol ; 3 de préservation)
+2026-12-07 16:11:37.256 | campaign_mods            | {'fpln': 2, 'loadout': 15, 'laser': 0, 'bullseye': 0, 'deletes': 0, 'packages': 0, 'squadron': 2} sig=<empreinte masquée>
+2026-12-07 16:11:37.547 | loadout3d                | _build_loadout_grow_mods: Plasma 4 vu=c:1190 1→4 entrée(s) d'emport (4 avion(s) au vol ; 0 de préservation)
+2026-12-07 16:11:37.547 | loadout3d                | _build_loadout_grow_mods: Cyborg 2 vu=c:1221 1→4 entrée(s) d'emport (4 avion(s) au vol ; 0 de préservation)
+2026-12-07 16:11:37.547 | loadout3d                | _build_loadout_grow_mods: Jaguar 6 vu=c:1222 1→4 entrée(s) d'emport (4 avion(s) au vol ; 0 de préservation)
+2026-12-07 16:11:37.547 | loadout3d                | _build_loadout_grow_mods: Hog 2 vu=c:1223 1→4 entrée(s) d'emport (4 avion(s) au vol ; 3 de préservation)
+2026-12-07 16:11:37.549 | campaign_mods            | {'fpln': 2, 'loadout': 15, 'laser': 0, 'bullseye': 0, 'deletes': 0, 'packages': 0, 'squadron': 2} sig=<empreinte masquée>
+2026-12-07 16:11:42.215 | fpln_op                  | vus=0 wps=0 key='C:\\Falcon BMS 4.38\\Data\\Campaign\\Construction_TE.tac'
+2026-12-07 16:11:42.676 | loadout3d                | _build_loadout_grow_mods: Plasma 4 vu=c:1190 1→4 entrée(s) d'emport (4 avion(s) au vol ; 0 de préservation)
+2026-12-07 16:11:42.676 | loadout3d                | _build_loadout_grow_mods: Cyborg 2 vu=c:1221 1→4 entrée(s) d'emport (4 avion(s) au vol ; 0 de préservation)
+2026-12-07 16:11:42.676 | loadout3d                | _build_loadout_grow_mods: Jaguar 6 vu=c:1222 1→4 entrée(s) d'emport (4 avion(s) au vol ; 0 de préservation)
+2026-12-07 16:11:42.677 | loadout3d                | _build_loadout_grow_mods: Hog 2 vu=c:1223 1→4 entrée(s) d'emport (4 avion(s) au vol ; 3 de préservation)
+2026-12-07 16:11:42.678 | campaign_mods            | {'fpln': 2, 'loadout': 15, 'laser': 0, 'bullseye': 0, 'deletes': 0, 'packages': 0, 'squadron': 2} sig=<empreinte masquée>
+2026-12-07 16:11:42.955 | loadout3d                | _build_loadout_grow_mods: Plasma 4 vu=c:1190 1→4 entrée(s) d'emport (4 avion(s) au vol ; 0 de préservation)
+2026-12-07 16:11:42.956 | loadout3d                | _build_loadout_grow_mods: Cyborg 2 vu=c:1221 1→4 entrée(s) d'emport (4 avion(s) au vol ; 0 de préservation)
+2026-12-07 16:11:42.956 | loadout3d                | _build_loadout_grow_mods: Jaguar 6 vu=c:1222 1→4 entrée(s) d'emport (4 avion(s) au vol ; 0 de préservation)
+2026-12-07 16:11:42.956 | loadout3d                | _build_loadout_grow_mods: Hog 2 vu=c:1223 1→4 entrée(s) d'emport (4 avion(s) au vol ; 3 de préservation)
+2026-12-07 16:11:42.958 | campaign_mods            | {'fpln': 2, 'loadout': 15, 'laser': 0, 'bullseye': 0, 'deletes': 0, 'packages': 0, 'squadron': 2} sig=<empreinte masquée>
+2026-12-07 16:11:44.337 | fpln_op                  | vus=1 wps=1 key='C:\\Falcon BMS 4.38\\Data\\Campaign\\Construction_TE.tac'
+2026-12-07 16:11:44.810 | loadout3d                | _build_loadout_grow_mods: Plasma 4 vu=c:1190 1→4 entrée(s) d'emport (4 avion(s) au vol ; 0 de préservation)
+2026-12-07 16:11:44.810 | loadout3d                | _build_loadout_grow_mods: Cyborg 2 vu=c:1221 1→4 entrée(s) d'emport (4 avion(s) au vol ; 0 de préservation)
+2026-12-07 16:11:44.810 | loadout3d                | _build_loadout_grow_mods: Jaguar 6 vu=c:1222 1→4 entrée(s) d'emport (4 avion(s) au vol ; 0 de préservation)
+2026-12-07 16:11:44.810 | loadout3d                | _build_loadout_grow_mods: Hog 2 vu=c:1223 1→4 entrée(s) d'emport (4 avion(s) au vol ; 3 de préservation)
+2026-12-07 16:11:44.812 | campaign_mods            | {'fpln': 2, 'loadout': 15, 'laser': 0, 'bullseye': 0, 'deletes': 0, 'packages': 0, 'squadron': 2} sig=<empreinte masquée>
+2026-12-07 16:11:45.093 | loadout3d                | _build_loadout_grow_mods: Plasma 4 vu=c:1190 1→4 entrée(s) d'emport (4 avion(s) au vol ; 0 de préservation)
+2026-12-07 16:11:45.093 | loadout3d                | _build_loadout_grow_mods: Cyborg 2 vu=c:1221 1→4 entrée(s) d'emport (4 avion(s) au vol ; 0 de préservation)
+2026-12-07 16:11:45.093 | loadout3d                | _build_loadout_grow_mods: Jaguar 6 vu=c:1222 1→4 entrée(s) d'emport (4 avion(s) au vol ; 0 de préservation)
+2026-12-07 16:11:45.094 | loadout3d                | _build_loadout_grow_mods: Hog 2 vu=c:1223 1→4 entrée(s) d'emport (4 avion(s) au vol ; 3 de préservation)
+2026-12-07 16:11:45.096 | campaign_mods            | {'fpln': 2, 'loadout': 15, 'laser': 0, 'bullseye': 0, 'deletes': 0, 'packages': 0, 'squadron': 2} sig=<empreinte masquée>
