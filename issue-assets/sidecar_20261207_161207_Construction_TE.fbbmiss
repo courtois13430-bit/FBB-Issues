@@ -1,0 +1,658 @@
+{
+  "fbb_sidecar_version": 1,
+  "app_version": "1.107.0",
+  "saved_utc": "2026-12-07T15:07:21Z",
+  "cam": {
+    "stem": "Construction_TE",
+    "theater_key": "kto",
+    "campaign_name": "Construction_TE",
+    "saved": "day 1 05:30:00"
+  },
+  "identity": {
+    "flight_override": {
+      "vu_num": 20006,
+      "camp_id": 1190,
+      "callsign": "Plasma 4",
+      "pkg_camp_id": 1169
+    },
+    "seat_override": 0,
+    "squadron_override": 8005
+  },
+  "briefing": {
+    "v": 1,
+    "schema_version": 5,
+    "containers": [
+      {
+        "id": "26f1d5a0-1274-46ac-86d1-79598311e260",
+        "ctype": "mission_step",
+        "title": "Campaign Overview",
+        "visible": true,
+        "section_key": "campaign_overview",
+        "source": "cam",
+        "text": "",
+        "rule": {
+          "center": "campaign_objectives",
+          "map_auto_open": true,
+          "system_preset": "mission_overview"
+        }
+      },
+      {
+        "id": "d52104b3-ddaf-43f7-9168-451dcedda22e",
+        "ctype": "mission_step",
+        "title": "Mission / Friendly OOB",
+        "visible": true,
+        "section_key": "package_overview",
+        "source": "hybrid",
+        "text": "",
+        "rule": {
+          "center": "my_package",
+          "map_auto_open": true,
+          "system_preset": "mission_overview",
+          "context_window": "roaster",
+          "context_lifecycle": "while_active"
+        }
+      },
+      {
+        "id": "b6b6fc87-909f-49d2-9937-0c6b63af88f9",
+        "ctype": "mission_step",
+        "title": "Package + Timeline",
+        "visible": true,
+        "section_key": "pkg_timing",
+        "source": "cam",
+        "text": "",
+        "rule": {
+          "center": "my_package",
+          "map_auto_open": true,
+          "system_preset": "mission_overview"
+        }
+      },
+      {
+        "id": "4e49d846-f93e-4e8c-973d-f37de6dbf317",
+        "ctype": "mission_step",
+        "title": "FPLN / Routes",
+        "visible": true,
+        "section_key": "steerpoints",
+        "source": "effective",
+        "text": "",
+        "rule": {
+          "center": "my_package",
+          "map_auto_open": true,
+          "system_preset": "mission_overview",
+          "context_window": "fpln-asst",
+          "context_lifecycle": "while_active"
+        }
+      },
+      {
+        "id": "81b7c219-9868-4fd3-a0da-d401954e96ec",
+        "ctype": "mission_step",
+        "title": "Weather / Forecast",
+        "visible": true,
+        "section_key": "weather",
+        "source": "hybrid",
+        "text": "",
+        "rule": {
+          "center": "my_package",
+          "map_auto_open": true,
+          "system_preset": "weather_overview"
+        }
+      },
+      {
+        "id": "a87ee384-dde3-4a39-a9d9-be5fa7634fc6",
+        "ctype": "mission_step",
+        "title": "Threat Estimate",
+        "visible": true,
+        "section_key": "threat_analysis",
+        "source": "cam",
+        "text": "",
+        "rule": {
+          "center": "my_package",
+          "map_auto_open": true,
+          "system_preset": "mission_overview"
+        }
+      },
+      {
+        "id": "de82de2d-9ed5-480f-89bd-bfa002aa0e10",
+        "ctype": "mission_step",
+        "title": "Package Comm Plan",
+        "visible": true,
+        "section_key": "comm_plan",
+        "source": "effective",
+        "text": "",
+        "rule": {}
+      },
+      {
+        "id": "9fc7ef94-7820-4d10-ab06-c62dcb9b546d",
+        "ctype": "mission_step",
+        "title": "Contracts",
+        "visible": true,
+        "section_key": "contracts",
+        "source": "static",
+        "text": "",
+        "rule": {}
+      },
+      {
+        "id": "8ec577d8-a66b-4e4c-ab36-6f4d9392cc2a",
+        "ctype": "mission_step",
+        "title": "ROE (Rules of Engagement)",
+        "visible": true,
+        "section_key": "roe",
+        "source": "static",
+        "text": "",
+        "rule": {}
+      },
+      {
+        "id": "600681a7-5185-4ad7-b837-ea87fd6ccb68",
+        "ctype": "mission_step",
+        "title": "Recovery & Emergency",
+        "visible": true,
+        "section_key": "emerg",
+        "source": "cam",
+        "text": "",
+        "rule": {}
+      },
+      {
+        "id": "fb53d195-a8d4-454f-8ccd-12bfd532b838",
+        "ctype": "mission_step",
+        "title": "Flight Task & Targeting",
+        "visible": true,
+        "section_key": "overview",
+        "source": "hybrid",
+        "text": "",
+        "rule": {
+          "center": "my_flight",
+          "system_preset": "mission_overview"
+        }
+      },
+      {
+        "id": "c219fa00-f7be-4aec-bfdf-8a099d3ab4f3",
+        "ctype": "mission_step",
+        "title": "Ordnance",
+        "visible": true,
+        "section_key": "ordnance",
+        "source": "effective",
+        "text": "",
+        "rule": {
+          "context_window": "loadout",
+          "context_tab": "session-aircraft",
+          "context_lifecycle": "while_active"
+        }
+      },
+      {
+        "id": "d0f066b6-d603-4c4e-bbe5-15942e1bcb60",
+        "ctype": "mission_step",
+        "title": "Domestics",
+        "visible": true,
+        "section_key": "domestics",
+        "source": "effective",
+        "text": "",
+        "rule": {
+          "center": "dep_airfield",
+          "range_nm": 2,
+          "map_auto_open": true
+        }
+      },
+      {
+        "id": "4fe49163-2e81-4e13-a84c-c44cb6d01bde",
+        "ctype": "mission_step",
+        "title": "Plan Synch & deconflict",
+        "visible": true,
+        "section_key": "plan_synch",
+        "source": "static",
+        "text": "",
+        "rule": {}
+      }
+    ]
+  },
+  "fpln": {
+    "v": 2,
+    "secondary": {},
+    "final": {
+      "ts": 1796656041383,
+      "ts_vu": {
+        "c:1190": 1796656041383
+      },
+      "sec": {
+        "c:1190": {
+          "coords": [
+            [
+              0.02045987524390244,
+              0.012539923536585366
+            ],
+            [
+              0.019019884024390244,
+              0.015859903292682928
+            ],
+            [
+              0.018699885975609756,
+              0.016539899146341464
+            ],
+            [
+              0.017019896219512196,
+              0.02021987670731707
+            ],
+            [
+              0.01677989768292683,
+              0.020779873292682927
+            ],
+            [
+              0.015859903292682928,
+              0.02273986134146341
+            ],
+            [
+              0.01893988451219512,
+              0.016659898414634146
+            ],
+            [
+              0.01969987987804878,
+              0.014619910853658534
+            ],
+            [
+              0.02045987524390244,
+              0.012539923536585366
+            ],
+            [
+              0.01937988182926829,
+              0.013339918658536586
+            ]
+          ],
+          "wps": [
+            {
+              "action": 1,
+              "_new": false,
+              "wp_key": "oi:0"
+            },
+            {
+              "action": 8,
+              "_new": false,
+              "wp_key": "oi:1"
+            },
+            {
+              "action": 2,
+              "_new": false,
+              "wp_key": "oi:2"
+            },
+            {
+              "action": 0,
+              "_new": false,
+              "wp_key": "oi:3"
+            },
+            {
+              "action": 0,
+              "_new": false,
+              "wp_key": "oi:4"
+            },
+            {
+              "action": 17,
+              "_new": false,
+              "wp_key": "oi:5"
+            },
+            {
+              "action": 3,
+              "_new": false,
+              "wp_key": "oi:6"
+            },
+            {
+              "action": 0,
+              "_new": false,
+              "wp_key": "oi:7"
+            },
+            {
+              "action": 7,
+              "_new": false,
+              "wp_key": "oi:8"
+            },
+            {
+              "action": 7,
+              "_new": false,
+              "wp_key": "oi:9"
+            }
+          ]
+        }
+      },
+      "orig": {},
+      "tle": {
+        "c:1190": {
+          "oi:3": {
+            "flags": 1073156,
+            "tos_ms": 23118805,
+            "tos_auto": true,
+            "tos_calc": 23118805
+          },
+          "oi:0": {
+            "tos_ms": 21834319,
+            "tos_auto": true,
+            "tos_calc": 21834319
+          },
+          "oi:1": {
+            "tos_ms": 22260710,
+            "tos_auto": true,
+            "tos_calc": 22260710
+          },
+          "oi:2": {
+            "tos_ms": 22709266,
+            "tos_auto": true,
+            "tos_calc": 22709266
+          },
+          "oi:4": {
+            "tos_ms": 23180555,
+            "tos_auto": true,
+            "tos_calc": 23180555
+          },
+          "oi:5": {
+            "tos_ms": 23400000,
+            "tos_auto": true,
+            "tos_calc": 23400000
+          },
+          "oi:6": {
+            "tos_ms": 24089996,
+            "tos_auto": true,
+            "tos_calc": 24089996
+          },
+          "oi:7": {
+            "tos_ms": 24310386,
+            "tos_auto": true,
+            "tos_calc": 24310386
+          },
+          "oi:8": {
+            "tos_ms": 24534575,
+            "tos_auto": true,
+            "tos_calc": 24534575
+          }
+        }
+      }
+    },
+    "edits": {},
+    "slots": {},
+    "cam_gen": "a1e8357ee9d7898e"
+  },
+  "dtc_stage": {
+    "stage": {},
+    "managed": {
+      "LINK16": {
+        "FILE_A_TEAM_1_STN": "44421",
+        "FILE_A_TEAM_2_STN": "44422",
+        "FILE_A_TEAM_3_STN": "44423",
+        "FILE_A_TEAM_4_STN": "44424",
+        "FILE_A_DONOR_1_STN": "41631",
+        "FILE_A_DONOR_2_STN": "41633",
+        "FILE_A_DONOR_3_STN": "43151",
+        "FILE_A_DONOR_4_STN": "43153"
+      }
+    },
+    "flight": [
+      20006,
+      1190,
+      1169,
+      "Plasma 4"
+    ]
+  },
+  "loadout": {
+    "pending": {
+      "c:1223": {
+        "1": {
+          "1": [
+            159,
+            1
+          ],
+          "3": [
+            159,
+            1
+          ],
+          "9": [
+            159,
+            1
+          ]
+        },
+        "2": {
+          "1": [
+            159,
+            1
+          ],
+          "3": [
+            159,
+            1
+          ],
+          "9": [
+            159,
+            1
+          ]
+        },
+        "3": {
+          "1": [
+            159,
+            1
+          ],
+          "3": [
+            159,
+            1
+          ],
+          "9": [
+            159,
+            1
+          ]
+        }
+      }
+    },
+    "final": {
+      "c:1190": {
+        "0": {
+          "1": [
+            159,
+            1
+          ],
+          "9": [
+            159,
+            1
+          ]
+        },
+        "2": {
+          "1": [
+            159,
+            1
+          ],
+          "9": [
+            159,
+            1
+          ]
+        },
+        "3": {
+          "1": [
+            159,
+            1
+          ],
+          "9": [
+            159,
+            1
+          ]
+        },
+        "1": {
+          "1": [
+            159,
+            1
+          ],
+          "9": [
+            159,
+            1
+          ]
+        }
+      },
+      "c:1221": {
+        "0": {
+          "2": [
+            159,
+            1
+          ],
+          "8": [
+            159,
+            1
+          ]
+        },
+        "2": {
+          "2": [
+            159,
+            1
+          ],
+          "8": [
+            159,
+            1
+          ]
+        },
+        "3": {
+          "2": [
+            159,
+            1
+          ],
+          "8": [
+            159,
+            1
+          ]
+        },
+        "1": {
+          "2": [
+            159,
+            1
+          ],
+          "8": [
+            159,
+            1
+          ]
+        }
+      },
+      "c:1222": {
+        "0": {
+          "8": [
+            159,
+            1
+          ],
+          "1": [
+            159,
+            1
+          ],
+          "2": [
+            159,
+            1
+          ],
+          "9": [
+            159,
+            1
+          ]
+        },
+        "2": {
+          "8": [
+            159,
+            1
+          ],
+          "1": [
+            159,
+            1
+          ],
+          "2": [
+            159,
+            1
+          ],
+          "9": [
+            159,
+            1
+          ]
+        },
+        "1": {
+          "8": [
+            159,
+            1
+          ],
+          "1": [
+            159,
+            1
+          ],
+          "2": [
+            159,
+            1
+          ],
+          "9": [
+            159,
+            1
+          ]
+        },
+        "3": {
+          "8": [
+            159,
+            1
+          ],
+          "1": [
+            159,
+            1
+          ],
+          "2": [
+            159,
+            1
+          ],
+          "9": [
+            159,
+            1
+          ]
+        }
+      },
+      "c:1223": {
+        "0": {
+          "3": [
+            159,
+            1
+          ],
+          "1": [
+            159,
+            1
+          ],
+          "9": [
+            159,
+            1
+          ]
+        }
+      }
+    }
+  },
+  "cartridge": {
+    "ppt": {
+      "ppt_0": "0.000000, 0.000000, 0.000000, 0.000000, ",
+      "ppt_1": "0.000000, 0.000000, 0.000000, 0.000000, ",
+      "ppt_2": "0.000000, 0.000000, 0.000000, 0.000000, ",
+      "ppt_3": "0.000000, 0.000000, 0.000000, 0.000000, ",
+      "ppt_4": "0.000000, 0.000000, 0.000000, 0.000000, ",
+      "ppt_5": "0.000000, 0.000000, 0.000000, 0.000000, ",
+      "ppt_6": "0.000000, 0.000000, 0.000000, 0.000000, ",
+      "ppt_7": "0.000000, 0.000000, 0.000000, 0.000000, ",
+      "ppt_8": "0.000000, 0.000000, 0.000000, 0.000000, ",
+      "ppt_9": "0.000000, 0.000000, 0.000000, 0.000000, ",
+      "ppt_10": "0.000000, 0.000000, 0.000000, 0.000000, ",
+      "ppt_11": "0.000000, 0.000000, 0.000000, 0.000000, ",
+      "ppt_12": "0.000000, 0.000000, 0.000000, 0.000000, ",
+      "ppt_13": "0.000000, 0.000000, 0.000000, 0.000000, ",
+      "ppt_14": "0.000000, 0.000000, 0.000000, 0.000000, "
+    },
+    "lines": {
+      "lineSTPT_0": "0.000000, 0.000000, 0.000000",
+      "lineSTPT_1": "0.000000, 0.000000, 0.000000",
+      "lineSTPT_2": "0.000000, 0.000000, 0.000000",
+      "lineSTPT_3": "0.000000, 0.000000, 0.000000",
+      "lineSTPT_4": "0.000000, 0.000000, 0.000000",
+      "lineSTPT_5": "0.000000, 0.000000, 0.000000",
+      "lineSTPT_6": "0.000000, 0.000000, 0.000000",
+      "lineSTPT_7": "0.000000, 0.000000, 0.000000",
+      "lineSTPT_8": "0.000000, 0.000000, 0.000000",
+      "lineSTPT_9": "0.000000, 0.000000, 0.000000",
+      "lineSTPT_10": "0.000000, 0.000000, 0.000000",
+      "lineSTPT_11": "0.000000, 0.000000, 0.000000",
+      "lineSTPT_12": "0.000000, 0.000000, 0.000000",
+      "lineSTPT_13": "0.000000, 0.000000, 0.000000",
+      "lineSTPT_14": "0.000000, 0.000000, 0.000000",
+      "lineSTPT_15": "0.000000, 0.000000, 0.000000",
+      "lineSTPT_16": "0.000000, 0.000000, 0.000000",
+      "lineSTPT_17": "0.000000, 0.000000, 0.000000",
+      "lineSTPT_18": "0.000000, 0.000000, 0.000000",
+      "lineSTPT_19": "0.000000, 0.000000, 0.000000",
+      "lineSTPT_20": "0.000000, 0.000000, 0.000000",
+      "lineSTPT_21": "0.000000, 0.000000, 0.000000",
+      "lineSTPT_22": "0.000000, 0.000000, 0.000000",
+      "lineSTPT_23": "0.000000, 0.000000, 0.000000"
+    }
+  }
+}
