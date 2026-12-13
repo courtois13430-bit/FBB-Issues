@@ -1,0 +1,1073 @@
+{
+  "fbb_sidecar_version": 1,
+  "app_version": "1.108.37",
+  "saved_utc": "2026-12-13T13:27:36Z",
+  "cam": {
+    "stem": "Poseidon-Day  2 07 01 42",
+    "theater_key": "kto",
+    "campaign_name": "Poseidon-Day  2 07 01 42",
+    "saved": "day 2 07:01:42"
+  },
+  "identity": {
+    "seat_override": 0
+  },
+  "dpi": {
+    "v": 1,
+    "items": [
+      {
+        "id": "DPI-01",
+        "created_by": "",
+        "name": "SA-2 (S-75)",
+        "ct_type": 731,
+        "ct_name": "12th Air Defense Battalion",
+        "lat": 37.601730357285724,
+        "lon": 129.02176788948253,
+        "z_msl": 189.0,
+        "bear_bull": 7,
+        "dist_bull": 95.9,
+        "height_ft": null,
+        "airport": "",
+        "model": null,
+        "cam_e": 2120507.0700000003,
+        "cam_n": 1356271.73,
+        "origin": "cam",
+        "bms_ref": {
+          "kind": "unit",
+          "num": 8261,
+          "creator": 0,
+          "building": 0
+        },
+        "visibility": "package",
+        "owner_vu": 0,
+        "target_role": "primary",
+        "assigned": [],
+        "assigned_by_flight": {
+          "27862": {
+            "callsign": "Panther 3",
+            "ships": [
+              1,
+              3
+            ],
+            "stpt": {
+              "1": 7,
+              "3": 7
+            },
+            "wp": {
+              "1": "oi:6",
+              "3": "oi:6"
+            }
+          }
+        },
+        "tgt_slots": [],
+        "dtc_by_seat": {
+          "27862": {
+            "0": {
+              "stpt": null,
+              "wpn": null,
+              "state": "saved",
+              "ts": 1796677546.093441
+            }
+          },
+          "20006": {
+            "0": {
+              "stpt": null,
+              "wpn": null,
+              "state": "saved",
+              "ts": 1796763303.3623943
+            }
+          }
+        },
+        "team": 1
+      },
+      {
+        "id": "DPI-03",
+        "created_by": "",
+        "name": "BORESIGHT-1",
+        "ct_type": 0,
+        "ct_name": "Structure",
+        "lat": 35.28046822538849,
+        "lon": 129.16444118911332,
+        "z_msl": 299.0,
+        "height_ft": null,
+        "airport": "",
+        "model": null,
+        "bear_bull": 154,
+        "dist_bull": 48.8,
+        "cam_e": 2176411.0569803417,
+        "cam_n": 512113.0998765528,
+        "origin": "mark",
+        "bms_ref": {
+          "kind": "objective",
+          "num": 3993,
+          "creator": 0,
+          "building": 0
+        },
+        "visibility": "flight",
+        "owner_vu": 20006,
+        "target_role": "primary",
+        "assigned": [],
+        "assigned_by_flight": {},
+        "tgt_slots": [],
+        "mark_id": "MK-01",
+        "team": 1,
+        "dtc_by_seat": {
+          "20006": {
+            "0": {
+              "stpt": null,
+              "wpn": null,
+              "state": "saved",
+              "ts": 1797163253.7854145
+            }
+          }
+        }
+      },
+      {
+        "id": "DPI-04",
+        "created_by": "",
+        "name": "BORESIGHT-2",
+        "ct_type": 0,
+        "ct_name": "Structure",
+        "lat": 35.285988452426515,
+        "lon": 129.10411636050662,
+        "z_msl": 139.0,
+        "height_ft": null,
+        "airport": "",
+        "model": null,
+        "bear_bull": 157,
+        "dist_bull": 47.3,
+        "cam_e": 2158377.7734927535,
+        "cam_n": 513825.2598364502,
+        "origin": "mark",
+        "bms_ref": {
+          "kind": "objective",
+          "num": 5435,
+          "creator": 0,
+          "building": null,
+          "reason": "bâtiment non retrouvé dans l’objectif"
+        },
+        "visibility": "flight",
+        "owner_vu": 20006,
+        "target_role": "primary",
+        "assigned": [],
+        "assigned_by_flight": {},
+        "tgt_slots": [],
+        "mark_id": "MK-02",
+        "team": 1,
+        "dtc_by_seat": {
+          "20006": {
+            "0": {
+              "stpt": null,
+              "wpn": null,
+              "state": "saved",
+              "ts": 1797166060.9429686
+            }
+          }
+        }
+      },
+      {
+        "id": "DPI-05",
+        "created_by": "",
+        "name": "BORESIGHT-3",
+        "ct_type": 0,
+        "ct_name": "Structure",
+        "lat": 35.34266594581192,
+        "lon": 128.8085689484965,
+        "z_msl": -10.0,
+        "height_ft": null,
+        "airport": "",
+        "model": null,
+        "bear_bull": 175,
+        "dist_bull": 40.7,
+        "cam_e": 2069923.2157235742,
+        "cam_n": 533154.1994784325,
+        "origin": "mark",
+        "bms_ref": {
+          "kind": "objective",
+          "num": 5647,
+          "creator": 0,
+          "building": 0
+        },
+        "visibility": "flight",
+        "owner_vu": 20006,
+        "target_role": "primary",
+        "assigned": [],
+        "assigned_by_flight": {},
+        "tgt_slots": [],
+        "mark_id": "MK-03",
+        "team": 1,
+        "dtc_by_seat": {
+          "20006": {
+            "0": {
+              "stpt": null,
+              "wpn": null,
+              "state": "saved",
+              "ts": 1797166098.3994682
+            }
+          }
+        }
+      },
+      {
+        "id": "DPI-06",
+        "created_by": "",
+        "name": "SA-2 (S-75) #3",
+        "ct_type": 731,
+        "ct_name": "110th Air Defense Battalion",
+        "lat": 36.11419576460509,
+        "lon": 127.3500393197578,
+        "z_msl": 1343,
+        "height_ft": 8,
+        "airport": "",
+        "model": 231,
+        "bear_bull": 274,
+        "dist_bull": 68.0,
+        "cam_e": 1635511.5096058028,
+        "cam_n": 811352.6461293196,
+        "origin": "manual",
+        "bms_ref": {
+          "kind": "unit",
+          "num": 8584,
+          "creator": 0,
+          "building": 1
+        },
+        "visibility": "package",
+        "owner_vu": 0,
+        "target_role": "primary",
+        "assigned": [],
+        "assigned_by_flight": {},
+        "tgt_slots": [
+          98
+        ],
+        "team": 1,
+        "dtc_by_seat": {
+          "20006": {
+            "0": {
+              "stpt": 99,
+              "wpn": null,
+              "state": "pending",
+              "ts": 1797166414.6947122
+            }
+          }
+        }
+      },
+      {
+        "id": "DPI-07",
+        "created_by": "",
+        "name": "SA-2 (S-75) #2",
+        "ct_type": 731,
+        "ct_name": "110th Air Defense Battalion",
+        "lat": 36.11560706001728,
+        "lon": 127.34818662133135,
+        "z_msl": 1460,
+        "height_ft": 8,
+        "airport": "",
+        "model": 231,
+        "bear_bull": 275,
+        "dist_bull": 68.1,
+        "cam_e": 1634965.269617336,
+        "cam_n": 811867.0663126328,
+        "origin": "manual",
+        "bms_ref": {
+          "kind": "unit",
+          "num": 8584,
+          "creator": 0,
+          "building": 0
+        },
+        "visibility": "package",
+        "owner_vu": 0,
+        "target_role": "primary",
+        "assigned": [],
+        "assigned_by_flight": {},
+        "tgt_slots": [
+          97
+        ],
+        "team": 1,
+        "dtc_by_seat": {
+          "20006": {
+            "0": {
+              "stpt": 98,
+              "wpn": null,
+              "state": "pending",
+              "ts": 1797166421.6960804
+            }
+          }
+        }
+      },
+      {
+        "id": "DPI-08",
+        "created_by": "",
+        "name": "Somewhere-1",
+        "ct_type": 0,
+        "ct_name": "Terrain",
+        "lat": 36.11414666495982,
+        "lon": 127.34998568073995,
+        "z_msl": 1333.0,
+        "height_ft": null,
+        "airport": "",
+        "model": null,
+        "bear_bull": 274,
+        "dist_bull": 68.0,
+        "cam_e": 1635495.6441627212,
+        "cam_n": 811334.803183703,
+        "origin": "manual",
+        "bms_ref": {
+          "kind": "none",
+          "num": null,
+          "creator": null,
+          "building": null,
+          "reason": "Somewhere : aucun objet BMS"
+        },
+        "visibility": "package",
+        "owner_vu": 0,
+        "target_role": "primary",
+        "assigned": [],
+        "assigned_by_flight": {},
+        "tgt_slots": [],
+        "team": 1,
+        "dtc_by_seat": {
+          "20006": {
+            "0": {
+              "stpt": null,
+              "wpn": null,
+              "state": "saved",
+              "ts": 1797166371.6376178
+            }
+          }
+        }
+      },
+      {
+        "id": "DPI-09",
+        "created_by": "",
+        "name": "SA-2 (S-75) #1",
+        "ct_type": 731,
+        "ct_name": "110th Air Defense Battalion",
+        "lat": 36.11540833655383,
+        "lon": 127.34854024207972,
+        "z_msl": 1429,
+        "height_ft": 8,
+        "airport": "",
+        "model": 231,
+        "bear_bull": 275,
+        "dist_bull": 68.1,
+        "cam_e": 1635069.5678675612,
+        "cam_n": 811794.5878675611,
+        "origin": "manual",
+        "bms_ref": {
+          "kind": "unit",
+          "num": 8584,
+          "creator": 0,
+          "building": 0
+        },
+        "visibility": "package",
+        "owner_vu": 0,
+        "target_role": "primary",
+        "assigned": [],
+        "assigned_by_flight": {},
+        "tgt_slots": [
+          96
+        ],
+        "team": 1,
+        "dtc_by_seat": {
+          "20006": {
+            "0": {
+              "stpt": 97,
+              "wpn": null,
+              "state": "pending",
+              "ts": 1797166446.5224104
+            }
+          }
+        }
+      },
+      {
+        "id": "DPI-10",
+        "created_by": "",
+        "name": "SA-2 (S-75) #5",
+        "ct_type": 731,
+        "ct_name": "110th Air Defense Battalion",
+        "lat": 36.1166208893887,
+        "lon": 127.34704111830877,
+        "z_msl": 1413,
+        "height_ft": 8,
+        "airport": "",
+        "model": 231,
+        "bear_bull": 275,
+        "dist_bull": 68.1,
+        "cam_e": 1634627.6261293194,
+        "cam_n": 812236.5296058027,
+        "origin": "manual",
+        "bms_ref": {
+          "kind": "unit",
+          "num": 8584,
+          "creator": 0,
+          "building": 2
+        },
+        "visibility": "package",
+        "owner_vu": 0,
+        "target_role": "primary",
+        "assigned": [],
+        "assigned_by_flight": {},
+        "tgt_slots": [
+          95
+        ],
+        "team": 1,
+        "dtc_by_seat": {
+          "20006": {
+            "0": {
+              "stpt": 96,
+              "wpn": null,
+              "state": "pending",
+              "ts": 1797166477.4436119
+            }
+          }
+        }
+      },
+      {
+        "id": "DPI-11",
+        "created_by": "",
+        "name": "SA-2 (S-75) #6",
+        "ct_type": 731,
+        "ct_name": "110th Air Defense Battalion",
+        "lat": 36.11685853218553,
+        "lon": 127.34673531027897,
+        "z_msl": 1406,
+        "height_ft": 8,
+        "airport": "",
+        "model": 231,
+        "bear_bull": 275,
+        "dist_bull": 68.1,
+        "cam_e": 1634537.4700147184,
+        "cam_n": 812323.1501864981,
+        "origin": "manual",
+        "bms_ref": {
+          "kind": "unit",
+          "num": 8584,
+          "creator": 0,
+          "building": 2
+        },
+        "visibility": "package",
+        "owner_vu": 0,
+        "target_role": "primary",
+        "assigned": [],
+        "assigned_by_flight": {},
+        "tgt_slots": [
+          94
+        ],
+        "team": 1,
+        "dtc_by_seat": {
+          "20006": {
+            "0": {
+              "stpt": 95,
+              "wpn": null,
+              "state": "pending",
+              "ts": 1797166492.186561
+            }
+          }
+        }
+      },
+      {
+        "id": "DPI-12",
+        "created_by": "",
+        "name": "ZSU-23-4 #1",
+        "ct_type": 731,
+        "ct_name": "110th Air Defense Battalion",
+        "lat": 36.110559920595065,
+        "lon": 127.35453910500894,
+        "z_msl": 1770,
+        "height_ft": 13,
+        "airport": "",
+        "model": 879,
+        "bear_bull": 274,
+        "dist_bull": 67.7,
+        "cam_e": 1636838.171178206,
+        "cam_n": 810027.5425505748,
+        "origin": "manual",
+        "bms_ref": {
+          "kind": "unit",
+          "num": 8584,
+          "creator": 0,
+          "building": 4
+        },
+        "visibility": "package",
+        "owner_vu": 0,
+        "target_role": "primary",
+        "assigned": [],
+        "assigned_by_flight": {},
+        "tgt_slots": [
+          93
+        ],
+        "team": 1,
+        "dtc_by_seat": {
+          "20006": {
+            "0": {
+              "stpt": 94,
+              "wpn": null,
+              "state": "pending",
+              "ts": 1797166523.3738365
+            }
+          }
+        }
+      },
+      {
+        "id": "DPI-13",
+        "created_by": "",
+        "name": "ZSU-23-4 #2",
+        "ct_type": 731,
+        "ct_name": "110th Air Defense Battalion",
+        "lat": 36.110787838094296,
+        "lon": 127.35420941411496,
+        "z_msl": 1816,
+        "height_ft": 13,
+        "airport": "",
+        "model": 879,
+        "bear_bull": 274,
+        "dist_bull": 67.8,
+        "cam_e": 1636740.9439957927,
+        "cam_n": 810110.6275973641,
+        "origin": "manual",
+        "bms_ref": {
+          "kind": "unit",
+          "num": 8584,
+          "creator": 0,
+          "building": 4
+        },
+        "visibility": "package",
+        "owner_vu": 0,
+        "target_role": "primary",
+        "assigned": [],
+        "assigned_by_flight": {},
+        "tgt_slots": [
+          92
+        ],
+        "team": 1,
+        "dtc_by_seat": {
+          "20006": {
+            "0": {
+              "stpt": 93,
+              "wpn": null,
+              "state": "pending",
+              "ts": 1797166525.4674706
+            }
+          }
+        }
+      },
+      {
+        "id": "DPI-14",
+        "created_by": "",
+        "name": "KrAz T 255B #1",
+        "ct_type": 731,
+        "ct_name": "110th Air Defense Battalion",
+        "lat": 36.11177497107221,
+        "lon": 127.35304275251032,
+        "z_msl": 1808,
+        "height_ft": 9,
+        "airport": "",
+        "model": 994,
+        "bear_bull": 274,
+        "dist_bull": 67.8,
+        "cam_e": 1636396.994626789,
+        "cam_n": 810470.3641973393,
+        "origin": "manual",
+        "bms_ref": {
+          "kind": "unit",
+          "num": 8584,
+          "creator": 0,
+          "building": 6
+        },
+        "visibility": "package",
+        "owner_vu": 0,
+        "target_role": "primary",
+        "assigned": [],
+        "assigned_by_flight": {},
+        "tgt_slots": [
+          91
+        ],
+        "team": 1,
+        "dtc_by_seat": {
+          "20006": {
+            "0": {
+              "stpt": 92,
+              "wpn": null,
+              "state": "pending",
+              "ts": 1797166591.33989
+            }
+          }
+        }
+      },
+      {
+        "id": "DPI-15",
+        "created_by": "",
+        "name": "KrAz T 255B #2",
+        "ct_type": 731,
+        "ct_name": "110th Air Defense Battalion",
+        "lat": 36.112134244192575,
+        "lon": 127.35287445164796,
+        "z_msl": 1755,
+        "height_ft": 9,
+        "airport": "",
+        "model": 994,
+        "bear_bull": 274,
+        "dist_bull": 67.8,
+        "cam_e": 1636347.4971521057,
+        "cam_n": 810601.1789518588,
+        "origin": "manual",
+        "bms_ref": {
+          "kind": "unit",
+          "num": 8584,
+          "creator": 0,
+          "building": 6
+        },
+        "visibility": "package",
+        "owner_vu": 0,
+        "target_role": "primary",
+        "assigned": [],
+        "assigned_by_flight": {},
+        "tgt_slots": [
+          90
+        ],
+        "team": 1,
+        "dtc_by_seat": {
+          "20006": {
+            "0": {
+              "stpt": 91,
+              "wpn": null,
+              "state": "saved",
+              "ts": 1797168120.8551126
+            }
+          }
+        }
+      },
+      {
+        "id": "DPI-16",
+        "created_by": "",
+        "name": "KrAz T 255B #3",
+        "ct_type": 731,
+        "ct_name": "110th Air Defense Battalion",
+        "lat": 36.11161028911084,
+        "lon": 127.35343818817698,
+        "z_msl": 1857,
+        "height_ft": 9,
+        "airport": "",
+        "model": 994,
+        "bear_bull": 274,
+        "dist_bull": 67.8,
+        "cam_e": 1636513.6672456847,
+        "cam_n": 810410.2601209383,
+        "origin": "manual",
+        "bms_ref": {
+          "kind": "unit",
+          "num": 8584,
+          "creator": 0,
+          "building": 6
+        },
+        "visibility": "package",
+        "owner_vu": 0,
+        "target_role": "primary",
+        "assigned": [],
+        "assigned_by_flight": {},
+        "tgt_slots": [
+          89
+        ],
+        "team": 1,
+        "dtc_by_seat": {
+          "20006": {
+            "0": {
+              "stpt": 90,
+              "wpn": null,
+              "state": "saved",
+              "ts": 1797168120.8551126
+            }
+          }
+        }
+      },
+      {
+        "id": "DPI-17",
+        "created_by": "",
+        "name": "Somewhere-2",
+        "ct_type": 0,
+        "ct_name": "Terrain",
+        "lat": 36.112970254322576,
+        "lon": 127.35154517011242,
+        "z_msl": 1475.0,
+        "height_ft": null,
+        "airport": "",
+        "model": null,
+        "bear_bull": 274,
+        "dist_bull": 67.9,
+        "cam_e": 1635955.4575572605,
+        "cam_n": 810906.0000068062,
+        "origin": "manual",
+        "bms_ref": {
+          "kind": "none",
+          "num": null,
+          "creator": null,
+          "building": null,
+          "reason": "Somewhere : aucun objet BMS"
+        },
+        "visibility": "package",
+        "owner_vu": 0,
+        "target_role": "primary",
+        "assigned": [],
+        "assigned_by_flight": {},
+        "tgt_slots": [
+          88
+        ],
+        "team": 1,
+        "dtc_by_seat": {
+          "20006": {
+            "0": {
+              "stpt": 89,
+              "wpn": null,
+              "state": "saved",
+              "ts": 1797168120.8551126
+            }
+          }
+        }
+      },
+      {
+        "id": "DPI-18",
+        "created_by": "",
+        "name": "Somewhere-3",
+        "ct_type": 0,
+        "ct_name": "Terrain",
+        "lat": 36.11328318763935,
+        "lon": 127.35131888779722,
+        "z_msl": 1463.0,
+        "height_ft": null,
+        "airport": "",
+        "model": null,
+        "bear_bull": 274,
+        "dist_bull": 67.9,
+        "cam_e": 1635888.8168243447,
+        "cam_n": 811019.9786642935,
+        "origin": "manual",
+        "bms_ref": {
+          "kind": "none",
+          "num": null,
+          "creator": null,
+          "building": null,
+          "reason": "Somewhere : aucun objet BMS"
+        },
+        "visibility": "package",
+        "owner_vu": 0,
+        "target_role": "primary",
+        "assigned": [],
+        "assigned_by_flight": {},
+        "tgt_slots": [
+          87
+        ],
+        "team": 1,
+        "dtc_by_seat": {
+          "20006": {
+            "0": {
+              "stpt": 88,
+              "wpn": null,
+              "state": "saved",
+              "ts": 1797168120.8551126
+            }
+          }
+        }
+      }
+    ],
+    "cam_seen": {
+      "cam": "poseidon-day  2 07 01 42.cam",
+      "slots": [],
+      "gen": "e62fec9b0dc18117"
+    }
+  },
+  "briefing": {
+    "v": 1,
+    "schema_version": 5,
+    "containers": [
+      {
+        "id": "c537bfff-ac2b-4fd4-bab0-9f3a767c5f45",
+        "ctype": "mission_step",
+        "title": "Campaign Overview",
+        "visible": true,
+        "section_key": "campaign_overview",
+        "source": "cam",
+        "text": "",
+        "rule": {
+          "center": "campaign_objectives",
+          "map_auto_open": true,
+          "system_preset": "mission_overview"
+        }
+      },
+      {
+        "id": "da95155f-88dd-4ee2-a459-91bbb0b554fd",
+        "ctype": "mission_step",
+        "title": "Mission / Friendly OOB",
+        "visible": true,
+        "section_key": "package_overview",
+        "source": "hybrid",
+        "text": "",
+        "rule": {
+          "center": "my_package",
+          "map_auto_open": true,
+          "system_preset": "mission_overview",
+          "context_window": "roaster",
+          "context_lifecycle": "while_active"
+        }
+      },
+      {
+        "id": "31e0ec83-9756-4647-92b1-09593bf10c14",
+        "ctype": "mission_step",
+        "title": "Package + Timeline",
+        "visible": true,
+        "section_key": "pkg_timing",
+        "source": "cam",
+        "text": "",
+        "rule": {
+          "center": "my_package",
+          "map_auto_open": true,
+          "system_preset": "mission_overview"
+        }
+      },
+      {
+        "id": "17138adc-bee1-4100-a118-9cae518826c7",
+        "ctype": "mission_step",
+        "title": "FPLN / Routes",
+        "visible": true,
+        "section_key": "steerpoints",
+        "source": "effective",
+        "text": "",
+        "rule": {
+          "center": "my_package",
+          "map_auto_open": true,
+          "system_preset": "mission_overview",
+          "context_window": "fpln-asst",
+          "context_lifecycle": "while_active"
+        }
+      },
+      {
+        "id": "552a063c-e6c1-4fe8-8875-93e1126e8300",
+        "ctype": "mission_step",
+        "title": "Weather / Forecast",
+        "visible": true,
+        "section_key": "weather",
+        "source": "hybrid",
+        "text": "",
+        "rule": {
+          "center": "my_package",
+          "map_auto_open": true,
+          "system_preset": "weather_overview"
+        }
+      },
+      {
+        "id": "242c3119-aad3-4bb5-a083-c2a3af535409",
+        "ctype": "mission_step",
+        "title": "Threat Estimate",
+        "visible": true,
+        "section_key": "threat_analysis",
+        "source": "cam",
+        "text": "",
+        "rule": {
+          "center": "my_package",
+          "map_auto_open": true,
+          "system_preset": "mission_overview"
+        }
+      },
+      {
+        "id": "7a23463f-4306-4f50-95bc-df538808342f",
+        "ctype": "mission_step",
+        "title": "Package Comm Plan",
+        "visible": true,
+        "section_key": "comm_plan",
+        "source": "effective",
+        "text": "",
+        "rule": {}
+      },
+      {
+        "id": "3475e4b5-d9c9-44f2-8864-0b78387596c9",
+        "ctype": "mission_step",
+        "title": "Contracts",
+        "visible": true,
+        "section_key": "contracts",
+        "source": "static",
+        "text": "",
+        "rule": {}
+      },
+      {
+        "id": "5f4bbe9a-6bd9-430b-88cd-33992764a308",
+        "ctype": "mission_step",
+        "title": "ROE (Rules of Engagement)",
+        "visible": true,
+        "section_key": "roe",
+        "source": "static",
+        "text": "",
+        "rule": {}
+      },
+      {
+        "id": "82c0bd36-9ac9-45a9-ab8e-e2076e3a5bfd",
+        "ctype": "mission_step",
+        "title": "Recovery & Emergency",
+        "visible": true,
+        "section_key": "emerg",
+        "source": "cam",
+        "text": "",
+        "rule": {}
+      },
+      {
+        "id": "cdb9023c-d13a-48dd-808e-5ef8c53b7147",
+        "ctype": "mission_step",
+        "title": "Flight Task & Targeting",
+        "visible": true,
+        "section_key": "overview",
+        "source": "hybrid",
+        "text": "",
+        "rule": {
+          "center": "my_flight",
+          "system_preset": "mission_overview"
+        }
+      },
+      {
+        "id": "e679e7db-da91-4ce2-953a-a5f25cadb91e",
+        "ctype": "mission_step",
+        "title": "Ordnance",
+        "visible": true,
+        "section_key": "ordnance",
+        "source": "effective",
+        "text": "",
+        "rule": {
+          "context_window": "loadout",
+          "context_tab": "session-aircraft",
+          "context_lifecycle": "while_active"
+        }
+      },
+      {
+        "id": "9c2eda5b-b4d6-4567-bc3a-0d8184f85065",
+        "ctype": "mission_step",
+        "title": "Domestics",
+        "visible": true,
+        "section_key": "domestics",
+        "source": "effective",
+        "text": "",
+        "rule": {
+          "center": "dep_airfield",
+          "range_nm": 2,
+          "map_auto_open": true
+        }
+      },
+      {
+        "id": "34528dbf-f46b-4b85-bc07-0c6a99325c63",
+        "ctype": "mission_step",
+        "title": "Plan Synch & deconflict",
+        "visible": true,
+        "section_key": "plan_synch",
+        "source": "static",
+        "text": "",
+        "rule": {}
+      }
+    ]
+  },
+  "dtc_stage": {
+    "stage": {
+      "EWS": {
+        "PGM 0 Flare BQ": "1",
+        "PGM 0 Flare SQ": "1",
+        "PGM 1 Chaff BQ": "1",
+        "PGM 1 Chaff SQ": "1",
+        "PGM 4 Chaff BQ": "1",
+        "PGM 4 Chaff SQ": "1",
+        "PGM 5 Chaff BQ": "1",
+        "PGM 5 Chaff SQ": "1"
+      }
+    },
+    "managed": {},
+    "flight": [
+      20006,
+      1765,
+      1763,
+      "Satan 1"
+    ]
+  },
+  "loadout": {
+    "final": {
+      "c:1765": {
+        "0": {
+          "10": [
+            0,
+            0
+          ],
+          "11": [
+            182,
+            1
+          ]
+        },
+        "1": {
+          "11": [
+            182,
+            1
+          ],
+          "10": [
+            0,
+            0
+          ]
+        },
+        "2": {
+          "10": [
+            0,
+            0
+          ],
+          "11": [
+            182,
+            1
+          ]
+        },
+        "3": {
+          "11": [
+            182,
+            1
+          ],
+          "10": [
+            0,
+            0
+          ]
+        }
+      }
+    }
+  },
+  "cartridge": {
+    "ppt": {
+      "ppt_0": "0.000000, 0.000000, 0.000000, 0.000000, ",
+      "ppt_1": "0.000000, 0.000000, 0.000000, 0.000000, ",
+      "ppt_2": "0.000000, 0.000000, 0.000000, 0.000000, ",
+      "ppt_3": "0.000000, 0.000000, 0.000000, 0.000000, ",
+      "ppt_4": "0.000000, 0.000000, 0.000000, 0.000000, ",
+      "ppt_5": "0.000000, 0.000000, 0.000000, 0.000000, ",
+      "ppt_6": "0.000000, 0.000000, 0.000000, 0.000000, ",
+      "ppt_7": "0.000000, 0.000000, 0.000000, 0.000000, ",
+      "ppt_8": "0.000000, 0.000000, 0.000000, 0.000000, ",
+      "ppt_9": "0.000000, 0.000000, 0.000000, 0.000000, ",
+      "ppt_10": "0.000000, 0.000000, 0.000000, 0.000000, ",
+      "ppt_11": "0.000000, 0.000000, 0.000000, 0.000000, ",
+      "ppt_12": "0.000000, 0.000000, 0.000000, 0.000000, ",
+      "ppt_13": "0.000000, 0.000000, 0.000000, 0.000000, ",
+      "ppt_14": "0.000000, 0.000000, 0.000000, 0.000000, "
+    },
+    "lines": {
+      "lineSTPT_0": "0.000000, 0.000000, 0.000000",
+      "lineSTPT_1": "0.000000, 0.000000, 0.000000",
+      "lineSTPT_2": "0.000000, 0.000000, 0.000000",
+      "lineSTPT_3": "0.000000, 0.000000, 0.000000",
+      "lineSTPT_4": "0.000000, 0.000000, 0.000000",
+      "lineSTPT_5": "0.000000, 0.000000, 0.000000",
+      "lineSTPT_6": "0.000000, 0.000000, 0.000000",
+      "lineSTPT_7": "0.000000, 0.000000, 0.000000",
+      "lineSTPT_8": "0.000000, 0.000000, 0.000000",
+      "lineSTPT_9": "0.000000, 0.000000, 0.000000",
+      "lineSTPT_10": "0.000000, 0.000000, 0.000000",
+      "lineSTPT_11": "0.000000, 0.000000, 0.000000",
+      "lineSTPT_12": "0.000000, 0.000000, 0.000000",
+      "lineSTPT_13": "0.000000, 0.000000, 0.000000",
+      "lineSTPT_14": "0.000000, 0.000000, 0.000000",
+      "lineSTPT_15": "0.000000, 0.000000, 0.000000",
+      "lineSTPT_16": "0.000000, 0.000000, 0.000000",
+      "lineSTPT_17": "0.000000, 0.000000, 0.000000",
+      "lineSTPT_18": "0.000000, 0.000000, 0.000000",
+      "lineSTPT_19": "0.000000, 0.000000, 0.000000",
+      "lineSTPT_20": "0.000000, 0.000000, 0.000000",
+      "lineSTPT_21": "0.000000, 0.000000, 0.000000",
+      "lineSTPT_22": "0.000000, 0.000000, 0.000000",
+      "lineSTPT_23": "0.000000, 0.000000, 0.000000"
+    }
+  }
+}
